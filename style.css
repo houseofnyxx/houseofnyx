@@ -256,3 +256,18 @@
 .manuscript .note-body{color:var(--muted);font:15px/1.7 var(--sans);max-width:46ch;margin:auto}
 .manuscripts #open-graveyard{margin-top:38px}
 @media(max-width:760px){.manuscript-grid{grid-template-columns:1fr}.manuscripts{padding:44px 0}}
+
+/* House of Nyx wordmark */
+@font-face {
+  font-family: 'Manufacturing Consent';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manufacturingconsent/v1/N0bL2TVONuFkPkuHfiECSLCwuZS-D-IsakikRw.ttf) format('truetype');
+}
+
+.wordmark,#hero-title{font-family:'Manufacturing Consent',var(--gothic);font-weight:400;letter-spacing:.012em}
+#hero-title{position:relative;display:table;margin:18px 0 16px auto;font-size:clamp(48px,6.9vw,138px);line-height:1.1;white-space:nowrap;padding-bottom:.18em}
+#hero-title::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:.13em;background:center/100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 14' preserveAspectRatio='none' fill='%23e6c18c'%3E%3Cpath d='M10 7H239M261 7H490' stroke='%23e6c18c'/%3E%3Cpath d='M0 7l10-4 6 4-6 4zM500 7l-10-4-6 4 6 4zM250 0l2 5 6 2-6 2-2 5-2-5-6-2 6-2z'/%3E%3Ccircle cx='23' cy='7' r='2.5'/%3E%3Ccircle cx='477' cy='7' r='2.5'/%3E%3C/svg%3E")}
+#hero-title .title-moon{display:none}
+@media(max-width:960px){#hero-title{font-size:clamp(40px,15vw,92px)}}
