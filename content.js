@@ -1529,7 +1529,7 @@ window.NYX_CONTENT = {
   ],
   "home": {
     "requestStatus": "open",
-    "requestFormUrl": "https://github.com/houseofnyxx/houseofnyx/issues/new",
+    "requestEndpoint": "https://formspree.io/f/mjyryjev",
     "note": "All bots are AnyPOV unless otherwise stated. Save a story with the heart and it’ll be waiting for you on this device. ♡",
     "featuredId": "vaelric-draven",
     "featuredNote": "A High Fae lord who has some serious apologizing to do.",

@@ -11,12 +11,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;600&family=Grenze+Gotisch:wght@600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=nyx-manuscripts-1">
-  <script src="core.js?v=nyx-manuscripts-1" defer></script>
-  <script src="content.js?v=nyx-manuscripts-1" defer></script>
-  <script src="requests.js?v=nyx-manuscripts-1" defer></script>
-  <script src="gallery.js?v=nyx-manuscripts-1" defer></script>
-  <script src="app.js?v=nyx-manuscripts-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=nyx-inbox-1">
+  <script src="core.js?v=nyx-inbox-1" defer></script>
+  <script src="content.js?v=nyx-inbox-1" defer></script>
+  <script src="requests.js?v=nyx-inbox-1" defer></script>
+  <script src="gallery.js?v=nyx-inbox-1" defer></script>
+  <script src="app.js?v=nyx-inbox-1" defer></script>
 <!-- Layout adapted with permission from s0ftreset/Junipurrr. -->
 </head>
 <body>
@@ -156,7 +156,7 @@
         <p class="request-availability" id="request-availability">inbox opening soon</p>
         <p class="request-delivery" id="request-delivery">Murphy is still setting up the inbox. You can write an idea and keep a copy, but requests aren’t being sent yet.</p>
         <a class="button button-pink" id="request-hosted" hidden target="_blank" rel="noopener noreferrer">place this gently on my desk ↗</a>
-        <form id="scene-request-form">
+        <form id="scene-request-form" method="post">
           <fieldset id="request-fields">
             <legend class="sr-only">Your scene request</legend>
             <label for="request-subject">who are we bothering? <span>bot or universe · required</span></label>
@@ -173,7 +173,7 @@
             <textarea id="request-detail" name="detail" rows="2" maxlength="1500" placeholder="A line of dialogue, a particular dynamic, an extremely specific detail. I understand."></textarea>
             <label for="request-name">who do i blame? ♡ <span>your handle · optional</span></label>
             <input id="request-name" name="handle" maxlength="100" autocomplete="off" placeholder="Leave blank and remain a mysterious influence.">
-            <label class="request-credit"><input type="checkbox" name="credit" value="Yes, credit my handle if this scene is made"><span>you can credit this handle if the scene happens. <small>optional. GitHub submissions are public.</small></span></label>
+            <label class="request-credit"><input type="checkbox" name="credit" value="Yes, credit my handle if this scene is made"><span>you can credit this handle if the scene happens. <small>optional. leave your handle blank to stay unnamed.</small></span></label>
             <div hidden aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
           </fieldset>
           <div class="request-actions"><button class="button button-pink" type="submit" id="request-send" disabled>place this gently on my desk</button><button class="text-link" type="button" id="request-copy">keep a copy</button></div>
