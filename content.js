@@ -1934,33 +1934,13 @@ window.NYX_CONTENT = {
       "adult": false
     },
     {
-      "id": "sebastian-moretti",
-      "title": "Sebastian Moretti",
-      "creator": "@teddybear_xo",
-      "creatorUrl": "https://dreamjourneyai.com/profile/teddybear_xo",
-      "url": "https://dreamjourneyai.com/creation/0f5e068f-5c37-48bf-bcc7-0368cec68801",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/e116b619-e587-4829-23b9-2927a4371300/public",
-      "note": "idk something about this man in office has a GRIP on me. I'm basically marilyn monroe for this man.",
-      "adult": false
-    },
-    {
-      "id": "vaelric-draven",
-      "title": "High Lord Vaelric Draven",
-      "creator": "House of Nyx",
-      "creatorUrl": "https://dreamjourneyai.com/profile/houseofnyx",
-      "url": "https://dreamjourneyai.com/app/creation/45ace81b-77dd-43fa-86d1-912680977c26",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a4304ca5-3e0b-4258-c32c-ea83d6f85b00/small",
-      "note": "I come back to Vaelric for the exquisite pleasure of making a very proud man ask twice.",
-      "adult": false
-    },
-    {
-      "id": "tadhg-donnellan",
-      "title": "Tadhg Donnellan",
-      "creator": "House of Nyx",
-      "creatorUrl": "https://dreamjourneyai.com/profile/houseofnyx",
-      "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
-      "note": "There’s nothing quite so comforting as a Christmas dinner going catastrophically wrong in somebody else’s house.",
+      "id": "kieran-thorne",
+      "title": "Kieran Thorne",
+      "creator": "@_Calypso_",
+      "creatorUrl": "https://dreamjourneyai.com/profile/_Calypso_",
+      "url": "https://dreamjourneyai.com/creation/aa81a6fd-05af-4c85-9477-e5370cdcd389",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/3095b702-ba0e-48c5-3a50-73fae0578400/public",
+      "note": "this bot inspired me to read fourth wing it is such a FUN bot i love it <3",
       "adult": false
     }
   ],
