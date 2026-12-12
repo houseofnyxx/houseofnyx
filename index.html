@@ -1,1 +1,186 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111C30"><meta name="description" content="House of Nyx — a sapphire-and-emerald gothic archive of characters, stories, and worlds."><title>House of Nyx | The Character Archive</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body><div class="grain"></div><header class="site-header"><a class="wordmark" href="#home" aria-label="House of Nyx home"><span class="mark">✦</span> HOUSE <em>of</em> NYX</a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="navigation" aria-label="Main navigation"><a href="#archive">The Archive</a><a href="#updates">Latest Dispatches</a><a href="#about">About</a></nav></header><main id="home"><section class="hero"><div class="hero-ornament">✧ &nbsp; AN ARCHIVE OF BEAUTIFUL RUIN &nbsp; ✧</div><div class="hero-frame"><p class="eyebrow">A COLLECTION OF WORLDS & WICKED HEARTS</p><h1>House <i>of</i> Nyx</h1><div class="hero-divider"><span></span> ✦ <span></span></div><p class="hero-copy">Enter a realm of forgotten crowns, dangerous devotion, and stories written in velvet and shadow.</p><a class="button button-primary" href="#archive">Enter the Archive <span>↗</span></a></div><div class="hero-bottom">EST. IN IMAGINATION <span>✧</span> OPEN THE BOOK. ENTER THE STORY.</div></section><section class="section archive" id="archive"><div class="section-heading"><p class="eyebrow">I. THE COLLECTION</p><h2>The <i>Character</i> Archive</h2><p>Every beautiful monster has a story. Find yours.</p></div><div class="toolbar"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search names, worlds, tropes…" aria-label="Search characters"></label><select id="genre" aria-label="Filter by genre"><option value="all">All genres</option></select><select id="trope" aria-label="Filter by trope"><option value="all">All tropes</option></select><button id="clear" class="clear-button" type="button">Clear filters</button></div><div class="archive-meta"><span id="result-count"></span><span>✦ &nbsp; SELECT A PORTRAIT TO UNCOVER ITS STORY</span></div><div id="character-grid" class="character-grid"></div><p id="empty-state" class="empty-state" hidden>No characters found in these pages. Try another search.</p></section><section class="section updates" id="updates"><div class="section-heading"><p class="eyebrow">II. THE CHRONICLES</p><h2>Latest <i>Dispatches</i></h2><p>Fresh arrivals, new chapters, and whispers from the archive.</p></div><div id="updates-list" class="updates-list"></div></section><section class="about section" id="about"><div class="about-panel"><p class="eyebrow">III. BEHIND THE VEIL</p><h2>A home for <i>other worlds.</i></h2><p>House of Nyx is a curated collection of original characters, immersive roleplay experiences, and the stories that live between them. Wander a little. Stay as long as you like.</p><div class="about-flourish">❦</div></div></section></main><footer><span>✦ HOUSE OF NYX</span><span>MADE OF INK, VELVET & SHADOW</span><a href="#home">BACK TO TOP ↑</a></footer><dialog id="profile-dialog" class="profile-dialog" aria-label="Character profile"><button id="close-dialog" class="dialog-close" aria-label="Close profile">✕</button><div id="profile-content"></div></dialog><script src="data.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111C30">
+<meta name="description" content="House of Nyx — a sapphire-and-emerald gothic archive of characters, stories, and worlds.">
+<title>House of Nyx | The Character Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+<div class="grain">
+</div>
+<header class="site-header">
+<a class="wordmark" href="#home" aria-label="House of Nyx home">✧　House of Nyx</a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="navigation" aria-label="Main navigation">
+<a href="#archive">Stories</a>
+<a href="#worlds">Library</a>
+<a href="#gallery">Gallery</a>
+<a href="#restricted">18+</a>
+<a href="#in-progress">Writing desk</a>
+<a href="#requests">Requests</a>
+<a href="#music">On repeat</a>
+<a href="#about">About</a>
+<a href="https://dreamjourneyai.com/profile/houseofnyx">DJAI ↗</a>
+</nav>
+</header>
+<main id="home">
+<div id="home-view">
+<section class="hero study-hero" aria-labelledby="hero-title">
+<img class="study-art" src="nyx-archivist.webp" alt="The House of Nyx archivist in a stained-glass library" fetchpriority="high">
+<div class="study-copy">
+<p class="eyebrow">The Sapphire Conservatory</p>
+<h1 id="hero-title">House of Nyx</h1>
+<p class="study-intro">Angst, slow burns &amp;<br><i>terrible men.</i></p>
+<p class="intro">I write character bots for people who want to spend<br> forty messages getting to the first kiss.</p>
+<div class="study-links">
+<a class="button" href="#archive">Find a story　→</a>
+<a href="#worlds">Explore worlds →</a>
+<a href="#in-progress">At my desk →</a>
+</div>
+</div>
+</section>
+<div class="ribbon"><span>Slow burns</span>✦<span>Royal intrigue</span>✦<span>Second chances</span>✦<span>Forbidden love</span></div>
+<aside class="note section"><span aria-hidden="true">✧</span><div><h2>A note from Nyx</h2>All bots are AnyPOV unless otherwise stated. Tap the heart on a story to save it here on this device. ♡</div><a href="#archive" id="shelf">My saved stories →</a></aside>
+<section class="section" id="featured" hidden>
+</section>
+<section class="section archive" id="archive">
+<div class="section-heading">
+<h2>The <i>Character</i> Archive</h2>
+</div>
+<div class="archive-prompt">
+<button id="surprise" class="button button-primary" type="button">✧　Surprise me</button>
+</div>
+<div class="story-types">
+<fieldset>
+<legend class="sr-only">Story type</legend>
+<label>
+<input type="radio" name="story-type" value="all" checked>All stories</label>
+<label>
+<input type="radio" name="story-type" value="Character">Characters</label>
+<label>
+<input type="radio" name="story-type" value="Scenario">Scenarios</label>
+</fieldset>
+<label class="saved-filter">
+<input id="saved-only" type="checkbox"> Saved</label>
+</div>
+<div class="toolbar">
+<label class="search-wrap">
+<span aria-hidden="true">⌕</span>
+<input id="search" type="search" placeholder="Search names, worlds, tropes…" aria-label="Search characters">
+</label>
+<select id="genre" aria-label="Filter by genre">
+<option value="all">All genres</option>
+</select>
+<select id="trope" aria-label="Filter by trope">
+<option value="all">All tropes</option>
+</select>
+<select id="sort" aria-label="Sort archive">
+<option value="default">Archive order</option>
+<option value="popular">Most popular</option>
+<option value="name">Name A–Z</option>
+</select>
+<button id="clear" class="clear-button" type="button">Clear filters</button>
+</div>
+<div class="archive-meta">
+<span id="result-count" aria-live="polite">
+</span>
+</div>
+<div id="character-grid" class="character-grid">
+</div>
+<p id="empty-state" class="empty-state" hidden>No characters found in these pages. Try another search.</p>
+</section>
+
+<section class="section" id="worlds">
+<div class="section-heading">
+<h2>The World <i>Library</i>
+</h2>
+</div>
+<div id="world-grid" class="world-grid">
+</div>
+</section>
+<section class="section" id="gallery">
+<p class="eyebrow">From the collection</p>
+<h2>The Portrait <i>Gallery</i></h2>
+<div class="gallery-tools"><label for="album">Browse by world</label>
+<select id="album"><option value="">All portraits</option></select>
+<span id="page-count" aria-live="polite"></span>
+<button id="prev" aria-label="Previous gallery page">←</button>
+<button id="next" aria-label="Next gallery page">→</button></div>
+<div id="plates"></div>
+<dialog id="viewer" aria-label="Portrait viewer">
+<form method="dialog"><button aria-label="Close portrait">×</button></form>
+<img alt=""><a id="caption"></a>
+</dialog>
+</section>
+<section class="section" id="restricted">
+<p class="eyebrow">Adults only · 18+</p>
+<h2>The Restricted <i>Archives</i></h2>
+<p id="notice">Stories marked NSFW are hidden throughout the site. Confirm you’re 18 or older to show them for this visit.</p>
+<button class="button" id="unlock">I’m 18 or older · Show stories</button>
+<div id="mature-grid" class="character-grid"></div>
+</section>
+<section class="section" id="in-progress">
+<div class="section-heading">
+<p class="eyebrow">Works in progress</p><h2>On my <i>writing desk</i>
+</h2>
+</div>
+<p>See what’s in the works. <a href="#updates">Read the latest dispatches →</a></p>
+<div id="progress-grid" class="character-grid">
+</div>
+</section>
+<section class="section updates" id="updates">
+<div class="section-heading">
+<h2>Latest <i>Dispatches</i>
+</h2>
+<p>Fresh arrivals, new chapters, and whispers from the archive.</p>
+</div>
+<div id="updates-list" class="updates-list">
+</div>
+</section>
+<section class="section" id="requests">
+<div><p class="eyebrow">Correspondence</p><h2>The Request <i>Box</i></h2>
+<p>Who deserves a second chance? Which scene would you play differently?</p>
+<p id="delivery">Requests are public. Review your draft on GitHub, then sign in and submit it there. Leave out personal details and explicit content.</p></div>
+<form id="letter">
+<label>Request type<select name="kind"><option>New character</option><option>Alternate scene</option><option>World idea</option></select></label>
+<label>Character or world<input name="subject" maxlength="100" placeholder="Optional"></label>
+<label>Your idea<textarea name="idea" required maxlength="1800" rows="4" placeholder="What happens next?"></textarea></label>
+<button class="button">Review on GitHub ↗</button> <button type="button" id="copy">Copy draft</button> <span role="status" id="receipt"></span>
+</form></section>
+<section class="section" id="music">
+<div><p class="eyebrow">On repeat</p><h2>Music for <i>midnight</i></h2>
+<p>For the ball where you promised yourself you wouldn’t dance with him again.</p></div>
+<div class="player"><span aria-hidden="true">✦</span><div><strong>The Conservatory Waltz</strong><br>House of Nyx · Music box<audio controls loop aria-label="The Conservatory Waltz"></audio></div></div>
+</section>
+<section class="about section" id="about">
+<div class="about-panel">
+<img src="nyx-archivist.webp" alt="" loading="lazy">
+<div>
+<h2>Hi, I’m <i>Nyx.</i>
+</h2>
+<p>I like court politics, second chances, and men who owe you an extraordinarily good apology. Most of my bots are AnyPOV unless otherwise stated. ♡</p>
+<a class="button button-primary" href="https://dreamjourneyai.com/profile/houseofnyx">Find me on DreamJourneyAI ↗</a>
+</div>
+</div>
+</section>
+</div>
+<section class="section detail-view" id="detail-view" hidden>
+</section>
+</main>
+<footer>
+<span>✦ HOUSE OF NYX</span>
+<span>MADE OF INK, VELVET & SHADOW</span>
+<a href="#home">BACK TO TOP ↑</a>
+</footer>
+<script src="data.js?v=6">
+</script>
+<script src="app.js?v=12">
+</script>
+</body>
+</html>
