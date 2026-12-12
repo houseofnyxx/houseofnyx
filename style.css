@@ -173,3 +173,35 @@
 .hero .eyebrow,.hero-bottom strong,.marquee-track b,.little-star,nav a:hover,.text-link:hover{color:#edca98}
 .hero-shade{background:linear-gradient(90deg,#091321 0%,#091321db 30%,transparent 72%),linear-gradient(0deg,#091321,transparent 25%)}
 @media(max-width:760px){.hero-shade{background:linear-gradient(90deg,#091321e8,transparent),linear-gradient(0deg,#091321,transparent 88%)}.nyx-filters select{flex:1;padding:7px;font-size:12px}}
+
+/* Lancet portraits */
+:root{--inscription:'Grenze Gotisch',var(--serif)}
+.world-grid{row-gap:44px}
+.world-grid .world-card,.world-grid .world-card:hover{background:none;border:0;box-shadow:none}
+.lancet{position:relative;aspect-ratio:5/6;width:94%;max-width:460px;margin:38px auto 0;color:#e9c386}
+.glass,.tracery{position:absolute;inset:0;width:100%;height:100%}
+.glass{clip-path:url(#lancet);background:var(--panel)}
+.glass img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform .4s}
+.glass:after{content:'';position:absolute;inset:0;box-shadow:inset 0 -18px 28px #040d1b66}
+.tracery{stroke:currentColor;fill:none;pointer-events:none}
+.finial{position:absolute;top:-33px;left:50%;transform:translateX(-50%);width:32px;height:32px}
+.finial use+use,.world-card:nth-child(even) .finial use:first-child{display:none}
+.world-card:nth-child(even) .finial use+use{display:inline}
+.world-open:hover .glass img{transform:scale(1.04)}
+.world-grid .card-save{right:3%;top:5px}
+.world-grid .world-info{text-align:center;padding:16px 10px;border-bottom:1px solid var(--line)}
+.world-grid .world-heading,.world-grid .world-tags{justify-content:center}
+.world-grid .world-heading>span{display:none}
+.world-grid .world-heading h3,.featured-copy h2,.story-intro h1,#collection-title{
+ font:600 clamp(28px,2.4vw,38px)/1.1 var(--inscription);letter-spacing:.01em;color:var(--paper);text-transform:none;text-wrap:balance;overflow-wrap:anywhere}
+.story-intro h1,.featured-copy h2,#collection-title{font-size:clamp(40px,4.6vw,72px)}
+.world-grid .story-popularity.is-compact{justify-content:center;padding:0;margin-bottom:9px;background:none;border:0;color:var(--pink)}
+.world-grid .story-popularity.is-compact strong{font:500 13px var(--sans);font-variant-numeric:tabular-nums}
+.world-grid .entry-kind{font:500 10px var(--sans);color:var(--muted)}
+.world-grid .world-subtitle{font:italic 500 19px/1.2 var(--serif);color:var(--pink)}
+.world-grid .card-hook{font:400 14px/1.55 var(--sans);color:var(--muted)}
+.world-grid .world-tags span{font:400 11px/1.4 var(--sans)}
+.archive-totals{font:500 14px var(--sans);color:var(--pink);margin-top:18px}
+.featured-art,.story-hero>.lancet{align-self:center}
+.featured-art{display:block;padding-block:6px 20px}
+@media(prefers-reduced-motion:reduce){.glass img{transition:none}}

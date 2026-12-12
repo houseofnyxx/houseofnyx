@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "38,388 messages",
+      "chatMilestone": "50,298 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,13 +60,41 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "23,712 messages",
+      "chatMilestone": "25,936 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
+      "url": "https://dreamjourneyai.com/app/creation/045cc0ec-b6fd-4855-b54c-7957de1f5174",
+      "subtitle": "A Husband Returned",
+      "description": "Until death did us part.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "anypov",
+        "mafia",
+        "love",
+        "husband",
+        "male"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Kai Nakamura",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
+      "adult": false,
+      "chatMilestone": "19,898 messages"
     },
     {
       "id": "rhys-mercer",
@@ -92,10 +120,41 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "16,380 messages",
+      "chatMilestone": "17,312 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
+      "id": "etienne-de-capet",
+      "title": "King Étienne de Capet",
+      "subtitle": "The King of France",
+      "description": "A medieval king accustomed to obedience finds himself asking for something he cannot command.",
+      "kind": "character",
+      "worldId": "historical",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
+      "url": "https://dreamjourneyai.com/app/creation/71fc80ea-84ae-4477-a50c-b496d2a75955",
+      "tags": [
+        "Historical",
+        "Historical Romance",
+        "Royalty",
+        "Medieval",
+        "OC",
+        "medieval",
+        "love",
+        "romance",
+        "royalty"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "fandom",
+      "chatMilestone": "16,500 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -124,13 +183,40 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "15,606 messages",
+      "chatMilestone": "15,816 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
+      "url": "https://dreamjourneyai.com/app/creation/9805d91a-917e-40e2-93da-f8ef10420854",
+      "subtitle": "Historical Fantasy",
+      "description": "\"Your mother calls me a monster. Shall we see if she's right?\"",
+      "worldId": "historical",
+      "tags": [
+        "historical",
+        "anypov",
+        "male",
+        "romance",
+        "royalty",
+        "fantasy"
+      ],
+      "category": "fandom",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Týr Bloodaxe",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
+      "adult": false,
+      "chatMilestone": "13,496 messages"
     },
     {
       "id": "adrian-kane",
@@ -156,41 +242,10 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "12,920 messages",
+      "chatMilestone": "12,958 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "etienne-de-capet",
-      "title": "King Étienne de Capet",
-      "subtitle": "The King of France",
-      "description": "A medieval king accustomed to obedience finds himself asking for something he cannot command.",
-      "kind": "character",
-      "worldId": "historical",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
-      "url": "https://dreamjourneyai.com/app/creation/71fc80ea-84ae-4477-a50c-b496d2a75955",
-      "tags": [
-        "Historical",
-        "Historical Romance",
-        "Royalty",
-        "Medieval",
-        "OC",
-        "medieval",
-        "love",
-        "romance",
-        "royalty"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "fandom",
-      "chatMilestone": "12,796 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -216,7 +271,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "12,068 messages",
+      "chatMilestone": "12,332 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -245,7 +300,62 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,282 messages",
+      "chatMilestone": "11,672 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "established",
+        "intensity": "devastating"
+      }
+    },
+    {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "Executive Protection",
+      "description": "Your family hired him to keep you safe, not to entertain your bullshit.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "11,578 messages"
+    },
+    {
+      "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
+      "title": "War Prince Hael Koa",
+      "subtitle": "",
+      "description": "The Wolf of Lorath does not beg, bargain, or accept rejection with dignity. He arrives with an army at his back and a marriage contract in his hand. War Prince Hael Koa offers you his protection. If you refuse… he’ll make it impossible to refuse.",
+      "kind": "character",
+      "worldId": "daril",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
+      "url": "https://dreamjourneyai.com/app/creation/32eac876-ca10-440a-861c-4a7385660878",
+      "tags": [
+        "Daril",
+        "Dark Fantasy",
+        "OC",
+        "darkfantasy",
+        "nonhuman",
+        "husband",
+        "male",
+        "fantasy"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "11,410 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -277,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "10,350 messages",
+      "chatMilestone": "11,174 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -287,6 +397,34 @@ window.NYX_CONTENT = {
       ],
       "moods": {
         "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
+      "id": "bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
+      "title": "Kaiser Maximilian I of Austria",
+      "subtitle": "",
+      "description": "His Majesty requests your attention. Refusal may only encourage him.",
+      "kind": "character",
+      "worldId": "historical",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/ff9393a4-6468-4bde-ba66-1677bd9e4400/small",
+      "url": "https://dreamjourneyai.com/app/creation/f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
+      "tags": [
+        "Historical",
+        "OC",
+        "comedy",
+        "love",
+        "romance",
+        "royalty"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "fandom",
+      "chatMilestone": "10,298 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -310,42 +448,12 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "8,694 messages",
+      "chatMilestone": "9,354 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
-      "title": "War Prince Hael Koa",
-      "subtitle": "",
-      "description": "The Wolf of Lorath does not beg, bargain, or accept rejection with dignity. He arrives with an army at his back and a marriage contract in his hand. War Prince Hael Koa offers you his protection. If you refuse… he’ll make it impossible to refuse.",
-      "kind": "character",
-      "worldId": "daril",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
-      "url": "https://dreamjourneyai.com/app/creation/32eac876-ca10-440a-861c-4a7385660878",
-      "tags": [
-        "Daril",
-        "Dark Fantasy",
-        "OC",
-        "darkfantasy",
-        "nonhuman",
-        "husband",
-        "male",
-        "fantasy"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "7,628 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "established",
-        "intensity": "devastating"
       }
     },
     {
@@ -369,38 +477,10 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "7,560 messages",
+      "chatMilestone": "8,722 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
-      "title": "Kaiser Maximilian I of Austria",
-      "subtitle": "",
-      "description": "His Majesty requests your attention. Refusal may only encourage him.",
-      "kind": "character",
-      "worldId": "historical",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/08e315ed-c89c-4aa0-76ff-63962fbf1b00/small",
-      "url": "https://dreamjourneyai.com/app/creation/f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
-      "tags": [
-        "Historical",
-        "OC",
-        "comedy",
-        "love",
-        "romance",
-        "royalty"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "fandom",
-      "chatMilestone": "6,170 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -424,7 +504,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "6,088 messages",
+      "chatMilestone": "6,436 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -453,7 +533,36 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "6,016 messages",
+      "chatMilestone": "6,058 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
+      "id": "bot-47426a0b-4887-4879-bea4-39b52888648b",
+      "title": "Marinos Barone",
+      "subtitle": "",
+      "description": "You’ve spent twenty-three years searching for the Siren who saved you from drowning. You finally found him; he’s a Neapolitan mafia heir, and he’s considered you his mate all along.",
+      "kind": "character",
+      "worldId": "contemporary",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b3d9de1a-1b89-4fe9-d7e3-28b1a30ce000/small",
+      "url": "https://dreamjourneyai.com/app/creation/47426a0b-4887-4879-bea4-39b52888648b",
+      "tags": [
+        "Contemporary",
+        "OC",
+        "modernday",
+        "hiddensocieties",
+        "mermaid",
+        "boyfriend",
+        "male"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "5,728 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -483,7 +592,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "5,530 messages",
+      "chatMilestone": "5,588 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -492,30 +601,30 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "bot-47426a0b-4887-4879-bea4-39b52888648b",
-      "title": "Marinos Barone",
+      "id": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
+      "title": "Lady Diana Aurelune",
       "subtitle": "",
-      "description": "You’ve spent twenty-three years searching for the Siren who saved you from drowning. You finally found him; he’s a Neapolitan mafia heir, and he’s considered you his mate all along.",
+      "description": "A daughter of one of Varrinth's great Houses. She means well. Occasionally.",
       "kind": "character",
-      "worldId": "contemporary",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b3d9de1a-1b89-4fe9-d7e3-28b1a30ce000/small",
-      "url": "https://dreamjourneyai.com/app/creation/47426a0b-4887-4879-bea4-39b52888648b",
+      "worldId": "elyndor",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/32d2db5d-f10e-4812-1e71-607957f61100/small",
+      "url": "https://dreamjourneyai.com/app/creation/b3345367-4699-4dec-a282-4baa351eb36e",
       "tags": [
-        "Contemporary",
+        "Elyndor",
+        "Fantasy",
         "OC",
-        "modernday",
-        "hiddensocieties",
-        "mermaid",
-        "boyfriend",
-        "male"
+        "female",
+        "fae",
+        "royalty",
+        "fantasy"
       ],
       "adult": false,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "5,280 messages",
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "5,356 messages",
       "lore": [],
       "moods": {
-        "setting": "modern",
+        "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -581,6 +690,37 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "title": "Thavran Korthas the Marked",
+      "subtitle": "",
+      "description": "He conquered your kingdom. That does not mean he has conquered you.",
+      "kind": "character",
+      "worldId": "araya",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
+      "url": "https://dreamjourneyai.com/app/creation/19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "tags": [
+        "Araya",
+        "Character",
+        "NSFW",
+        "OC",
+        "mythical",
+        "redemption",
+        "husband",
+        "royalty",
+        "oc"
+      ],
+      "adult": true,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "4,886 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
       "title": "Silas 'Cain' Vance",
       "subtitle": "",
@@ -601,7 +741,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,448 messages",
+      "chatMilestone": "4,458 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -640,66 +780,6 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
-      "title": "Thavran Korthas the Marked",
-      "subtitle": "",
-      "description": "He conquered your kingdom. That does not mean he has conquered you.",
-      "kind": "character",
-      "worldId": "araya",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
-      "url": "https://dreamjourneyai.com/app/creation/19ab4031-5738-4f6f-b1af-bc0477fc0b75",
-      "tags": [
-        "Araya",
-        "Character",
-        "NSFW",
-        "OC",
-        "mythical",
-        "redemption",
-        "husband",
-        "royalty",
-        "oc"
-      ],
-      "adult": true,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "4,126 messages",
-      "lore": [],
-      "moods": {
-        "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
-      "title": "Lady Diana Aurelune",
-      "subtitle": "",
-      "description": "A daughter of one of Varrinth's great Houses. She means well. Occasionally.",
-      "kind": "character",
-      "worldId": "elyndor",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/32d2db5d-f10e-4812-1e71-607957f61100/small",
-      "url": "https://dreamjourneyai.com/app/creation/b3345367-4699-4dec-a282-4baa351eb36e",
-      "tags": [
-        "Elyndor",
-        "Fantasy",
-        "OC",
-        "female",
-        "fae",
-        "royalty",
-        "fantasy"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "4,124 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
       "id": "bot-f9053e89-fc0c-4368-b16f-7faf3d4a86ad",
       "title": "Ser Finnian Reeves",
       "subtitle": "",
@@ -719,7 +799,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fandom",
-      "chatMilestone": "4,068 messages",
+      "chatMilestone": "4,102 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -749,7 +829,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "3,872 messages",
+      "chatMilestone": "3,904 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -815,6 +895,34 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-8024efc5-5a05-4e04-a414-5350b621de3e",
+      "title": "Elyndor | The Living Realm",
+      "subtitle": "",
+      "description": "Where crowns are fragile, dragons have opinions, and absolutely nobody is behaving.",
+      "kind": "scenario",
+      "worldId": "elyndor",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/571cbb19-b4db-4083-097c-56a4a529d800/small",
+      "url": "https://dreamjourneyai.com/app/creation/8024efc5-5a05-4e04-a414-5350b621de3e",
+      "tags": [
+        "Elyndor",
+        "Fantasy",
+        "anypov",
+        "fae",
+        "royalty",
+        "fantasy"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "3,140 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-387a3757-2a2c-44fc-91be-760c22590b6c",
       "title": "Elias Nyström",
       "subtitle": "",
@@ -866,7 +974,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "2,300 messages",
+      "chatMilestone": "2,554 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -894,7 +1002,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "2,276 messages",
+      "chatMilestone": "2,306 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -924,7 +1032,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "2,178 messages",
+      "chatMilestone": "2,194 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -1011,7 +1119,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "1,588 messages",
+      "chatMilestone": "1,654 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -1020,32 +1128,29 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "bot-8024efc5-5a05-4e04-a414-5350b621de3e",
-      "title": "Elyndor | The Living Realm",
-      "subtitle": "",
-      "description": "Where crowns are fragile, dragons have opinions, and absolutely nobody is behaving.",
-      "kind": "scenario",
-      "worldId": "elyndor",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/571cbb19-b4db-4083-097c-56a4a529d800/small",
-      "url": "https://dreamjourneyai.com/app/creation/8024efc5-5a05-4e04-a414-5350b621de3e",
+      "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "subtitle": "A Crown and a Witch",
+      "description": "He was raised to inherit a crown stained with the blood of witches. You were raised to conceal the magic in your veins. When you saved his life three years ago, neither of you could have anticipated what would follow.",
+      "worldId": "",
       "tags": [
-        "Elyndor",
-        "Fantasy",
-        "anypov",
-        "fae",
-        "royalty",
-        "fantasy"
+        "fantasy",
+        "historical",
+        "romance",
+        "royalty"
       ],
-      "adult": false,
-      "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "1,452 messages",
-      "lore": [],
+      "theme": "manor",
+      "kind": "character",
       "moods": {
-        "setting": "fantasy",
         "connection": "open",
+        "setting": "fantasy",
         "intensity": "tangled"
-      }
+      },
+      "title": "Crown Prince Cyprien Sorel",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
+      "adult": false,
+      "chatMilestone": "1,384 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
@@ -1068,7 +1173,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "682 messages",
+      "chatMilestone": "696 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1352,7 +1457,7 @@ window.NYX_CONTENT = {
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7bd8f09d-0d25-41fb-75db-878613bce600/small",
-      "subtitle": "12 stories"
+      "subtitle": "14 stories"
     },
     {
       "title": "Historical",
@@ -1361,7 +1466,7 @@ window.NYX_CONTENT = {
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
-      "subtitle": "7 stories"
+      "subtitle": "8 stories"
     }
   ],
   "notes": [
@@ -1520,7 +1625,7 @@ window.NYX_CONTENT = {
     {
       "id": "art-bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
       "title": "Kaiser Maximilian I of Austria",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/08e315ed-c89c-4aa0-76ff-63962fbf1b00/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/ff9393a4-6468-4bde-ba66-1677bd9e4400/small",
       "storyId": "bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
       "alt": "Kaiser Maximilian I of Austria",
       "caption": ""
@@ -1756,6 +1861,38 @@ window.NYX_CONTENT = {
       "storyId": "bot-48b7563d-cb10-45fb-8da3-9a523cda1681",
       "alt": "Princess Amélie von Lirenne",
       "caption": ""
+    },
+    {
+      "id": "art-djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
+      "storyId": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
+      "caption": "A Husband Returned",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
+      "title": "Kai Nakamura",
+      "alt": "Kai Nakamura"
+    },
+    {
+      "id": "art-djai-9805d91a-917e-40e2-93da-f8ef10420854",
+      "storyId": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
+      "caption": "Historical Fantasy",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
+      "title": "Týr Bloodaxe",
+      "alt": "Týr Bloodaxe"
+    },
+    {
+      "id": "art-djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "storyId": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "caption": "Executive Protection",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "title": "Konstantinos “Kostas” Tadros",
+      "alt": "Konstantinos “Kostas” Tadros"
+    },
+    {
+      "id": "art-djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "storyId": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "caption": "A Crown and a Witch",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
+      "title": "Crown Prince Cyprien Sorel",
+      "alt": "Crown Prince Cyprien Sorel"
     }
   ],
   "comfort": [
@@ -1766,7 +1903,8 @@ window.NYX_CONTENT = {
       "creatorUrl": "https://dreamjourneyai.com/profile/houseofnyx",
       "url": "https://dreamjourneyai.com/app/creation/45ace81b-77dd-43fa-86d1-912680977c26",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a4304ca5-3e0b-4258-c32c-ea83d6f85b00/small",
-      "note": "A High Fae lord faces the harder task of earning back a devotion he once took for granted."
+      "note": "A High Fae lord faces the harder task of earning back a devotion he once took for granted.",
+      "adult": false
     },
     {
       "id": "tadhg-donnellan",
@@ -1775,7 +1913,8 @@ window.NYX_CONTENT = {
       "creatorUrl": "https://dreamjourneyai.com/profile/houseofnyx",
       "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
-      "note": "Your boyfriend introduced you to his father. His father recognized you as his fated mate. Nobody's having a normal Christmas ever again."
+      "note": "Your boyfriend introduced you to his father. His father recognized you as his fated mate. Nobody's having a normal Christmas ever again.",
+      "adult": false
     }
   ],
   "graveyard": [
