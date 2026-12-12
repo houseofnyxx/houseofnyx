@@ -303,3 +303,42 @@
 .reader-art img{width:100%;max-height:480px;object-fit:contain;background:var(--panel);border:1px solid var(--pink);padding:8px}
 .reader-art figcaption{font:italic 22px var(--serif);color:var(--pink)}
 @media(max-width:760px){.community-grid,.reader-art{grid-template-columns:1fr}.community{padding:42px 0}.support-bar a{font-size:15px}.support-bar{padding-inline:8px}}
+
+/* Royal petition desk */
+#requests{align-items:center;padding-block:clamp(48px,7vw,105px)}
+#requests .request-intro{text-align:center;padding:0}
+.scribe{width:min(90%,320px);color:var(--pink);margin-bottom:14px}
+#request-title{font:600 clamp(52px,5.7vw,88px)/.96 var(--inscription);letter-spacing:0;color:var(--paper);margin:18px auto 32px}
+#requests .request-intro>p{margin-inline:auto}
+#requests .petition-lead{font:400 21px/1.55 var(--serif);color:#e3d6c0}
+#requests .request-reception{justify-content:center;text-align:left;border-color:#79603d;gap:18px;padding:22px 0}
+#requests .request-reception strong{font:600 30px/1 var(--inscription)}
+#requests .request-reception span{letter-spacing:.12em;text-transform:uppercase;color:var(--paper);font-size:10px}
+#requests .request-reception small{font:italic 17px var(--serif);color:var(--muted)}
+#requests .request-paper{
+ --paper:#32251c;--muted:#57432e;--pink:#77402a;color-scheme:light;color:var(--paper);
+ background:radial-gradient(ellipse at 45% 46%,#fff7db99,transparent 69%),linear-gradient(96deg,#b3814133,transparent 20%,#fff5da40 54%,transparent 86%,#94582629),#efdeb8;
+ border:1px solid #c89959;outline:1px solid #94642e;outline-offset:-10px;
+ box-shadow:inset 0 0 38px #88481247,inset 0 0 0 5px #dab679,0 0 0 4px #192c3a,0 0 0 5px #af884d,0 18px 40px #02081799;
+ padding:clamp(24px,3vw,46px)
+}
+#requests .request-paper:before{content:"";pointer-events:none;position:absolute;inset:14px;border:1px solid #97724077}
+#requests .request-paper-top{font:600 clamp(29px,3vw,44px)/1.05 var(--inscription);color:#40251c;border-bottom:1px solid #9e784a;padding-bottom:13px;gap:12px}
+#requests .request-stamp{flex:none;width:62px;height:62px;border:4px double #c07452;border-radius:48% 52% 49% 46%;background:radial-gradient(ellipse at 66% 70%,#b33c31,#7f191e 68%,#490f19);box-shadow:0 0 0 4px #8d2424,2px 5px 0 3px #531820,4px 8px 7px #47261470,inset 2px 3px 4px #4c0a15;color:#ffd48b}
+.request-stamp svg{width:74%;filter:drop-shadow(1px 2px 0 #5b1119)}
+#requests .request-availability{color:#33513d;font-weight:700;letter-spacing:.12em;font-size:10px;text-transform:uppercase;padding:0;border:0}
+#requests .request-delivery{margin-bottom:12px}
+#request-fields>label:not(.request-credit),#requests .request-moods legend{font:600 22px/1.15 var(--serif);color:#492219}
+#requests .request-paper :is(select,textarea,input:not([type=checkbox],[type=radio])){background:#fffcf045;border:0;border-bottom:1px solid #916938;border-radius:0;color:#312119;padding:9px 10px}
+#requests .request-paper ::placeholder{color:#66523e}
+#requests .request-moods label>span{border-radius:2px;color:#492b1a;border-color:#957142}
+#requests .request-moods input:checked+span,#requests .request-actions .button{background:#192f44;color:#fff0d2;border:1px solid #997045}
+#requests .request-actions .button{font:600 22px var(--inscription);padding:8px 24px}
+#requests .request-actions .button:hover{background:#70262a}
+#requests .request-actions .text-link,#requests .request-feedback{color:#64251d}
+#requests .request-actions .text-link{font-size:14px}
+#requests .request-feedback:empty{display:none}
+#requests .request-paper :focus-visible{outline:2px solid #6d281f;outline-offset:2px}
+@media(max-width:540px){#requests .request-stamp{width:44px;height:44px}#requests .request-reception button{flex-basis:90px}#requests .request-reception img{width:90px}#requests .request-paper-top{font-size:28px}}
+#request-title br{display:block}
+#requests .request-credit,#requests .request-credit span,#requests .request-credit small{color:#493321;font-size:12px}

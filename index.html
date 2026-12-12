@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;600&family=Grenze+Gotisch:wght@600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=nyx-community-1">
+  <link rel="stylesheet" href="style.css?v=nyx-scribe-1">
   <script src="core.js?v=nyx-inbox-1" defer></script>
   <script src="content.js?v=nyx-inbox-1" defer></script>
-  <script src="requests.js?v=nyx-inbox-1" defer></script>
+  <script src="requests.js?v=nyx-scribe-1" defer></script>
   <script src="gallery.js?v=nyx-inbox-1" defer></script>
   <script src="app.js?v=nyx-inbox-1" defer></script>
 <!-- Layout adapted with permission from s0ftreset/Junipurrr. -->
@@ -186,39 +186,53 @@
     </section>
     <section class="request-section section-wrap" id="requests" aria-labelledby="request-title" tabindex="-1">
       <div class="request-intro">
-        <p class="eyebrow">Scene requests · for plot purposes, obviously</p>
-        <h2 id="request-title">make it <br>my problem <span aria-hidden="true">♡</span></h2>
-        <p>have a scene living in your head rent free? a conversation they absolutely need to have? a situation that would make everyone’s lives significantly worse?</p>
-        <p class="request-invitation">tell me. unfortunately, i can probably be convinced.</p>
-        <div class="request-reception"><button type="button" id="request-cricket" aria-label="Check with Murphy, the receptionist"><img src="assets/murphy.webp" alt="Murphy, your deeply unqualified receptionist" width="160" height="110" loading="lazy"></button><p><strong>Murphy · reception</strong><span>your proposal is important to us.<br>he is sitting on it.</span></p></div>
-        <p class="request-boundaries">requests are inspiration, not a guaranteed slot. i’ll pick up the ones that click with the characters and whatever my brain is currently cooperating with. please do not mistake my enthusiasm for a release date.</p>
+        <svg class="scribe" aria-hidden="true" viewBox="0 0 320 114" fill="none" stroke="currentColor">
+          <path d="M3 89H119L129 84M317 89H201L191 84M37 94H105M283 94H215"/>
+          <g fill="currentColor" stroke="none"><use href="#gold-star" x="8" y="80" width="18" height="18"/><use href="#gold-star" x="294" y="80" width="18" height="18"/><use href="#gold-star" x="122" y="20" width="19" height="19"/><use href="#gold-star" x="198" y="56" width="13" height="13"/></g>
+          <path d="M105 75A56 56 0 0 1 215 75" stroke-dasharray="1 5" stroke-width="2"/>
+          <path d="M111 76A50 50 0 0 1 209 76"/>
+          <g stroke-linejoin="round" stroke-width="1.6">
+            <path d="M160 76Q171 37 220 5Q202 21 162 72" fill="currentColor"/>
+            <path d="M164 62Q162 43 176 28L176 39Q183 16 222 4L209 27L197 31L206 32Q196 50 182 51L188 53Q177 61 164 62Z" fill="#142c42"/>
+            <path d="M160 72Q176 36 222 4M176 44L185 25M179 42L198 34M169 54L186 45"/>
+            <path d="M148 77L136 86V103H184V86L172 77V72H148Z" fill="#173048"/>
+            <rect x="145" y="66" width="30" height="6" rx="2" fill="#84633a"/>
+            <path d="M132 107H188M140 99V88L149 81H171L180 88V99"/>
+          </g><use href="#gold-star" x="152" y="82" width="16" height="16" fill="currentColor"/>
+        </svg>
+        <p class="eyebrow">Scene requests</p>
+        <h2 id="request-title">The Royal <br>Petition Box</h2>
+        <p class="petition-lead">Have you a confession that must be overheard? A wedding that simply cannot go ahead? Perhaps a certain lord owes you an apology.</p>
+        <p class="request-invitation">Put it in writing, darling. I do love a scandal.</p>
+        <div class="request-reception"><button type="button" id="request-cricket" aria-label="Consult Sir Murphy, Keeper of the Seal"><img src="assets/murphy.webp" alt="Murphy sleeping on the job" width="160" height="110" loading="lazy"></button><p><strong>Sir Murphy</strong><span>Keeper of the Seal</span><small>Accepts bribes in biscuits.</small></p></div>
+        <p class="request-boundaries">I choose the petitions that spark a story. Even a royal seal can’t promise a release date. ♡</p>
       </div>
       <div class="request-paper">
-        <div class="request-paper-top"><span class="eyebrow">a note for Nyx</span><span class="request-stamp" aria-hidden="true">✧</span></div>
+        <div class="request-paper-top"><span>To the House of Nyx</span><span class="request-stamp" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#gold-sun"/></svg></span></div>
         <p class="request-availability" id="request-availability">inbox opening soon</p>
         <p class="request-delivery" id="request-delivery">Murphy is still setting up the inbox. You can write an idea and keep a copy, but requests aren’t being sent yet.</p>
-        <a class="button button-pink" id="request-hosted" hidden target="_blank" rel="noopener noreferrer">place this gently on my desk ↗</a>
+        <a class="button button-pink" id="request-hosted" hidden target="_blank" rel="noopener noreferrer">Seal &amp; send ↗</a>
         <form id="scene-request-form" method="post">
           <fieldset id="request-fields">
             <legend class="sr-only">Your scene request</legend>
-            <label for="request-subject">who are we bothering? <span>bot or universe · required</span></label>
+            <label for="request-subject">I. Whom does this concern? <span>bot or universe · required</span></label>
             <select id="request-subject" name="subject" required><option value="">choose your next unfortunate attachment</option></select>
-            <label for="request-idea">okay. hear me out. <span>the scene · required</span></label>
+            <label for="request-idea">II. Your petition <span>the scene · required</span></label>
             <textarea id="request-idea" name="scene" rows="4" maxlength="4000" required placeholder="Tell me where we are, what just happened, and why nobody is handling it normally."></textarea>
-            <fieldset class="request-moods"><legend>what are we doing to their day? <span>the mood · optional</span></legend><div>
-              <label><input type="radio" name="mood" value="Making it sweeter"><span>making it sweeter</span></label>
-              <label><input type="radio" name="mood" value="Making it worse"><span>making it worse</span></label>
-              <label><input type="radio" name="mood" value="Both, ideally"><span>both, ideally</span></label>
-              <label><input type="radio" name="mood" value="Let me explain"><span>let me explain</span></label>
+            <fieldset class="request-moods"><legend>III. What fate shall befall them? <span>the mood · optional</span></legend><div>
+              <label><input type="radio" name="mood" value="Making it sweeter"><span>A little mercy</span></label>
+              <label><input type="radio" name="mood" value="Making it worse"><span>Utter ruin</span></label>
+              <label><input type="radio" name="mood" value="Both, ideally"><span>A taste of both</span></label>
+              <label><input type="radio" name="mood" value="Let me explain"><span>Let me explain</span></label>
             </div></fieldset>
-            <label for="request-detail">the part i’m attached to <span>must-have detail · optional</span></label>
+            <label for="request-detail">IV. A detail to remember <span>must-have detail · optional</span></label>
             <textarea id="request-detail" name="detail" rows="2" maxlength="1500" placeholder="A line of dialogue, a particular dynamic, an extremely specific detail. I understand."></textarea>
-            <label for="request-name">who do i blame? ♡ <span>your handle · optional</span></label>
+            <label for="request-name">V. Signed by <span>your handle · optional</span></label>
             <input id="request-name" name="handle" maxlength="100" autocomplete="off" placeholder="Leave blank and remain a mysterious influence.">
-            <label class="request-credit"><input type="checkbox" name="credit" value="Yes, credit my handle if this scene is made"><span>you can credit this handle if the scene happens. <small>optional. leave your handle blank to stay unnamed.</small></span></label>
+            <label class="request-credit"><input type="checkbox" name="credit" value="Yes, credit my handle if this scene is made"><span>You may credit me by this name if the scene is written. <small>Leave the signature blank to remain anonymous.</small></span></label>
             <div hidden aria-hidden="true"><label>Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
           </fieldset>
-          <div class="request-actions"><button class="button button-pink" type="submit" id="request-send" disabled>place this gently on my desk</button><button class="text-link" type="button" id="request-copy">keep a copy</button></div>
+          <div class="request-actions"><button class="button button-pink" type="submit" id="request-send" disabled>Seal &amp; send</button><button class="text-link" type="button" id="request-copy">Keep a copy</button></div>
           <p class="request-feedback" id="request-feedback" role="status" aria-live="polite"></p>
           <div id="request-copy-fallback" hidden><label for="request-copy-text">Your request — select and copy this text</label><textarea id="request-copy-text" rows="7" readonly></textarea></div>
         </form>
