@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "50,298 messages",
+      "chatMilestone": "50,764 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "25,936 messages",
+      "chatMilestone": "25,948 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "19,898 messages"
+      "chatMilestone": "19,966 messages"
     },
     {
       "id": "rhys-mercer",
@@ -151,7 +151,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "16,500 messages",
+      "chatMilestone": "16,566 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -251,6 +251,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "12,338 messages"
+    },
+    {
       "id": "bot-48de0a0d-2cfd-46a3-8541-c29f2f576647",
       "title": "Merrick Sterling",
       "subtitle": "An Affair of Four",
@@ -307,31 +332,6 @@ window.NYX_CONTENT = {
         "connection": "established",
         "intensity": "devastating"
       }
-    },
-    {
-      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "A Matter of Discretion",
-      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
-      "worldId": "contemporary",
-      "tags": [
-        "urban",
-        "modernday",
-        "human",
-        "romance"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Konstantinos “Kostas” Tadros",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
-      "adult": false,
-      "chatMilestone": "11,578 messages"
     },
     {
       "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
@@ -477,7 +477,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "8,722 messages",
+      "chatMilestone": "8,756 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -533,7 +533,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "6,058 messages",
+      "chatMilestone": "6,060 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -562,7 +562,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "5,728 messages",
+      "chatMilestone": "5,736 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
