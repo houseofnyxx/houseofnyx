@@ -60,7 +60,7 @@
 .story-poster.poster-art{align-self:start;height:auto;min-height:0}.featured-art>.poster-art{height:auto;min-height:0}
 @media(hover:hover) and (pointer:fine){
  body{cursor:url('assets/cursor-moon.svg') 7 3,auto}
- a,button,summary,select,label:has(input[type=checkbox]),label:has(input[type=radio]),input[type=checkbox],input[type=radio],input[type=file]{cursor:url('assets/cursor-heart.svg') 16 29,pointer!important}
+ a,button,summary,select,label:has(input[type=checkbox]),label:has(input[type=radio]),input[type=checkbox],input[type=radio],input[type=file]{cursor:url('assets/cursor-star.svg') 16 16,pointer!important}
  input:not([type=checkbox]):not([type=radio]):not([type=file]),textarea,[contenteditable=true]{cursor:text}
  button:disabled,input:disabled,select:disabled{cursor:not-allowed!important}
 }
@@ -355,3 +355,27 @@
 #art-viewer::backdrop{background:#020811e6}
 #art-viewer img{display:block;width:auto;max-width:100%;max-height:80dvh;margin:0 auto 10px;object-fit:contain}
 #art-viewer .dialog-close{background:var(--bg);color:var(--pink);border-radius:50%;width:40px;height:40px;line-height:1}
+
+.starlight{position:fixed;inset:0;pointer-events:none;z-index:-1;color:#ffdda6}
+.starlight i{position:absolute;width:9px;aspect-ratio:1;opacity:.5;filter:drop-shadow(0 0 4px #ffc47899)}
+.starlight i::before{content:"";display:block;height:100%;background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+.starlight i:nth-child(1){left:3%;top:14%}
+.starlight i:nth-child(2){left:19%;top:36%}
+.starlight i:nth-child(3){left:96%;top:28%}
+.starlight i:nth-child(4){left:67%;top:16%}
+.starlight i:nth-child(5){left:39%;top:73%}
+.starlight i:nth-child(6){left:2%;top:61%}
+.starlight i:nth-child(7){left:84%;top:82%}
+.starlight i:nth-child(8){left:97%;top:91%}
+.starlight i:nth-child(9){left:14%;top:89%}
+.starlight i:nth-child(10){left:49%;top:40%}
+.starlight i:nth-child(11){left:94%;top:56%}
+.starlight i:nth-child(12){left:27%;top:9%}
+@media(prefers-reduced-motion:no-preference){
+ .starlight i{animation:nyx-twinkle 6s ease-in-out infinite}
+}
+.starlight i:nth-child(even){width:6px;animation-delay:-3s;animation-duration:7s}
+.starlight i:nth-child(3n){width:12px;animation-delay:-1.5s;animation-duration:8s}
+.starlight i:nth-child(5n){animation-delay:-5s}
+@keyframes nyx-twinkle{0%,60%,100%{opacity:.22;transform:scale(.75)}80%{opacity:.88;transform:scale(1.08)}}
+.world-card:hover .card-save,.card-save:focus-visible,.card-save[aria-pressed=true]{color:#ffda8b;border-color:#e8bb73;text-shadow:0 0 7px #ffc67288}
