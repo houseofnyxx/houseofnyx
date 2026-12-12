@@ -65,11 +65,14 @@
  if(n.image){
    const frame=portrait(n);
    const image=$('img',frame);
-   if(image)image.alt=n.id==='ansel'?'Ansel’s golden eye and embroidered eyepatch':n.id==='morryn'?'A raven offering a silver bracelet at a rain-streaked window':n.title;
+   if(image)image.alt=n.id==='ansel'?'A golden eye and embroidered eyepatch':n.id==='morryn'?'A raven offering a silver bracelet at a rain-streaked window':n.title;
    frame.removeAttribute('aria-hidden');
    a.append(frame);
  }
- const top=el('div','note-top');top.append(el('h3','',n.title),el('span','status-pill',stageNames[n.status]||n.status||'Being written'));a.append(top);if(n.subtitle)a.append(el('p','note-subtitle',n.subtitle));a.append(el('p','note-body',n.description));const s=content.worlds.find(s=>s.id===n.storyId);if(s)a.append(link('Open the story →',storyLink(s),'text-link'));else if(C.safeUrl(n.url))a.append(link('Take a peek →',C.safeUrl(n.url),'text-link',true));return a}
+ const initials=n.id==='ansel'?'A.':n.title.trim().split(/\s+/).map(word=>word[0].toUpperCase()+'.').join('');
+ a.append(el('h3','',initials));
+ return a;
+ }
  function renderNotes(){const notes=publicContent().notes.filter(n=>n.status!=='Shelved'&&C.onMain(n)&&!content.worlds.some(s=>s.id===n.storyId&&!C.onMain(s)));const live=notes.filter(n=>n.status!=='Finished'),done=notes.filter(n=>n.status==='Finished');$('#desk-notes').replaceChildren(...live.map(noteCard));if(!live.length)$('#desk-notes').append(el('p','desk-empty','Murphy is guarding the next manuscript.'));$('#released-notes').replaceChildren();if(done.length)$('#released-notes').append(el('h3','released-heading','Escaped the drafts'),...done.map(noteCard))}
  function renderComfort(){
   const grid=$('#comfort-grid');grid.replaceChildren();
