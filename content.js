@@ -1530,7 +1530,7 @@ window.NYX_CONTENT = {
   "home": {
     "requestStatus": "open",
     "requestEndpoint": "https://formspree.io/f/mjyryjev",
-    "note": "If he calls you by your title in public and your given name when he’s angry, I probably wrote him. All bots are AnyPOV unless otherwise stated. Tap ♡ to save a story on this device.",
+    "note": "Welcome to the House of Nyx. Feast, imbibe, and enjoy your time in its halls.",
     "featuredId": "vaelric-draven",
     "featuredNote": "Personally, I’d let him finish the apology before telling him to kneel.",
     "spotifyUrl": "https://open.spotify.com/playlist/6m6nhFfGouJQhuAxvkdTUx",
