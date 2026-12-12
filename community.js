@@ -3,13 +3,13 @@
   const byId = id => document.getElementById(id);
   const home = window.NYX_CONTENT.home;
   const endpoint = window.NyxCore.requestEndpoint(home.requestEndpoint);
-  // Add reviewed artwork only. Each entry has image, alt, title and credit.
-  const approvedArt = [{
-    image: 'assets/player-art-01.webp',
-    alt: 'A silver-haired elf and a dark-haired elf gaze at one another beside a glowing fireplace.',
-    title: 'from: juni',
-    credit: ''
-  }];
+  // Approved artwork in display order. Titles and credits are optional.
+  const approvedArt = [
+    {image: 'assets/readers-banquet.webp', alt: 'Two elves exchange a glance at a candlelit banquet.'},
+    {image: 'assets/readers-dusk.webp', alt: 'A woman in pearls and a man in a gold-trimmed uniform sit together at dusk.'},
+    {image: 'assets/readers-cafe.webp', alt: 'A couple hold hands over pastries beside a rain-streaked window.'},
+    {image: 'assets/readers-twins.webp', alt: 'Two parents cradle sleeping twins by candlelight.'}
+  ];
   const viewer = byId('art-viewer');
   for (const item of approvedArt) {
     const figure = document.createElement('figure');
@@ -21,7 +21,7 @@
     caption.textContent = [item.title, item.credit].filter(Boolean).join(' · ');
     const open = document.createElement('button');
     open.type = 'button';
-    open.setAttribute('aria-label', 'Enlarge ' + item.title);
+    open.setAttribute('aria-label', 'Enlarge ' + (item.title || item.alt));
     open.setAttribute('aria-haspopup', 'dialog');
     open.append(image);
     open.onclick = () => {
@@ -31,7 +31,8 @@
       viewer.querySelector('a').href = image.src;
       viewer.showModal();
     };
-    figure.append(open, caption);
+    figure.append(open);
+    if (caption.textContent) figure.append(caption);
     byId('reader-art').append(figure);
   }
   byId('art-intro').hidden = approvedArt.length > 0;
