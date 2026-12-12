@@ -401,3 +401,7 @@
 .nyx-profiles a:hover,.nyx-profiles a:focus-visible{border-color:#ffda8b;box-shadow:0 0 16px #edca9833;outline:2px solid #ffda8b;outline-offset:2px}
 #find-me p{font:italic 22px/1.5 var(--serif);margin:24px 0 0}
 #find-me p strong{display:inline-block;color:var(--pink);user-select:all}
+
+.album-preview{width:min(100%,760px);margin:clamp(28px,4vw,52px) auto 24px;text-align:center}
+.album-preview a,.album-preview img{display:block;width:100%;height:auto}
+.album-preview figcaption{margin-top:14px;font:600 clamp(32px,3vw,44px)/1.1 var(--inscription);color:var(--paper)}
