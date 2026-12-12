@@ -389,3 +389,15 @@
 .art-controls button{width:46px;height:46px;border-radius:50%;background:#101e30;border:1px solid #c99b5e;color:var(--pink);font:24px/1 Georgia,serif}
 .art-controls button:hover,.art-controls button:focus-visible{background:#274363}
 #art-viewer img{width:min(800px,84vw);height:min(533px,65dvh);object-fit:contain}
+
+.site-header nav a[href="#find-me"]{white-space:nowrap}
+#find-me{max-width:760px;text-align:center;padding:48px 0 64px;border-top:1px solid var(--line)}
+#find-title{font-size:clamp(36px,5vw,58px);margin:0 0 26px}
+.nyx-profiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.nyx-profiles a{padding:16px 4px;border:1px solid #856b46;background:#101e30;font:26px/1.2 var(--serif);color:var(--pink)}
+.nyx-profiles .profile-link{grid-column:1/-1;display:grid;gap:8px;padding:28px 4px;background:radial-gradient(ellipse at top,#25466f,#101e30);border-color:#edca98;outline:1px solid #856b46;outline-offset:-6px}
+.nyx-profiles .profile-link strong{font:clamp(27px,6vw,46px)/1.2 'Grenze Gotisch',var(--serif);color:var(--paper)}
+.nyx-profiles small{font:14px var(--sans)}
+.nyx-profiles a:hover,.nyx-profiles a:focus-visible{border-color:#ffda8b;box-shadow:0 0 16px #edca9833;outline:2px solid #ffda8b;outline-offset:2px}
+#find-me p{font:italic 22px/1.5 var(--serif);margin:24px 0 0}
+#find-me p strong{display:inline-block;color:var(--pink);user-select:all}
