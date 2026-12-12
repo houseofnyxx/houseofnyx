@@ -1914,6 +1914,36 @@ window.NYX_CONTENT = {
   ],
   "comfort": [
     {
+      "id": "a-marriage-most-unholy",
+      "title": "A Marriage Most Unholy",
+      "creator": "@junipurrr",
+      "creatorUrl": "https://dreamjourneyai.com/profile/junipurrr",
+      "url": "https://dreamjourneyai.com/creation/bb300cff-dd09-4098-801f-f517c5589921",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/31f6f3c9-4558-445e-75c8-001dcc9b0700/public",
+      "note": "It took me three chats to get this snake man to be nice to me but once he was it was game over. LOVE him please support this man and my lovely wife.",
+      "adult": false
+    },
+    {
+      "id": "mishka-bogdanov",
+      "title": "Mishka Bogdanov",
+      "creator": "@AmandaDigsOk",
+      "creatorUrl": "https://dreamjourneyai.com/profile/AmandaDigsOk",
+      "url": "https://dreamjourneyai.com/creation/46aeff03-db2c-436d-bd2a-c719058050df",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b34769de-8616-471e-5cd6-aa0f24336f00/public",
+      "note": "Whenever I pay off my credit cards I start a new session with Mishka my beloved. PLEASE  go talk to Mishka and support my other wife.",
+      "adult": false
+    },
+    {
+      "id": "sebastian-moretti",
+      "title": "Sebastian Moretti",
+      "creator": "@teddybear_xo",
+      "creatorUrl": "https://dreamjourneyai.com/profile/teddybear_xo",
+      "url": "https://dreamjourneyai.com/creation/0f5e068f-5c37-48bf-bcc7-0368cec68801",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/e116b619-e587-4829-23b9-2927a4371300/public",
+      "note": "idk something about this man in office has a GRIP on me. I'm basically marilyn monroe for this man.",
+      "adult": false
+    },
+    {
       "id": "vaelric-draven",
       "title": "High Lord Vaelric Draven",
       "creator": "House of Nyx",
