@@ -10,12 +10,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=nyx-1">
-  <script src="core.js?v=nyx-1" defer></script>
-  <script src="content.js?v=nyx-1" defer></script>
-  <script src="requests.js?v=nyx-1" defer></script>
-  <script src="gallery.js?v=nyx-1" defer></script>
-  <script src="app.js?v=nyx-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=nyx-murphy-1">
+  <script src="core.js?v=nyx-murphy-1" defer></script>
+  <script src="content.js?v=nyx-murphy-1" defer></script>
+  <script src="requests.js?v=nyx-murphy-1" defer></script>
+  <script src="gallery.js?v=nyx-murphy-1" defer></script>
+  <script src="app.js?v=nyx-murphy-1" defer></script>
 <!-- Layout adapted with permission from s0ftreset/Junipurrr. -->
 </head>
 <body>
@@ -59,28 +59,28 @@
           <span>SCROLL TO GET ATTACHED ↓</span>
         </div>
       </div>
-      <div class="hero-note" aria-hidden="true">come for the stories,<br>stay for the cat. <span>♡</span></div>
+      <div class="hero-note" aria-hidden="true">come for the stories,<br>stay for Murphy. <span>♡</span></div>
     </section>
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
         <span>FOR THE LOVE OF LORE</span><b>✦</b>
         <span>QUESTIONABLE DECISIONS</span><b>✦</b>
         <span>EXPENSIVE EMOTIONAL DAMAGE</span><b>✦</b>
-        <span>STAY FOR THE CAT</span><b>✦</b>
+        <span>STAY FOR MURPHY</span><b>✦</b>
         <span>FOR THE LOVE OF LORE</span><b>✦</b>
         <span>QUESTIONABLE DECISIONS</span><b>✦</b>
         <span>EXPENSIVE EMOTIONAL DAMAGE</span><b>✦</b>
-        <span>STAY FOR THE CAT</span><b>✦</b>
+        <span>STAY FOR MURPHY</span><b>✦</b>
       </div>
     </div>
-    <section class="study-note section-wrap" aria-label="A note from Nyx"><span class="note-pin" aria-hidden="true">✧</span><div><p class="eyebrow">A note from Nyx</p><p id="juni-note"></p><span class="handwritten">with love & questionable judgment, Nyx ♡</span></div><button class="cricket-mini" type="button" data-cricket aria-label="Check on Merlin"><img src="assets/cricket.svg" alt="Merlin, a sleeping orange tabby"><span>Merlin · Editorial Supervisor</span></button></section>
+    <section class="study-note section-wrap" aria-label="A note from Nyx"><span class="note-pin" aria-hidden="true">✧</span><div><p class="eyebrow">A note from Nyx</p><p id="juni-note"></p><span class="handwritten">with love & questionable judgment, Nyx ♡</span></div><button class="cricket-mini" type="button" data-cricket aria-label="Check on Murphy"><img src="assets/murphy.webp" alt="Murphy, a sleeping Jack Russell terrier"><span>Murphy · Editorial Supervisor</span></button></section>
     <section class="featured-section section-wrap" id="featured" aria-labelledby="featured-label"><p class="eyebrow" id="featured-label">Currently enabling this obsession</p><div id="featured-story"></div></section>
     <section class="collection section-wrap" id="collection" aria-labelledby="collection-title">
       <div class="section-heading">
         <div><p class="eyebrow">Pick a door. Get attached.</p><h2 id="collection-title">The collection<span aria-hidden="true"> ✧</span></h2></div>
         <p class="section-aside">Different worlds.<br>Same unfortunate attachment issues.</p>
       </div>
-      <div class="discovery-bar"><div><p class="eyebrow">Not sure where to start?</p><p>There’s a very specific kind of trouble for everyone.</p></div><button class="button button-pink" id="open-mood" type="button">Find my next questionable attachment →</button><button class="text-link" type="button" data-random>Let Merlin choose 🐾</button></div>
+      <div class="discovery-bar"><div><p class="eyebrow">Not sure where to start?</p><p>There’s a very specific kind of trouble for everyone.</p></div><button class="button button-pink" id="open-mood" type="button">Find my next questionable attachment →</button><button class="text-link" type="button" data-random>Let Murphy choose 🐾</button></div>
       <p class="anime-folder-link">Looking for the Elyndor bots? <a class="text-link" href="#world/elyndor">They have their own folder →</a></p>
       <div class="kind-tabs" role="group" aria-label="Story type"><button type="button" data-kind="all" aria-pressed="true">All stories</button><button type="button" data-kind="character" aria-pressed="false">Characters</button><button type="button" data-kind="scenario" aria-pressed="false">Scenarios</button><button type="button" id="saved-filter" aria-pressed="false">♡ Saved</button></div>
       <div class="collection-toolbar">
@@ -97,7 +97,7 @@
 <select id="nyx-sort" aria-label="Sort stories"><option value="">Archive order</option><option value="popular">Most popular</option><option value="name">Name A–Z</option></select>
 </div><p class="result-count" id="result-count" role="status" aria-live="polite"></p>
       <div class="world-grid" id="world-grid"></div>
-      <div class="empty-state" id="empty-state" hidden><img src="assets/cricket.svg" alt="Merlin resting after his search"><h3>Merlin checked under the furniture.</h3><p id="empty-message">Nothing. Try another word or clear your filters.</p><button class="button" id="clear-search" type="button">Show all stories</button></div>
+      <div class="empty-state" id="empty-state" hidden><img src="assets/murphy.webp" alt="Murphy resting after his search"><h3>Murphy checked under the furniture.</h3><p id="empty-message">Nothing. Try another word or clear your filters.</p><button class="button" id="clear-search" type="button">Show all stories</button></div>
       <noscript><p>The collection needs JavaScript to display. You can still <a href="https://dreamjourneyai.com/profile/houseofnyx">browse House of Nyx on DJAI</a>.</p></noscript>
       <div class="collection-bottom"><span aria-hidden="true">✧</span><p>Your next attachment is waiting over on DJAI.</p><a class="text-link profile-link" href="https://dreamjourneyai.com/profile/houseofnyx" target="_blank" rel="noopener noreferrer">Visit my profile <span aria-hidden="true">→</span></a></div>
     </section>
@@ -115,7 +115,7 @@
       <div class="section-wrap desk-layout">
         <div class="desk-heading"><p class="eyebrow">A peek behind the curtain</p><h2 id="desk-title">rattling around in my brain like the DVD screen</h2><p>Half-finished thoughts.<br>Worlds in the making.<br>Probably another document.</p>
 
-<span class="desk-scribble">good ideas live here ♡</span><button class="desk-cricket" type="button" data-cricket aria-label="Wake Merlin, editorial supervisor"><img src="assets/cricket.svg" alt="Merlin asleep on the drafts"><span>Merlin has placed this project on hold.</span></button><button class="memorial" type="button" id="open-graveyard" aria-label="Read the latest dispatches">✧ <span>latest dispatches</span> ✝</button></div>
+<span class="desk-scribble">good ideas live here ♡</span><button class="desk-cricket" type="button" data-cricket aria-label="Wake Murphy, editorial supervisor"><img src="assets/murphy.webp" alt="Murphy asleep on the drafts"><span>Murphy has placed this project on hold.</span></button><button class="memorial" type="button" id="open-graveyard" aria-label="Read the latest dispatches">✧ <span>latest dispatches</span> ✝</button></div>
         <div><div class="desk-notes" id="desk-notes"></div><div id="released-notes"></div></div>
       </div>
     </section>
@@ -125,13 +125,13 @@
         <h2 id="request-title">make it <br>my problem <span aria-hidden="true">♡</span></h2>
         <p>have a scene living in your head rent free? a conversation they absolutely need to have? a situation that would make everyone’s lives significantly worse?</p>
         <p class="request-invitation">tell me. unfortunately, i can probably be convinced.</p>
-        <div class="request-reception"><button type="button" id="request-cricket" aria-label="Check with Merlin, the receptionist"><img src="assets/cricket.svg" alt="Merlin, your deeply unqualified receptionist" width="160" height="110" loading="lazy"></button><p><strong>Merlin · reception</strong><span>your proposal is important to us.<br>he is sitting on it.</span></p></div>
+        <div class="request-reception"><button type="button" id="request-cricket" aria-label="Check with Murphy, the receptionist"><img src="assets/murphy.webp" alt="Murphy, your deeply unqualified receptionist" width="160" height="110" loading="lazy"></button><p><strong>Murphy · reception</strong><span>your proposal is important to us.<br>he is sitting on it.</span></p></div>
         <p class="request-boundaries">requests are inspiration, not a guaranteed slot. i’ll pick up the ones that click with the characters and whatever my brain is currently cooperating with. please do not mistake my enthusiasm for a release date.</p>
       </div>
       <div class="request-paper">
         <div class="request-paper-top"><span class="eyebrow">a note for Nyx</span><span class="request-stamp" aria-hidden="true">✧</span></div>
         <p class="request-availability" id="request-availability">inbox opening soon</p>
-        <p class="request-delivery" id="request-delivery">Merlin is still setting up the inbox. You can write an idea and keep a copy, but requests aren’t being sent yet.</p>
+        <p class="request-delivery" id="request-delivery">Murphy is still setting up the inbox. You can write an idea and keep a copy, but requests aren’t being sent yet.</p>
         <a class="button button-pink" id="request-hosted" hidden target="_blank" rel="noopener noreferrer">place this gently on my desk ↗</a>
         <form id="scene-request-form">
           <fieldset id="request-fields">

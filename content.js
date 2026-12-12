@@ -1415,9 +1415,9 @@ window.NYX_CONTENT = {
     "spotifyTitle": "The Conservatory Waltz",
     "spotifyNote": "For the ball where you promised yourself you wouldn’t dance with him again.",
     "cricketMessages": [
-      "The archivist recommends a slow burn.",
-      "Your library book is overdue.",
-      "One more chapter. Nobody has to know."
+      "Murphy recommends a slow burn and a very long walk.",
+      "Murphy buried your bookmark in the garden.",
+      "One more chapter. Then we play fetch."
     ]
   },
   "gallery": [
