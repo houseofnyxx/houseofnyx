@@ -1,50 +1,13 @@
-# House of Nyx — Character Archive
+# House of Nyx
 
-A responsive Gothic Royal Archive × Romantic Dark Academia website, ready for **free GitHub Pages hosting**. No npm, build commands, or paid services required.
+The Sapphire Conservatory is a static GitHub Pages site. The layout, interactions, studio and decorative SVGs are adapted with permission from [Junipurrr](https://github.com/s0ftreset/Junipurrr). The story catalog, links, music and archivist portrait belong to this edition.
 
-## Publish to GitHub Pages (beginner friendly)
+## Updating the collection
 
-1. Sign in at https://github.com and click **+ → New repository**.
-2. Name it `house-of-nyx`, select **Public**, and click **Create repository**.
-3. Choose **uploading an existing file** (or **Add file → Upload files**).
-4. Upload `index.html`, `styles.css`, `app.js`, `data.js`, `README.md` and the `assets` folder (if it contains images). **Upload the files themselves, not the ZIP.** Keep all four main website files in the repository's top level.
-5. Click **Commit changes**.
-6. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**; select `main` and `/ (root)` and click **Save**.
-7. After GitHub finishes publishing (usually a few minutes), visit `https://YOUR-USERNAME.github.io/house-of-nyx/`.
+Edit content.js or open Creator desk in the footer. The desk saves drafts in the current browser. Export content.js and commit the replacement to publish edits. Reload after publishing and check the published preview. The adult prompt controls display only. Everything in the repository is public.
 
-## Preview on your computer
+The worlds list contains individual stories. Collections group stories by worldId. Notes appear on the writing desk. Gallery items link to storyId. The historical category uses the inherited fandom key. The dispatches dialog uses the graveyard list.
 
-Double-click `index.html` to open it in your browser. The gallery, filters, profiles, and updates work without a server.
+Requests open a public GitHub issue draft for the reader to review. No issue is created until the reader submits it on GitHub. Leave the playlist blank to play the original waltz.
 
-## Add your own bot
-
-1. Open `data.js` on GitHub and click the pencil **Edit** icon.
-2. Copy an existing entry inside `window.NYX_CHARACTERS`, paste it after another entry (separated by a comma), and change the values.
-3. Each `id` must be unique, lowercase and hyphenated (e.g. `my-new-bot`).
-4. Set `url` to your full DreamJourneyAI bot link (e.g. `https://...`). Until you do, the profile shows "Character link coming soon."
-5. Add a portrait image to the `assets` folder via GitHub's **Add file → Upload files**, then set `image: 'assets/my-bot.jpg'` in the entry. Use your own art and compress large images for faster loading. Portraits look best around 3:4 or 4:5.
-6. Click **Commit changes**. GitHub Pages will publish the update automatically.
-
-## Add a news/update entry
-
-In `data.js`, add an object to `window.NYX_UPDATES`:
-
-```js
-{date:'NOV 15, 2026',category:'NEW ARRIVAL',title:'A new soul enters',text:'Meet our newest character.'}
-```
-
-Put the newest entry first. Commit the file.
-
-## Customize branding
-
-- Change homepage copy in `index.html`.
-- Change colors at the beginning of `styles.css` (`:root` variables).
-- The homepage currently uses an original CSS gradient and ornamental typography. To add your own banner, upload it to `assets/` and modify `.hero` in `styles.css` to include `background-image: linear-gradient(...), url('assets/banner.jpg'); background-size: cover; background-position: center;`.
-- All example character entries are **starter content** and should be reviewed and replaced with your preferred text, images, and links.
-
-## Technical notes
-
-- Static HTML/CSS/vanilla JS; no build process or dependencies except optional Google Fonts.
-- Responsive layout, searchable/filterable gallery, accessible native profile dialogs, updates section, mobile navigation, deep-linkable character profiles.
-- The `esc()` helper escapes user-visible text from `data.js`. Only add links/images you trust.
-- GitHub Pages is public hosting: do not put private information or API keys in the files.
+For local testing run python3 -m http.server 8000 from this directory. Open the local server in your browser. No build is needed.
