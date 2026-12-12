@@ -115,7 +115,7 @@
     const view = byId('detail-view');
     view.className = 'detail-view gallery-view';
     const header = node('header', 'gallery-head');
-    header.append(node('h1', '', 'The camera roll'), albumPicker(content, storyId));
+    header.append(node('h1', '', 'The Portrait Hall'), albumPicker(content, storyId));
     view.replaceChildren(anchor('← Back to the stories', '#collection'), header);
     if (photos.length) {
       view.append(viewer());
@@ -123,7 +123,7 @@
     } else {
       view.append(node('p', 'gallery-empty', 'No photos in this album yet.'));
     }
-    document.title = 'The camera roll · House of Nyx';
+    document.title = 'The Portrait Hall · House of Nyx';
   }
   window.NyxGallery = {render};
 })();

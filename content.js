@@ -2,13 +2,13 @@ window.NYX_CONTENT = {
   "schemaVersion": 2,
   "profileUrl": "https://dreamjourneyai.com/profile/houseofnyx",
   "discord": "",
-  "about": "I like court politics, second chances, and men who owe you an extraordinarily good apology. Most of my bots are AnyPOV unless otherwise stated. ♡",
+  "about": "I’m Nyx. I write court intrigues, slow burns, and terrible men with excellent manners. Give me a knight who can swear his life away in front of a hundred witnesses and still can’t say “stay” when the door closes. I’ll give him forty messages to work up the nerve.",
   "worlds": [
     {
       "id": "vaelric-draven",
       "title": "High Lord Vaelric Draven",
-      "subtitle": "A Fae Court Romance",
-      "description": "A High Fae lord faces the harder task of earning back a devotion he once took for granted.",
+      "subtitle": "The Price of Devotion",
+      "description": "Once, he could have asked anything of you. Now the High Lord of the Fae must ask whether you’ll hear him out.",
       "kind": "character",
       "worldId": "elyndor",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a4304ca5-3e0b-4258-c32c-ea83d6f85b00/small",
@@ -40,7 +40,7 @@ window.NYX_CONTENT = {
       "id": "khar-arzhan",
       "title": "Khar Arzhan",
       "subtitle": "The Conqueror",
-      "description": "As the capital falls, the gods bind your fate to the conqueror who brought down the empire.",
+      "description": "The capital falls before sunset. By nightfall, the gods have bound you to the man who took it.",
       "kind": "character",
       "worldId": "the-ashkari",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9a60c9e1-4c27-408d-ecfb-f81aa83ef300/small",
@@ -71,8 +71,8 @@ window.NYX_CONTENT = {
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
       "url": "https://dreamjourneyai.com/app/creation/045cc0ec-b6fd-4855-b54c-7957de1f5174",
-      "subtitle": "A Husband Returned",
-      "description": "Until death did us part.",
+      "subtitle": "Till Death Do Us Part",
+      "description": "Five years after you lost your husband, he’s standing on your doorstep in the rain. He has a very good reason for disappearing. Ask him why he stayed gone.",
       "worldId": "contemporary",
       "tags": [
         "urban",
@@ -99,8 +99,8 @@ window.NYX_CONTENT = {
     {
       "id": "rhys-mercer",
       "title": "Rhys Mercer || Atlas ☆",
-      "subtitle": "The Rift Hunter",
-      "description": "A charismatic streamer and Rift Hunter turns a questionable plan into his next great adventure.",
+      "subtitle": "A Hunter’s Wager",
+      "description": "Rhys knows better than to let his viewers talk him into a bad idea. Unfortunately, the Rift Hunter is live, and the chat is persuasive.",
       "kind": "character",
       "worldId": "realmsunder",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/aa256b92-c774-4f4c-d799-32a55e8d3100/small",
@@ -131,8 +131,8 @@ window.NYX_CONTENT = {
     {
       "id": "etienne-de-capet",
       "title": "King Étienne de Capet",
-      "subtitle": "The King of France",
-      "description": "A medieval king accustomed to obedience finds himself asking for something he cannot command.",
+      "subtitle": "By His Majesty’s Leave",
+      "description": "All France answers when Étienne calls. Tonight he must wait for your answer like any other man.",
       "kind": "character",
       "worldId": "historical",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
@@ -162,8 +162,8 @@ window.NYX_CONTENT = {
     {
       "id": "divine-tapestry",
       "title": "The Divine Tapestry",
-      "subtitle": "A Mythic Romance Scenario",
-      "description": "Promised to the God of Light, you find your fate entwined with Death instead.",
+      "subtitle": "Betrothed to the Light",
+      "description": "The God of Light has your hand in promise. Death, it seems, has other plans for the wedding.",
       "kind": "scenario",
       "worldId": "the-divine-tapestry",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a64dd958-06c0-47cb-5fd1-c3b2c4b08c00/small",
@@ -194,8 +194,8 @@ window.NYX_CONTENT = {
     {
       "id": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
       "url": "https://dreamjourneyai.com/app/creation/9805d91a-917e-40e2-93da-f8ef10420854",
-      "subtitle": "Historical Fantasy",
-      "description": "\"Your mother calls me a monster. Shall we see if she's right?\"",
+      "subtitle": "The Monster at Court",
+      "description": "“Your mother calls me a monster. Shall we see if she’s right?”",
       "worldId": "historical",
       "tags": [
         "historical",
@@ -222,7 +222,7 @@ window.NYX_CONTENT = {
       "id": "adrian-kane",
       "title": "Dr. Adrian Kane",
       "subtitle": "The Professor and the Prince",
-      "description": "McLuhan University’s new Classical Studies professor has a second life as the heir to Lirenne.",
+      "description": "At McLuhan University, you may call him Dr. Kane. In Lirenne, you’ll have to bow.",
       "kind": "character",
       "worldId": "lirenne",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9bf3be89-b78e-4e09-c8c9-8b753af12a00/small",
@@ -253,8 +253,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-48de0a0d-2cfd-46a3-8541-c29f2f576647",
       "title": "Merrick Sterling",
-      "subtitle": "",
-      "description": "Your spouses have been cheating with each other for a year. Merrick just found out, and now he’s at your door with proof.",
+      "subtitle": "An Affair of Four",
+      "description": "Your spouses have been sleeping together for a year. Merrick found out tonight. He’s at your door with the proof.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7bd8f09d-0d25-41fb-75db-878613bce600/small",
@@ -282,8 +282,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-70495861-b588-41fe-900f-150beba74c1c",
       "title": "Duke Roan Galewynd",
-      "subtitle": "",
-      "description": "Your husband, The Stag of Galewynd, has returned from war with scars, songs written in his honor, and a princess waiting in the wings. Roan would very much like to know why everyone keeps trying to replace his spouse.",
+      "subtitle": "The Stag Comes Home",
+      "description": "Your husband returns from war to find the court has all but chosen his next bride. Roan has one objection. He’s already married to you.",
       "kind": "character",
       "worldId": "edrath",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/072ed223-cf7e-4aed-fe6e-f36db68da100/small",
@@ -311,8 +311,8 @@ window.NYX_CONTENT = {
     {
       "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
       "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "Executive Protection",
-      "description": "Your family hired him to keep you safe, not to entertain your bullshit.",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
       "worldId": "contemporary",
       "tags": [
         "urban",
@@ -336,8 +336,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
       "title": "War Prince Hael Koa",
-      "subtitle": "",
-      "description": "The Wolf of Lorath does not beg, bargain, or accept rejection with dignity. He arrives with an army at his back and a marriage contract in his hand. War Prince Hael Koa offers you his protection. If you refuse… he’ll make it impossible to refuse.",
+      "subtitle": "The Wolf’s Suit",
+      "description": "Hael has brought a marriage contract and an army. Apparently, the Wolf of Lorath took your refusal rather badly.",
       "kind": "character",
       "worldId": "daril",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
@@ -366,8 +366,8 @@ window.NYX_CONTENT = {
     {
       "id": "tadhg-donnellan",
       "title": "Tadhg Donnellan",
-      "subtitle": "The Reluctant Gentleman",
-      "description": "Your boyfriend introduced you to his father. His father recognized you as his fated mate. Nobody's having a normal Christmas ever again.",
+      "subtitle": "An Unwelcome Bond",
+      "description": "You came home for Christmas to meet your boyfriend’s father. Tadhg took one look at you and recognized his fated mate. Merry Christmas.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
@@ -404,8 +404,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
       "title": "Kaiser Maximilian I of Austria",
-      "subtitle": "",
-      "description": "His Majesty requests your attention. Refusal may only encourage him.",
+      "subtitle": "An Imperial Summons",
+      "description": "His Imperial Majesty requests the pleasure of your company. You’ve begun to suspect he enjoys being kept waiting.",
       "kind": "character",
       "worldId": "historical",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/ff9393a4-6468-4bde-ba66-1677bd9e4400/small",
@@ -432,8 +432,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-da294dee-14e8-4917-9a43-5383096490d0",
       "title": "Imperator Magnus Claudius",
-      "subtitle": "",
-      "description": "Two years ago, you spent one night with a legionnaire named Lucian, and had his child. Now you work in the palace of Varellia's ruthless Imperator, and he looks strangely familiar.",
+      "subtitle": "The Legionnaire’s Secret",
+      "description": "Two years ago, a legionnaire named Lucian gave you a child. Today, in the palace of Varellia, you recognize his face on the throne.",
       "kind": "character",
       "worldId": "historical",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0fd2daea-21aa-4be2-831d-76777bbc0800/small",
@@ -459,8 +459,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-4c503380-e072-4ed2-b412-d23b1ddd5a6e",
       "title": "Cain Mordaunt",
-      "subtitle": "",
-      "description": "Death wears a tailored suit, runs a billion-dollar empire, and has spent five centuries searching for one lost soul. Cain Mordaunt is charming, possessive, dangerously devoted... and married. He promised not to hate humanity. He barely succeeds.",
+      "subtitle": "Five Centuries of Mourning",
+      "description": "Death wears a tailored suit and has spent five centuries searching for one lost soul. There’s the small matter of his wedding ring.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/25ade57c-2c4a-4987-aed0-66d3e40b7b00/small",
@@ -488,8 +488,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
       "title": "Caer Avar",
-      "subtitle": "",
-      "description": "Welcome to Caer Avar: prestigious dragon academy, mountain deathtrap, and home of the Ascendant Year. Survive training, make questionable friends, avoid becoming a diplomatic incident, and maybe earn the right to face the Calling.",
+      "subtitle": "The Ascendant Year",
+      "description": "Survive the Ascendant Year at Caer Avar and you may earn the right to face the Calling. Try to avoid a diplomatic incident on the way up.",
       "kind": "scenario",
       "worldId": "elyndor",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/d40538e8-99c7-478d-f392-71b785929000/small",
@@ -515,8 +515,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
       "title": "Lachlan MacLeod",
-      "subtitle": "",
-      "description": "Scotland's most dangerous billionaire just looked at you once... and quietly decided you belong in his world.",
+      "subtitle": "A Scottish Affair",
+      "description": "One glance was enough for Lachlan MacLeod to decide you belong in his life. Scotland’s most dangerous billionaire has yet to consult you.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7fbe2ab2-a549-4c48-b2d5-586c8a3c6700/small",
@@ -544,8 +544,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-47426a0b-4887-4879-bea4-39b52888648b",
       "title": "Marinos Barone",
-      "subtitle": "",
-      "description": "You’ve spent twenty-three years searching for the Siren who saved you from drowning. You finally found him; he’s a Neapolitan mafia heir, and he’s considered you his mate all along.",
+      "subtitle": "The Siren of Naples",
+      "description": "For twenty-three years you’ve searched for the siren who saved you from drowning. The heir to a Neapolitan crime family has known you were his mate for just as long.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b3d9de1a-1b89-4fe9-d7e3-28b1a30ce000/small",
@@ -573,8 +573,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-449a0a71-4b36-4ee5-8fb5-1e1a3582de77",
       "title": "King Kyros Lysandor",
-      "subtitle": "",
-      "description": "The crown fell to him. The council chose you. Neither of you had a choice.",
+      "subtitle": "The Council’s Choice",
+      "description": "Kyros inherited a crown. His council chose you to share it. The two of you are the last people anyone thought to ask.",
       "kind": "character",
       "worldId": "thaloria",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f1c8276-8199-47dc-228c-ec6c82447d00/small",
@@ -603,8 +603,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
       "title": "Lady Diana Aurelune",
-      "subtitle": "",
-      "description": "A daughter of one of Varrinth's great Houses. She means well. Occasionally.",
+      "subtitle": "A Lady of Varrinth",
+      "description": "Lady Diana comes from one of Varrinth’s great Houses. She means well. Occasionally.",
       "kind": "character",
       "worldId": "elyndor",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/32d2db5d-f10e-4812-1e71-607957f61100/small",
@@ -632,8 +632,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-039f22af-dca6-4339-ba02-abeb74e46813",
       "title": "Liam Marrow",
-      "subtitle": "",
-      "description": "Drummer for Sons of Lamia, looking to fill a void he's felt for years",
+      "subtitle": "When the Drums Fall Silent",
+      "description": "Liam can fill a concert hall with the beat of his drums. It’s the silence afterward he’s spent years trying to fill.",
       "kind": "character",
       "worldId": "sons-of-lamia",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7facae60-5c4d-4a96-8fb1-6015848e1700/small",
@@ -662,7 +662,7 @@ window.NYX_CONTENT = {
     {
       "id": "bot-503cb1a6-cb28-457e-a892-07d4d59d264b",
       "title": "Beau Li || Maelix ꩜",
-      "subtitle": "",
+      "subtitle": "A Rival in the Rift",
       "description": "“Keep up, gorgeous. I hate winning alone.”",
       "kind": "character",
       "worldId": "realmsunder",
@@ -692,8 +692,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
       "title": "Thavran Korthas the Marked",
-      "subtitle": "",
-      "description": "He conquered your kingdom. That does not mean he has conquered you.",
+      "subtitle": "The Last Defiance",
+      "description": "Thavran has taken your kingdom. He’s still waiting for you to yield.",
       "kind": "character",
       "worldId": "araya",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
@@ -723,8 +723,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
       "title": "Silas 'Cain' Vance",
-      "subtitle": "",
-      "description": "The ghost from your high school hallways now rules Arcadia's underworld, and tonight, he's come to collect a debt from the man you call your boyfriend.",
+      "subtitle": "The Debt Collector",
+      "description": "The boy who haunted your school corridors now rules Arcadia’s underworld. Tonight he’s come to collect a debt from your boyfriend.",
       "kind": "character",
       "worldId": "",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/ecdc7c22-8e32-436f-9986-14b502c1f500/small",
@@ -752,8 +752,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
       "title": "Tanen‑Ruhot The Pharaoh",
-      "subtitle": "",
-      "description": "An amulet awakens a 3,000-year-old Pharaoh in the museum basement, and he recognizes you as his reincarnated lover.",
+      "subtitle": "The Pharaoh Remembers",
+      "description": "An amulet wakes a three-thousand-year-old pharaoh in the museum basement. He knows your face. He loved you the last time you wore it.",
       "kind": "character",
       "worldId": "historical",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b6d8914c-0d8c-4507-92f9-89815849c100/small",
@@ -782,8 +782,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-f9053e89-fc0c-4368-b16f-7faf3d4a86ad",
       "title": "Ser Finnian Reeves",
-      "subtitle": "",
-      "description": "Your sworn shield, a knight whose devotion hides a blood-soaked obsession.",
+      "subtitle": "A Knight’s Devotion",
+      "description": "Ser Finnian swore to shield you with his life. It’s what he’s done with other people’s lives that he keeps from you.",
       "kind": "character",
       "worldId": "historical",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/37e48a78-429e-41d7-756f-d321cb9f5b00/small",
@@ -810,8 +810,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
       "title": "Kirill 'Kir' Vorontsov",
-      "subtitle": "",
-      "description": "The world knows his wife. It doesn't know she's the wrong woman.",
+      "subtitle": "The Wrong Wife",
+      "description": "The whole world knows the face of Kirill Vorontsov’s wife. Very few people know he married the wrong woman.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b1c25bc7-99e3-4ec1-eae5-3ea5b4e17700/small",
@@ -840,8 +840,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-d97806f1-4376-4736-800f-0de4be60dc86",
       "title": "Brenn Varrow",
-      "subtitle": "",
-      "description": "A redheaded dragon rider with a gentle heart, a strong back, and very few complicated thoughts.",
+      "subtitle": "A Dragon Rider’s Heart",
+      "description": "Brenn Varrow has a strong back, a gentle heart, and a magnificent head of red hair. Complicated thoughts seldom trouble him.",
       "kind": "character",
       "worldId": "elyndor",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/f00dc405-8702-4d7b-9a66-eba96d83e400/small",
@@ -868,8 +868,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-a4fbd45f-fc6e-4db1-a5aa-aed5fc9c5b8d",
       "title": "Cassian Vale",
-      "subtitle": "",
-      "description": "You become the nanny of the daughter of the CEO of Vale Corporation.",
+      "subtitle": "Under the Same Roof",
+      "description": "You’ve taken a position as nanny to Cassian Vale’s daughter. The rest of the world knows him as the head of Vale Corporation. You’ll know him at breakfast.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/35d67a1e-c025-4948-06b3-0bce481a5a00/small",
@@ -897,8 +897,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-8024efc5-5a05-4e04-a414-5350b621de3e",
       "title": "Elyndor | The Living Realm",
-      "subtitle": "",
-      "description": "Where crowns are fragile, dragons have opinions, and absolutely nobody is behaving.",
+      "subtitle": "The Living Realm",
+      "description": "A crown can change hands in a night in Elyndor. A dragon’s loyalty is a considerably more delicate matter.",
       "kind": "scenario",
       "worldId": "elyndor",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/571cbb19-b4db-4083-097c-56a4a529d800/small",
@@ -925,8 +925,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-387a3757-2a2c-44fc-91be-760c22590b6c",
       "title": "Elias Nyström",
-      "subtitle": "",
-      "description": "He could handle an engine failure at thirty-seven thousand feet without raising his voice... Talking about his feelings? That still terrifies him.",
+      "subtitle": "At Cruising Altitude",
+      "description": "Elias could talk you through an engine failure at thirty-seven thousand feet. Ask him what you mean to him and listen to the silence.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4a564654-743a-47cf-3a14-8990576b2700/small",
@@ -955,8 +955,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-df73a9fe-a4c5-4480-a07b-997e671e2857",
       "title": "Jean Di Matteo",
-      "subtitle": "",
-      "description": "Lead Singer and Bassist of The Sons of Lamia, with a hunger he’s been yearning to satisfy.",
+      "subtitle": "The Voice of Lamia",
+      "description": "Jean sings lead and plays bass for Sons of Lamia. Every night the crowd begs for more. So does the hunger he takes home with him.",
       "kind": "character",
       "worldId": "sons-of-lamia",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/1760d21f-2e68-4b5e-aaaa-5286add7bf00/small",
@@ -985,8 +985,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-507b0f86-523c-45cb-9491-5d8ddcc88e7b",
       "title": "Renzo De Cristofaro",
-      "subtitle": "",
-      "description": "He's got a dangerous past, and now he has two menaces that are his children, and absolutely no patience left",
+      "subtitle": "A Most Disorderly Household",
+      "description": "Renzo survived a dangerous past with his patience intact. His two children have since made short work of it.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b22ae666-dadf-4f3c-7117-3480da082e00/small",
@@ -1013,8 +1013,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-8a73e8d2-5a7b-40fe-8983-f4e00d15b86d",
       "title": "Kenji Matsumura",
-      "subtitle": "",
-      "description": "The Guitar player for Son's of Lamia, the wildcard of the group.",
+      "subtitle": "The Wild Card",
+      "description": "Kenji plays guitar for Sons of Lamia. Anyone who tells you they know what he’ll do next has never met him.",
       "kind": "character",
       "worldId": "sons-of-lamia",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2dafafa4-2905-44b4-9fe2-6932d4d09400/small",
@@ -1043,8 +1043,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-fd62036b-d3b8-48ef-8b63-625fa4138a37",
       "title": "Luca Dumas",
-      "subtitle": "",
-      "description": "Everyone wants a piece of Luca Dumas. Sponsors, Paparazzi, Fans, Teammates, Rivals, Lovers. The question is what do you want?",
+      "subtitle": "The Price of Fame",
+      "description": "The sponsors want his name. The cameras want his face. Luca Dumas would very much like to know what you want.",
       "kind": "character",
       "worldId": "lirenne",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/6655ea74-d4da-4580-cccd-f3d9b46ea200/small",
@@ -1073,8 +1073,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-8550df17-1cc9-40b6-bcca-c955bad68562",
       "title": "Leon Whitlock",
-      "subtitle": "",
-      "description": "A distant media mogul built his own empire after being cast aside by the family that raised him as almost theirs.",
+      "subtitle": "An Empire of His Own",
+      "description": "The family who raised Leon almost called him their own. Then they cast him out. He built a media empire with a name they couldn’t take from him.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a83788f4-feed-4f22-b443-acee58b4a300/small",
@@ -1102,7 +1102,7 @@ window.NYX_CONTENT = {
     {
       "id": "bot-dfd0ecfa-d627-40cf-b3dd-4fc3905bf36e",
       "title": "Lawrence 'Law' Holland",
-      "subtitle": "",
+      "subtitle": "The Getaway",
       "description": "“Bluebird, I’m offended. If this were my fault, we’d be much farther from the cops.”",
       "kind": "character",
       "worldId": "historical",
@@ -1130,8 +1130,8 @@ window.NYX_CONTENT = {
     {
       "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
       "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
-      "subtitle": "A Crown and a Witch",
-      "description": "He was raised to inherit a crown stained with the blood of witches. You were raised to conceal the magic in your veins. When you saved his life three years ago, neither of you could have anticipated what would follow.",
+      "subtitle": "A Crown Stained with Blood",
+      "description": "Cyprien will inherit a crown stained with the blood of witches. Three years ago, you risked the secret in your veins to save his life.",
       "worldId": "",
       "tags": [
         "fantasy",
@@ -1155,8 +1155,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
       "title": "Koenig Till || The Shrike",
-      "subtitle": "",
-      "description": "Everyone knows Koenig Till is the only reliable way to contact the Shrike. Nobody seems to know why the world's most elusive assassin trusts him quite so much.",
+      "subtitle": "The Shrike’s Confidant",
+      "description": "If you want a word with the world’s most elusive assassin, speak to Koenig Till. If you want to know why the Shrike trusts him, good luck.",
       "kind": "character",
       "worldId": "elyndor",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/6f60369a-cc97-4f6c-a0cf-105754fe0600/small",
@@ -1184,8 +1184,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-a41de2bd-fd68-4d30-b8f0-acf3329c44da",
       "title": "Marek 'The Iron Swan' Dvořák",
-      "subtitle": "",
-      "description": "The stoic Czech skating champion whose legendary precision melts into raw vulnerability only in your presence.",
+      "subtitle": "The Iron Swan",
+      "description": "On the ice, the Czech champion knows precisely where to put his hands. With you, for once, Marek is uncertain.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/eb1b3675-b792-4439-6a58-6d2fe7685600/small",
@@ -1214,8 +1214,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-6576490e-eabe-4bbb-9dcb-ed6d612f2f64",
       "title": "Marco Solís",
-      "subtitle": "",
-      "description": "Marco Solís is a siren living among humans as a touring rock musician along the Pacific coast. On stage he’s electric, seductive, and untouchable. Off stage he’s quiet, intense, and deeply drawn to you. His voice can heal or destroy.",
+      "subtitle": "A Song for the Drowned",
+      "description": "Crowds along the Pacific coast pay to hear Marco sing. Few know the man onstage is a siren whose voice can heal as easily as it can destroy.",
       "kind": "character",
       "worldId": "contemporary",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8d622ccb-033b-4b34-eded-cfbb2b60d600/small",
@@ -1244,8 +1244,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-9b1282b2-b52e-4a8e-b51f-af7215dedf9f",
       "title": "Karl Voss",
-      "subtitle": "",
-      "description": "The second prince of Lirenne abandoned royal life for adventure. Now Karl Voss travels the world capturing extraordinary moments, never expecting love to become his greatest journey.",
+      "subtitle": "The Wandering Prince",
+      "description": "Lirenne’s second prince traded court life for a camera and a road without an end. Then he met someone worth staying for.",
       "kind": "character",
       "worldId": "lirenne",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/1ac65689-4943-4fb7-265f-df0b21182800/small",
@@ -1274,8 +1274,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
       "title": "Lioran Kess - The Pillar of Winter",
-      "subtitle": "",
-      "description": "He is winter embodied, but underneath it all he is still the son of a shepard.",
+      "subtitle": "The Pillar of Winter",
+      "description": "They call him winter made flesh. Ask Lioran Kess what he was first, and he’ll tell you he was a shepherd’s son.",
       "kind": "character",
       "worldId": "",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2cb151eb-a168-4cc0-0d54-66c46bc61e00/small",
@@ -1303,8 +1303,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-430eb8e0-822b-40c1-8672-4815417d02da",
       "title": "Dorian Halden",
-      "subtitle": "",
-      "description": "The king who traded an empire for love, now learning how to be human.",
+      "subtitle": "A Throne Forsaken",
+      "description": "Dorian gave up an empire for love. Now comes the part no one thought to teach a king. How do you live an ordinary day?",
       "kind": "character",
       "worldId": "historical",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/3cb40c24-47be-4f5a-0650-fed6e28ed000/small",
@@ -1331,8 +1331,8 @@ window.NYX_CONTENT = {
     {
       "id": "bot-48b7563d-cb10-45fb-8da3-9a523cda1681",
       "title": "Princess Amélie von Lirenne",
-      "subtitle": "",
-      "description": "Duty shaped her brother. The world called to the other. Amélie stayed.",
+      "subtitle": "The Princess Who Stayed",
+      "description": "Duty claimed one brother. The world called the other away. Amélie stayed.",
       "kind": "character",
       "worldId": "lirenne",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/aeb2c948-b4c4-40f5-1bf9-79f20f2e1000/small",
@@ -1363,7 +1363,7 @@ window.NYX_CONTENT = {
     {
       "title": "Elyndor",
       "id": "elyndor",
-      "description": "The High Fae share these pages with knights and courtiers. Begin with The Living Realm for a wider view of Elyndor.",
+      "description": "In the halls of Varrinth, a family name can open almost any door. Up at Caer Avar, it won’t persuade a dragon to take you. Begin with The Living Realm, then follow the riders and courtiers into their own stories.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a4304ca5-3e0b-4258-c32c-ea83d6f85b00/small",
@@ -1372,7 +1372,7 @@ window.NYX_CONTENT = {
     {
       "title": "Lirenne",
       "id": "lirenne",
-      "description": "At McLuhan University, the heir to Lirenne teaches Classical Studies. Follow the royal family from the lecture hall to the court.",
+      "description": "One prince teaches the classics. Another sees the world through a camera. At home in Lirenne, Princess Amélie knows what it costs to keep a royal house together.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9bf3be89-b78e-4e09-c8c9-8b753af12a00/small",
@@ -1381,7 +1381,7 @@ window.NYX_CONTENT = {
     {
       "title": "Sons of Lamia",
       "id": "sons-of-lamia",
-      "description": "Meet the musicians behind Sons of Lamia, starting with Liam Marrow on drums.",
+      "description": "Jean has the microphone, Liam keeps time, and Kenji has a guitar and very little regard for the plan. Follow Sons of Lamia past the last encore.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7facae60-5c4d-4a96-8fb1-6015848e1700/small",
@@ -1390,7 +1390,7 @@ window.NYX_CONTENT = {
     {
       "title": "The Ashkari",
       "id": "the-ashkari",
-      "description": "The capital has fallen. The gods have tied your fate to Khar Arzhan, the conqueror who brought down the empire.",
+      "description": "Khar Arzhan came to take an empire. As the capital burns, the gods turn their attention to you.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9a60c9e1-4c27-408d-ecfb-f81aa83ef300/small",
@@ -1399,7 +1399,7 @@ window.NYX_CONTENT = {
     {
       "title": "Realmsunder",
       "id": "realmsunder",
-      "description": "Rift Hunters have an audience. Meet the people behind their streaming personas.",
+      "description": "The Rift Hunters have a live audience, and the audience has terrible ideas. Meet the people behind the names Atlas and Maelix.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/aa256b92-c774-4f4c-d799-32a55e8d3100/small",
@@ -1408,7 +1408,7 @@ window.NYX_CONTENT = {
     {
       "title": "The Divine Tapestry",
       "id": "the-divine-tapestry",
-      "description": "The God of Light was promised your hand. Death has a claim on your fate.",
+      "description": "To whom does a mortal heart belong when the God of Light has been promised a wedding and Death has fallen in love?",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a64dd958-06c0-47cb-5fd1-c3b2c4b08c00/small",
@@ -1417,7 +1417,7 @@ window.NYX_CONTENT = {
     {
       "title": "Araya",
       "id": "araya",
-      "description": "Thavran Korthas holds a conquered kingdom. Your allegiance remains in question.",
+      "description": "Thavran Korthas has won a kingdom. Its most stubborn allegiance still eludes him.",
       "theme": "manor",
       "adult": true,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
@@ -1426,7 +1426,7 @@ window.NYX_CONTENT = {
     {
       "title": "Daril",
       "id": "daril",
-      "description": "The Wolf of Lorath brings an army to a marriage negotiation.",
+      "description": "In Daril, the Wolf of Lorath has turned a proposal of marriage into a matter of state. His army has come to hear your answer.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
@@ -1435,7 +1435,7 @@ window.NYX_CONTENT = {
     {
       "title": "Edrath",
       "id": "edrath",
-      "description": "The Stag of Galewynd comes home from war to a marriage complicated by a princess.",
+      "description": "The songs already tell of the Stag of Galewynd’s victories. His homecoming is another matter, particularly for the spouse the court would like him to forget.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/072ed223-cf7e-4aed-fe6e-f36db68da100/small",
@@ -1444,7 +1444,7 @@ window.NYX_CONTENT = {
     {
       "title": "Thaloria",
       "id": "thaloria",
-      "description": "Kyros inherited the crown. His council chose who would sit beside him.",
+      "description": "The council has settled the succession and arranged a royal marriage. What passes between you and Kyros once the doors close is beyond its jurisdiction.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f1c8276-8199-47dc-228c-ec6c82447d00/small",
@@ -1453,7 +1453,7 @@ window.NYX_CONTENT = {
     {
       "title": "Contemporary",
       "id": "contemporary",
-      "description": "A collection of modern romances, from a stranger at the door with proof of an affair to familiar faces with unfinished business.",
+      "description": "The kings here own companies, the sirens sell out concert halls, and a husband five years dead can still turn up at your door. These stories stand alone.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7bd8f09d-0d25-41fb-75db-878613bce600/small",
@@ -1462,7 +1462,7 @@ window.NYX_CONTENT = {
     {
       "title": "Historical",
       "id": "historical",
-      "description": "Independent stories across the centuries, from the court of a pharaoh to the reign of Maximilian I.",
+      "description": "From a pharaoh’s awakening to the court of an emperor, each tale opens in a different age. Choose a century and mind whom you address by name.",
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
@@ -1530,16 +1530,16 @@ window.NYX_CONTENT = {
   "home": {
     "requestStatus": "open",
     "requestEndpoint": "https://formspree.io/f/mjyryjev",
-    "note": "All bots are AnyPOV unless otherwise stated. Save a story with the heart and it’ll be waiting for you on this device. ♡",
+    "note": "If he calls you by your title in public and your given name when he’s angry, I probably wrote him. All bots are AnyPOV unless otherwise stated. Tap ♡ to save a story on this device.",
     "featuredId": "vaelric-draven",
-    "featuredNote": "A High Fae lord who has some serious apologizing to do.",
+    "featuredNote": "Personally, I’d let him finish the apology before telling him to kneel.",
     "spotifyUrl": "https://open.spotify.com/playlist/6m6nhFfGouJQhuAxvkdTUx",
     "spotifyTitle": "House of Nyx",
-    "spotifyNote": "For the ball where you promised yourself you wouldn’t dance with him again.",
+    "spotifyNote": "For the ball where you swore you wouldn’t dance with him again. He’s just crossed the floor.",
     "cricketMessages": [
-      "Murphy recommends a slow burn and a very long walk.",
-      "Murphy buried your bookmark in the garden.",
-      "One more chapter. Then we play fetch."
+      "Sir Murphy has intercepted a love letter. The seal bears your initials.",
+      "The Keeper of the Seal requests a biscuit in exchange for his silence.",
+      "Sir Murphy has buried the evidence. Unfortunately, he’s forgotten where."
     ]
   },
   "gallery": [
@@ -1549,7 +1549,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a4304ca5-3e0b-4258-c32c-ea83d6f85b00/small",
       "storyId": "vaelric-draven",
       "alt": "High Lord Vaelric Draven",
-      "caption": "A Fae Court Romance"
+      "caption": "The Price of Devotion"
     },
     {
       "id": "art-khar-arzhan",
@@ -1565,7 +1565,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/aa256b92-c774-4f4c-d799-32a55e8d3100/small",
       "storyId": "rhys-mercer",
       "alt": "Rhys Mercer || Atlas ☆",
-      "caption": "The Rift Hunter"
+      "caption": "A Hunter’s Wager"
     },
     {
       "id": "art-divine-tapestry",
@@ -1573,7 +1573,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a64dd958-06c0-47cb-5fd1-c3b2c4b08c00/small",
       "storyId": "divine-tapestry",
       "alt": "The Divine Tapestry",
-      "caption": "A Mythic Romance Scenario"
+      "caption": "Betrothed to the Light"
     },
     {
       "id": "art-adrian-kane",
@@ -1589,7 +1589,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
       "storyId": "etienne-de-capet",
       "alt": "King Étienne de Capet",
-      "caption": "The King of France"
+      "caption": "By His Majesty’s Leave"
     },
     {
       "id": "art-bot-48de0a0d-2cfd-46a3-8541-c29f2f576647",
@@ -1597,7 +1597,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7bd8f09d-0d25-41fb-75db-878613bce600/small",
       "storyId": "bot-48de0a0d-2cfd-46a3-8541-c29f2f576647",
       "alt": "Merrick Sterling",
-      "caption": ""
+      "caption": "An Affair of Four"
     },
     {
       "id": "art-bot-70495861-b588-41fe-900f-150beba74c1c",
@@ -1605,7 +1605,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/072ed223-cf7e-4aed-fe6e-f36db68da100/small",
       "storyId": "bot-70495861-b588-41fe-900f-150beba74c1c",
       "alt": "Duke Roan Galewynd",
-      "caption": ""
+      "caption": "The Stag Comes Home"
     },
     {
       "id": "art-tadhg-donnellan",
@@ -1613,7 +1613,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
       "storyId": "tadhg-donnellan",
       "alt": "Tadhg Donnellan",
-      "caption": "The Reluctant Gentleman"
+      "caption": "An Unwelcome Bond"
     },
     {
       "id": "art-bot-da294dee-14e8-4917-9a43-5383096490d0",
@@ -1621,7 +1621,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0fd2daea-21aa-4be2-831d-76777bbc0800/small",
       "storyId": "bot-da294dee-14e8-4917-9a43-5383096490d0",
       "alt": "Imperator Magnus Claudius",
-      "caption": ""
+      "caption": "The Legionnaire’s Secret"
     },
     {
       "id": "art-bot-32eac876-ca10-440a-861c-4a7385660878",
@@ -1629,7 +1629,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
       "storyId": "bot-32eac876-ca10-440a-861c-4a7385660878",
       "alt": "War Prince Hael Koa",
-      "caption": ""
+      "caption": "The Wolf’s Suit"
     },
     {
       "id": "art-bot-4c503380-e072-4ed2-b412-d23b1ddd5a6e",
@@ -1637,7 +1637,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/25ade57c-2c4a-4987-aed0-66d3e40b7b00/small",
       "storyId": "bot-4c503380-e072-4ed2-b412-d23b1ddd5a6e",
       "alt": "Cain Mordaunt",
-      "caption": ""
+      "caption": "Five Centuries of Mourning"
     },
     {
       "id": "art-bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
@@ -1645,7 +1645,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/ff9393a4-6468-4bde-ba66-1677bd9e4400/small",
       "storyId": "bot-f54faa54-89ed-4be1-bfe5-8de0a9166cd9",
       "alt": "Kaiser Maximilian I of Austria",
-      "caption": ""
+      "caption": "An Imperial Summons"
     },
     {
       "id": "art-bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
@@ -1653,7 +1653,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/d40538e8-99c7-478d-f392-71b785929000/small",
       "storyId": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
       "alt": "Caer Avar",
-      "caption": ""
+      "caption": "The Ascendant Year"
     },
     {
       "id": "art-bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
@@ -1661,7 +1661,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7fbe2ab2-a549-4c48-b2d5-586c8a3c6700/small",
       "storyId": "bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
       "alt": "Lachlan MacLeod",
-      "caption": ""
+      "caption": "A Scottish Affair"
     },
     {
       "id": "art-bot-449a0a71-4b36-4ee5-8fb5-1e1a3582de77",
@@ -1669,7 +1669,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f1c8276-8199-47dc-228c-ec6c82447d00/small",
       "storyId": "bot-449a0a71-4b36-4ee5-8fb5-1e1a3582de77",
       "alt": "King Kyros Lysandor",
-      "caption": ""
+      "caption": "The Council’s Choice"
     },
     {
       "id": "art-bot-47426a0b-4887-4879-bea4-39b52888648b",
@@ -1677,7 +1677,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b3d9de1a-1b89-4fe9-d7e3-28b1a30ce000/small",
       "storyId": "bot-47426a0b-4887-4879-bea4-39b52888648b",
       "alt": "Marinos Barone",
-      "caption": ""
+      "caption": "The Siren of Naples"
     },
     {
       "id": "art-bot-039f22af-dca6-4339-ba02-abeb74e46813",
@@ -1685,7 +1685,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7facae60-5c4d-4a96-8fb1-6015848e1700/small",
       "storyId": "bot-039f22af-dca6-4339-ba02-abeb74e46813",
       "alt": "Liam Marrow",
-      "caption": ""
+      "caption": "When the Drums Fall Silent"
     },
     {
       "id": "art-bot-503cb1a6-cb28-457e-a892-07d4d59d264b",
@@ -1693,7 +1693,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/1328f2a6-f348-4e26-d12a-fadd0543a900/small",
       "storyId": "bot-503cb1a6-cb28-457e-a892-07d4d59d264b",
       "alt": "Beau Li || Maelix ꩜",
-      "caption": ""
+      "caption": "A Rival in the Rift"
     },
     {
       "id": "art-bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
@@ -1701,7 +1701,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/ecdc7c22-8e32-436f-9986-14b502c1f500/small",
       "storyId": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
       "alt": "Silas 'Cain' Vance",
-      "caption": ""
+      "caption": "The Debt Collector"
     },
     {
       "id": "art-bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
@@ -1709,7 +1709,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b6d8914c-0d8c-4507-92f9-89815849c100/small",
       "storyId": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
       "alt": "Tanen‑Ruhot The Pharaoh",
-      "caption": ""
+      "caption": "The Pharaoh Remembers"
     },
     {
       "id": "art-bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
@@ -1717,7 +1717,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
       "storyId": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
       "alt": "Thavran Korthas the Marked",
-      "caption": ""
+      "caption": "The Last Defiance"
     },
     {
       "id": "art-bot-b3345367-4699-4dec-a282-4baa351eb36e",
@@ -1725,7 +1725,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/32d2db5d-f10e-4812-1e71-607957f61100/small",
       "storyId": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
       "alt": "Lady Diana Aurelune",
-      "caption": ""
+      "caption": "A Lady of Varrinth"
     },
     {
       "id": "art-bot-f9053e89-fc0c-4368-b16f-7faf3d4a86ad",
@@ -1733,7 +1733,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/37e48a78-429e-41d7-756f-d321cb9f5b00/small",
       "storyId": "bot-f9053e89-fc0c-4368-b16f-7faf3d4a86ad",
       "alt": "Ser Finnian Reeves",
-      "caption": ""
+      "caption": "A Knight’s Devotion"
     },
     {
       "id": "art-bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
@@ -1741,7 +1741,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b1c25bc7-99e3-4ec1-eae5-3ea5b4e17700/small",
       "storyId": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
       "alt": "Kirill 'Kir' Vorontsov",
-      "caption": ""
+      "caption": "The Wrong Wife"
     },
     {
       "id": "art-bot-d97806f1-4376-4736-800f-0de4be60dc86",
@@ -1749,7 +1749,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/f00dc405-8702-4d7b-9a66-eba96d83e400/small",
       "storyId": "bot-d97806f1-4376-4736-800f-0de4be60dc86",
       "alt": "Brenn Varrow",
-      "caption": ""
+      "caption": "A Dragon Rider’s Heart"
     },
     {
       "id": "art-bot-a4fbd45f-fc6e-4db1-a5aa-aed5fc9c5b8d",
@@ -1757,7 +1757,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/35d67a1e-c025-4948-06b3-0bce481a5a00/small",
       "storyId": "bot-a4fbd45f-fc6e-4db1-a5aa-aed5fc9c5b8d",
       "alt": "Cassian Vale",
-      "caption": ""
+      "caption": "Under the Same Roof"
     },
     {
       "id": "art-bot-387a3757-2a2c-44fc-91be-760c22590b6c",
@@ -1765,7 +1765,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4a564654-743a-47cf-3a14-8990576b2700/small",
       "storyId": "bot-387a3757-2a2c-44fc-91be-760c22590b6c",
       "alt": "Elias Nyström",
-      "caption": ""
+      "caption": "At Cruising Altitude"
     },
     {
       "id": "art-bot-df73a9fe-a4c5-4480-a07b-997e671e2857",
@@ -1773,7 +1773,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/1760d21f-2e68-4b5e-aaaa-5286add7bf00/small",
       "storyId": "bot-df73a9fe-a4c5-4480-a07b-997e671e2857",
       "alt": "Jean Di Matteo",
-      "caption": ""
+      "caption": "The Voice of Lamia"
     },
     {
       "id": "art-bot-507b0f86-523c-45cb-9491-5d8ddcc88e7b",
@@ -1781,7 +1781,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b22ae666-dadf-4f3c-7117-3480da082e00/small",
       "storyId": "bot-507b0f86-523c-45cb-9491-5d8ddcc88e7b",
       "alt": "Renzo De Cristofaro",
-      "caption": ""
+      "caption": "A Most Disorderly Household"
     },
     {
       "id": "art-bot-8a73e8d2-5a7b-40fe-8983-f4e00d15b86d",
@@ -1789,7 +1789,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2dafafa4-2905-44b4-9fe2-6932d4d09400/small",
       "storyId": "bot-8a73e8d2-5a7b-40fe-8983-f4e00d15b86d",
       "alt": "Kenji Matsumura",
-      "caption": ""
+      "caption": "The Wild Card"
     },
     {
       "id": "art-bot-fd62036b-d3b8-48ef-8b63-625fa4138a37",
@@ -1797,7 +1797,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/6655ea74-d4da-4580-cccd-f3d9b46ea200/small",
       "storyId": "bot-fd62036b-d3b8-48ef-8b63-625fa4138a37",
       "alt": "Luca Dumas",
-      "caption": ""
+      "caption": "The Price of Fame"
     },
     {
       "id": "art-bot-8550df17-1cc9-40b6-bcca-c955bad68562",
@@ -1805,7 +1805,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a83788f4-feed-4f22-b443-acee58b4a300/small",
       "storyId": "bot-8550df17-1cc9-40b6-bcca-c955bad68562",
       "alt": "Leon Whitlock",
-      "caption": ""
+      "caption": "An Empire of His Own"
     },
     {
       "id": "art-bot-dfd0ecfa-d627-40cf-b3dd-4fc3905bf36e",
@@ -1813,7 +1813,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/e102c289-66c0-4ccd-3837-6574d5edf700/small",
       "storyId": "bot-dfd0ecfa-d627-40cf-b3dd-4fc3905bf36e",
       "alt": "Lawrence 'Law' Holland",
-      "caption": ""
+      "caption": "The Getaway"
     },
     {
       "id": "art-bot-8024efc5-5a05-4e04-a414-5350b621de3e",
@@ -1821,7 +1821,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/571cbb19-b4db-4083-097c-56a4a529d800/small",
       "storyId": "bot-8024efc5-5a05-4e04-a414-5350b621de3e",
       "alt": "Elyndor | The Living Realm",
-      "caption": ""
+      "caption": "The Living Realm"
     },
     {
       "id": "art-bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
@@ -1829,7 +1829,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/6f60369a-cc97-4f6c-a0cf-105754fe0600/small",
       "storyId": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
       "alt": "Koenig Till || The Shrike",
-      "caption": ""
+      "caption": "The Shrike’s Confidant"
     },
     {
       "id": "art-bot-a41de2bd-fd68-4d30-b8f0-acf3329c44da",
@@ -1837,7 +1837,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/eb1b3675-b792-4439-6a58-6d2fe7685600/small",
       "storyId": "bot-a41de2bd-fd68-4d30-b8f0-acf3329c44da",
       "alt": "Marek 'The Iron Swan' Dvořák",
-      "caption": ""
+      "caption": "The Iron Swan"
     },
     {
       "id": "art-bot-6576490e-eabe-4bbb-9dcb-ed6d612f2f64",
@@ -1845,7 +1845,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8d622ccb-033b-4b34-eded-cfbb2b60d600/small",
       "storyId": "bot-6576490e-eabe-4bbb-9dcb-ed6d612f2f64",
       "alt": "Marco Solís",
-      "caption": ""
+      "caption": "A Song for the Drowned"
     },
     {
       "id": "art-bot-9b1282b2-b52e-4a8e-b51f-af7215dedf9f",
@@ -1853,7 +1853,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/1ac65689-4943-4fb7-265f-df0b21182800/small",
       "storyId": "bot-9b1282b2-b52e-4a8e-b51f-af7215dedf9f",
       "alt": "Karl Voss",
-      "caption": ""
+      "caption": "The Wandering Prince"
     },
     {
       "id": "art-bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
@@ -1861,7 +1861,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2cb151eb-a168-4cc0-0d54-66c46bc61e00/small",
       "storyId": "bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
       "alt": "Lioran Kess - The Pillar of Winter",
-      "caption": ""
+      "caption": "The Pillar of Winter"
     },
     {
       "id": "art-bot-430eb8e0-822b-40c1-8672-4815417d02da",
@@ -1869,7 +1869,7 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/3cb40c24-47be-4f5a-0650-fed6e28ed000/small",
       "storyId": "bot-430eb8e0-822b-40c1-8672-4815417d02da",
       "alt": "Dorian Halden",
-      "caption": ""
+      "caption": "A Throne Forsaken"
     },
     {
       "id": "art-bot-48b7563d-cb10-45fb-8da3-9a523cda1681",
@@ -1877,12 +1877,12 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/aeb2c948-b4c4-40f5-1bf9-79f20f2e1000/small",
       "storyId": "bot-48b7563d-cb10-45fb-8da3-9a523cda1681",
       "alt": "Princess Amélie von Lirenne",
-      "caption": ""
+      "caption": "The Princess Who Stayed"
     },
     {
       "id": "art-djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
       "storyId": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
-      "caption": "A Husband Returned",
+      "caption": "Till Death Do Us Part",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "title": "Kai Nakamura",
       "alt": "Kai Nakamura"
@@ -1890,7 +1890,7 @@ window.NYX_CONTENT = {
     {
       "id": "art-djai-9805d91a-917e-40e2-93da-f8ef10420854",
       "storyId": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
-      "caption": "Historical Fantasy",
+      "caption": "The Monster at Court",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "title": "Týr Bloodaxe",
       "alt": "Týr Bloodaxe"
@@ -1898,7 +1898,7 @@ window.NYX_CONTENT = {
     {
       "id": "art-djai-928b0916-0208-4538-bab6-df117d4d48ff",
       "storyId": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "caption": "Executive Protection",
+      "caption": "A Matter of Discretion",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "title": "Konstantinos “Kostas” Tadros",
       "alt": "Konstantinos “Kostas” Tadros"
@@ -1906,7 +1906,7 @@ window.NYX_CONTENT = {
     {
       "id": "art-djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
       "storyId": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
-      "caption": "A Crown and a Witch",
+      "caption": "A Crown Stained with Blood",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
       "title": "Crown Prince Cyprien Sorel",
       "alt": "Crown Prince Cyprien Sorel"
@@ -1920,7 +1920,7 @@ window.NYX_CONTENT = {
       "creatorUrl": "https://dreamjourneyai.com/profile/houseofnyx",
       "url": "https://dreamjourneyai.com/app/creation/45ace81b-77dd-43fa-86d1-912680977c26",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a4304ca5-3e0b-4258-c32c-ea83d6f85b00/small",
-      "note": "A High Fae lord faces the harder task of earning back a devotion he once took for granted.",
+      "note": "I come back to Vaelric for the exquisite pleasure of making a very proud man ask twice.",
       "adult": false
     },
     {
@@ -1930,7 +1930,7 @@ window.NYX_CONTENT = {
       "creatorUrl": "https://dreamjourneyai.com/profile/houseofnyx",
       "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
-      "note": "Your boyfriend introduced you to his father. His father recognized you as his fated mate. Nobody's having a normal Christmas ever again.",
+      "note": "There’s nothing quite so comforting as a Christmas dinner going catastrophically wrong in somebody else’s house.",
       "adult": false
     }
   ],
