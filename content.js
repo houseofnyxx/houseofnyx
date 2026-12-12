@@ -1471,11 +1471,27 @@ window.NYX_CONTENT = {
   ],
   "notes": [
     {
+      "id": "ansel",
+      "title": "Ansel the Albatross",
+      "subtitle": "The Meridian Sea",
+      "description": "Ten years ago, he left you to join the navy. Now he’s back in Brackwater, and the bounty on his head is five thousand crowns.",
+      "image": "assets/ansel.webp",
+      "status": "Coming soon"
+    },
+    {
+      "id": "morryn",
+      "title": "Morryn Kavka",
+      "subtitle": "The Raven Prince",
+      "description": "Your betrothed has just refused you at the altar. Before the congregation can rise, the Raven Prince goes down on one knee.",
+      "image": "assets/morryn.webp",
+      "status": "Coming soon"
+    },
+    {
       "id": "caedric-nondros",
       "title": "Caedric Nondros",
       "subtitle": "Elyndor · The Last Knight of a Fallen Crown",
       "description": "The crown is broken. The kingdom has fallen. And the last knight sworn to protect its heir has lost everything but his sword. A towering, battle-scarred former royal guard commander, Caedric has traded his ceremonial armor for the anonymity of the road. Loyalty is the last oath he refuses to break.",
-      "status": "In progress",
+      "status": "Shelved",
       "image": ""
     },
     {
@@ -1483,7 +1499,7 @@ window.NYX_CONTENT = {
       "title": "Tykan Aendart",
       "subtitle": "The Northern Court · The Muzzled Lord",
       "description": "A quiet brute with blood on his hands, raised to lordship by the one sovereign who chose mercy over execution. Tykan rarely wastes words. His imposing silence and violent past make him a dangerous presence at court—and an unexpectedly complicated one.",
-      "status": "In progress",
+      "status": "Shelved",
       "image": ""
     },
     {
@@ -1491,7 +1507,7 @@ window.NYX_CONTENT = {
       "title": "Conall Thanlar",
       "subtitle": "A Regency Faerie Tale · Lord Sorcier",
       "description": "A formidable human sorcerer, an impossible curse, and an alliance neither party particularly wanted. Rugged, intimidating, and gifted with rare magic, Lord Sorcier finds himself drawn into a mystery that defies the rules of his world.",
-      "status": "In progress",
+      "status": "Shelved",
       "image": ""
     },
     {
@@ -1499,7 +1515,7 @@ window.NYX_CONTENT = {
       "title": "Heisan",
       "subtitle": "The Royal Court · The Veiled Crown Prince",
       "description": "Behind the veil of a crown prince lies a court of secrets, whispered loyalties, and dangerous expectations. A royal whose silence in public is as deliberate as his rare words in private. Few are permitted to know the person behind the veil.",
-      "status": "In progress",
+      "status": "Shelved",
       "image": ""
     },
     {
@@ -1507,7 +1523,7 @@ window.NYX_CONTENT = {
       "title": "Dracula",
       "subtitle": "Hollowmere · The Progenitor",
       "description": "An ancient progenitor and the dangerous inner circle bound to him by blood, debt, and devotion. Powerful, calculating, and burdened by centuries of history, Dracula rules over a circle of immortals whose loyalties are never simple.",
-      "status": "In progress",
+      "status": "Shelved",
       "image": ""
     }
   ],

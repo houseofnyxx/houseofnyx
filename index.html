@@ -11,12 +11,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;600&family=Grenze+Gotisch:wght@600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=nyx-reading-1">
-  <script src="core.js?v=nyx-window-1" defer></script>
-  <script src="content.js?v=nyx-window-1" defer></script>
-  <script src="requests.js?v=nyx-window-1" defer></script>
-  <script src="gallery.js?v=nyx-window-1" defer></script>
-  <script src="app.js?v=nyx-window-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=nyx-manuscripts-1">
+  <script src="core.js?v=nyx-manuscripts-1" defer></script>
+  <script src="content.js?v=nyx-manuscripts-1" defer></script>
+  <script src="requests.js?v=nyx-manuscripts-1" defer></script>
+  <script src="gallery.js?v=nyx-manuscripts-1" defer></script>
+  <script src="app.js?v=nyx-manuscripts-1" defer></script>
 <!-- Layout adapted with permission from s0ftreset/Junipurrr. -->
 </head>
 <body>
@@ -55,7 +55,7 @@
       <a href="#gallery">Gallery</a>
       <a href="#adult" aria-label="After dark — adults 18 and older">18+</a>
       <a href="#comfort">Comfort corner</a>
-      <a href="#desk">On my desk</a>
+      <a href="#desk">Coming Soon</a>
       <a href="#requests">Scene requests</a>
       <a href="#music">On repeat</a>
       <a href="#about">About</a>
@@ -76,7 +76,7 @@
         <div class="hero-actions">
           <a class="button button-pink" href="#collection">Find a story <span aria-hidden="true">→</span></a>
           <a class="text-link" href="#worlds">Explore a world →</a>
-          <a class="text-link" href="#desk">Peek at my desk →</a>
+          <a class="text-link" href="#desk">Coming soon →</a>
         </div>
         <div class="hero-footnote"><span class="little-star" aria-hidden="true">✦</span> Original worlds · Historical romance · Slow burns</div>
         <div class="hero-bottom">
@@ -135,14 +135,12 @@
       <p class="comfort-credit">Two stories to revisit on a rainy evening. ♡</p>
       <div id="comfort-grid" class="comfort-grid"></div>
     </section>
-    <section class="desk-section" id="desk" aria-labelledby="desk-title">
-      <div class="dvd-logo" id="dvd-logo" aria-hidden="true"></div><button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false">Pause DVD</button>
-      <div class="section-wrap desk-layout">
-        <div class="desk-heading"><p class="eyebrow">A peek behind the curtain</p><h2 id="desk-title">rattling around in my brain like the DVD screen</h2><p>Half-finished thoughts.<br>Worlds in the making.<br>Probably another document.</p>
-
-<span class="desk-scribble">good ideas live here ♡</span><button class="desk-cricket" type="button" data-cricket aria-label="Wake Murphy, editorial supervisor"><img src="assets/murphy.webp" alt="Murphy asleep on the drafts"><span>Murphy has placed this project on hold.</span></button><button class="memorial" type="button" id="open-graveyard" aria-label="Read the latest dispatches">✧ <span>latest dispatches</span> ✝</button></div>
-        <div><div class="desk-notes" id="desk-notes"></div><div id="released-notes"></div></div>
-      </div>
+    <section class="manuscripts section-wrap" id="desk" aria-labelledby="desk-title">
+      <p class="eyebrow">Coming soon</p>
+      <h2 id="desk-title">The Unfinished Manuscripts</h2>
+      <div id="desk-notes" class="manuscript-grid"></div>
+      <div id="released-notes"></div>
+      <button class="text-link" type="button" id="open-graveyard">✧ Latest dispatches</button>
     </section>
     <section class="request-section section-wrap" id="requests" aria-labelledby="request-title" tabindex="-1">
       <div class="request-intro">
@@ -204,7 +202,7 @@
   <footer class="site-footer"><a class="wordmark" href="#home">House of Nyx <span aria-hidden="true">✧</span></a><p>Made with love, lore & questionable decisions.</p><a class="text-link fictionlab-link" href="#about" target="_blank" rel="noopener noreferrer">FictionLab</a><button class="studio-link" id="open-studio" type="button">Creator desk</button><a href="#home" aria-label="Back to top">↑</a></footer>
   <dialog id="mood-dialog" class="world-dialog mood-dialog" aria-labelledby="mood-title"><button class="dialog-close" type="button" aria-label="Close mood picker">×</button><p class="eyebrow">A little matchmaking. A little menace.</p><h2 id="mood-title">What’s your weakness?</h2><p>Choose what appeals. Leave any answer open.</p><form id="mood-form"><div id="mood-questions"></div><button class="button button-pink" type="submit">Find my stories →</button><button type="button" class="text-link" id="reset-mood">Start over</button></form><div id="mood-results" aria-live="polite"></div></dialog>
   <dialog id="graveyard-dialog" class="world-dialog graveyard-dialog" aria-labelledby="graveyard-title"><button class="dialog-close" type="button" aria-label="Close dispatches">×</button><p class="eyebrow">From the writing desk</p><h2 id="graveyard-title">Latest dispatches</h2><p class="graveyard-intro">News from the archive.</p><div id="graveyard-list"></div><p class="handwritten">With love, Nyx ♡</p></dialog>
-  <dialog class="studio-dialog" id="studio-dialog" aria-labelledby="studio-title"><button class="dialog-close" type="button" aria-label="Close creator desk">×</button><p class="eyebrow">Make yourself at home</p><h2 id="studio-title">Creator desk</h2><p class="studio-explanation">Edit and preview your collection here. Saved drafts stay in this browser. To publish, export <strong>content.js</strong> and replace that file in your GitHub repository.</p><div class="studio-tabs" role="group" aria-label="Choose content to edit"><button type="button" data-studio="home" aria-pressed="true">The study</button><button type="button" data-studio="worlds" aria-pressed="false">Stories</button><button type="button" data-studio="collections" aria-pressed="false">Worlds</button><button type="button" data-studio="gallery" aria-pressed="false">Gallery</button><button type="button" data-studio="comfort" aria-pressed="false">Comfort corner</button><button type="button" data-studio="notes" aria-pressed="false">Project notes</button><button type="button" data-studio="graveyard" aria-pressed="false">Dispatches</button></div><div id="studio-list"></div><form id="studio-form"><div id="studio-fields"></div><div class="form-actions"><button class="button button-pink" type="submit">Save browser draft</button><button class="text-link" type="button" id="new-entry">Start a new entry</button></div></form><p id="studio-status" role="status" aria-live="polite"></p><div class="studio-export"><button class="button" id="export-content" type="button">Export content.js ↓</button><button class="text-link" id="export-json" type="button">Back up as JSON</button><label class="import-label">Import content.json<input id="import-content" type="file" accept="application/json,.json"></label></div><div class="draft-controls"><button class="text-link" type="button" id="preview-published">Preview published version</button><button class="text-link" type="button" id="restore-draft">Reload saved draft</button><button class="text-link" type="button" id="undo-delete" hidden>Undo last removal</button></div><p class="studio-small">Exported content is public when committed. Keep secrets out of lore fields; a spoiler toggle hides text only until a visitor opens it. Old JSON backups remain supported.</p></dialog>
+  <dialog class="studio-dialog" id="studio-dialog" aria-labelledby="studio-title"><button class="dialog-close" type="button" aria-label="Close creator desk">×</button><p class="eyebrow">Make yourself at home</p><h2 id="studio-title">Creator desk</h2><p class="studio-explanation">Edit and preview your collection here. Saved drafts stay in this browser. To publish, export <strong>content.js</strong> and replace that file in your GitHub repository.</p><div class="studio-tabs" role="group" aria-label="Choose content to edit"><button type="button" data-studio="home" aria-pressed="true">The study</button><button type="button" data-studio="worlds" aria-pressed="false">Stories</button><button type="button" data-studio="collections" aria-pressed="false">Worlds</button><button type="button" data-studio="gallery" aria-pressed="false">Gallery</button><button type="button" data-studio="comfort" aria-pressed="false">Comfort corner</button><button type="button" data-studio="notes" aria-pressed="false">Manuscripts</button><button type="button" data-studio="graveyard" aria-pressed="false">Dispatches</button></div><div id="studio-list"></div><form id="studio-form"><div id="studio-fields"></div><div class="form-actions"><button class="button button-pink" type="submit">Save browser draft</button><button class="text-link" type="button" id="new-entry">Start a new entry</button></div></form><p id="studio-status" role="status" aria-live="polite"></p><div class="studio-export"><button class="button" id="export-content" type="button">Export content.js ↓</button><button class="text-link" id="export-json" type="button">Back up as JSON</button><label class="import-label">Import content.json<input id="import-content" type="file" accept="application/json,.json"></label></div><div class="draft-controls"><button class="text-link" type="button" id="preview-published">Preview published version</button><button class="text-link" type="button" id="restore-draft">Reload saved draft</button><button class="text-link" type="button" id="undo-delete" hidden>Undo last removal</button></div><p class="studio-small">Exported content is public when committed. Keep secrets out of lore fields; a spoiler toggle hides text only until a visitor opens it. Old JSON backups remain supported.</p></dialog>
   <dialog id="photo-dialog" class="photo-dialog" aria-labelledby="photo-title" aria-describedby="photo-caption">
     <button class="dialog-close" type="button" aria-label="Close photo">×</button>
     <div id="photo-frame" class="photo-frame"></div>
