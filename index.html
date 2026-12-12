@@ -11,13 +11,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;450;500;600&family=Grenze+Gotisch:wght@600&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=nyx-inbox-1">
+  <link rel="stylesheet" href="style.css?v=nyx-community-1">
   <script src="core.js?v=nyx-inbox-1" defer></script>
   <script src="content.js?v=nyx-inbox-1" defer></script>
   <script src="requests.js?v=nyx-inbox-1" defer></script>
   <script src="gallery.js?v=nyx-inbox-1" defer></script>
   <script src="app.js?v=nyx-inbox-1" defer></script>
 <!-- Layout adapted with permission from s0ftreset/Junipurrr. -->
+  <script src="community.js?v=1" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -45,7 +46,7 @@
     </div>
   </template>
   <a class="skip-link" href="#collection">Skip to the collection</a>
-  <div class="support-bar"><a class="support-kofi" href="#requests">✧　Request a scene　✧</a></div>
+  <div class="support-bar"><a href="#community">Fan art</a>✧<a class="support-kofi" href="#requests">Request a scene</a>✧<a href="#poll">Vote</a></div>
   <header class="site-header">
     <a class="wordmark" href="#home" aria-label="House of Nyx home">House of Nyx<span aria-hidden="true"> ✧</span></a>
     <nav aria-label="Main navigation">
@@ -141,6 +142,47 @@
       <div id="desk-notes" class="manuscript-grid"></div>
       <div id="released-notes"></div>
       <button class="text-link" type="button" id="open-graveyard">✧ Latest dispatches</button>
+    </section>
+    <section class="community section-wrap" id="community" aria-labelledby="community-title">
+      <header>
+        <p class="eyebrow">From the readers</p>
+        <h2 id="community-title">The Readers’ Gallery</h2>
+        <p id="art-intro">The first frame is waiting. Who did you draw?</p>
+      </header>
+      <div class="reader-art" id="reader-art"></div>
+      <div class="community-grid">
+        <form class="community-panel" id="fan-art" aria-labelledby="art-title" method="post" tabindex="-1">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#gold-star"/></svg>
+          <h3 id="art-title">Share your art</h3>
+          <p>Send Nyx a viewable link to your House of Nyx artwork through Formspree. I review each piece before it goes on display.</p>
+          <fieldset>
+            <label>Artwork title or character<input name="title" maxlength="100" required placeholder="Who’s in the frame?"></label>
+            <label>Artwork link<input type="url" name="artwork" maxlength="2000" required placeholder="https://…" aria-describedby="art-help"></label>
+            <p id="art-help">Check that the link opens without signing in. Please leave out private details.</p>
+            <label>Artist credit (optional)<input name="credit" maxlength="90" placeholder="Leave blank for Anonymous"></label>
+            <label class="permission"><input type="checkbox" name="permission" value="I created this work and permit public display on House of Nyx with my chosen credit." required>I made this artwork and give Nyx permission to display it publicly here with my chosen credit.</label>
+            <input type="text" hidden name="_gotcha" autocomplete="off" tabindex="-1">
+          </fieldset>
+          <button class="button button-pink" disabled>Submit for review →</button>
+          <p role="status" aria-live="polite"></p>
+        </form>
+        <form class="community-panel" id="poll" data-poll="next-story-1" aria-labelledby="poll-title" method="post" tabindex="-1">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#gold-sun"/></svg>
+          <h3 id="poll-title">The Readers’ Vote</h3>
+          <fieldset>
+            <legend>What should I write next?</legend>
+            <label class="choice"><input type="radio" name="vote" required value="New character">A brand-new character</label>
+            <label class="choice"><input type="radio" name="vote" value="Alternate scenario">An alternate scenario for an existing bot</label>
+            <label class="choice"><input type="radio" name="vote" value="Sequel">A sequel to an existing story</label>
+            <label class="choice"><input type="radio" name="vote" value="World expansion">More lore for an existing world</label>
+            <label>Any particular character or world? (optional)<input name="suggestion" maxlength="150" placeholder="I have someone in mind…"></label>
+            <input type="text" hidden name="_gotcha" autocomplete="off" tabindex="-1">
+          </fieldset>
+          <p>Votes go privately to Nyx through Formspree. This browser remembers that you voted.</p>
+          <button class="button button-pink" disabled>Cast my vote →</button>
+          <p role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
     <section class="request-section section-wrap" id="requests" aria-labelledby="request-title" tabindex="-1">
       <div class="request-intro">
