@@ -1517,7 +1517,8 @@ window.NYX_CONTENT = {
     "note": "All bots are AnyPOV unless otherwise stated. Save a story with the heart and it’ll be waiting for you on this device. ♡",
     "featuredId": "vaelric-draven",
     "featuredNote": "A High Fae lord who has some serious apologizing to do.",
-    "spotifyTitle": "The Conservatory Waltz",
+    "spotifyUrl": "https://open.spotify.com/playlist/6m6nhFfGouJQhuAxvkdTUx",
+    "spotifyTitle": "House of Nyx",
     "spotifyNote": "For the ball where you promised yourself you wouldn’t dance with him again.",
     "cricketMessages": [
       "Murphy recommends a slow burn and a very long walk.",
