@@ -7,7 +7,7 @@
   const approvedArt = [{
     image: 'assets/player-art-01.webp',
     alt: 'A silver-haired elf and a dark-haired elf gaze at one another beside a glowing fireplace.',
-    title: 'By Firelight',
+    title: 'from: juni',
     credit: ''
   }];
   const viewer = byId('art-viewer');
