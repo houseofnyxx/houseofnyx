@@ -4,7 +4,13 @@
   const home = window.NYX_CONTENT.home;
   const endpoint = window.NyxCore.requestEndpoint(home.requestEndpoint);
   // Add reviewed artwork only. Each entry has image, alt, title and credit.
-  const approvedArt = [];
+  const approvedArt = [{
+    image: 'assets/player-art-01.webp',
+    alt: 'A silver-haired elf and a dark-haired elf gaze at one another beside a glowing fireplace.',
+    title: 'By Firelight',
+    credit: ''
+  }];
+  const viewer = byId('art-viewer');
   for (const item of approvedArt) {
     const figure = document.createElement('figure');
     const image = document.createElement('img');
@@ -12,8 +18,20 @@
     image.alt = item.alt;
     image.loading = 'lazy';
     const caption = document.createElement('figcaption');
-    caption.textContent = item.title + ' · ' + item.credit;
-    figure.append(image, caption);
+    caption.textContent = [item.title, item.credit].filter(Boolean).join(' · ');
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.setAttribute('aria-label', 'Enlarge ' + item.title);
+    open.setAttribute('aria-haspopup', 'dialog');
+    open.append(image);
+    open.onclick = () => {
+      const full = viewer.querySelector('img');
+      full.src = image.src;
+      full.alt = item.alt;
+      viewer.querySelector('a').href = image.src;
+      viewer.showModal();
+    };
+    figure.append(open, caption);
     byId('reader-art').append(figure);
   }
   byId('art-intro').hidden = approvedArt.length > 0;
