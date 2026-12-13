@@ -402,7 +402,8 @@
 #find-me p{font:italic 22px/1.5 var(--serif);margin:24px 0 0}
 #find-me p strong{display:inline-block;color:var(--pink);user-select:all}
 
-.album-preview{width:min(100%,760px);margin:clamp(28px,4vw,52px) auto 24px;text-align:center}
-.album-preview .lancet{display:block;aspect-ratio:1.85;background:#091321}
-.album-preview .glass img{display:block;object-fit:contain;object-position:center;padding:4% 0}
+.album-preview{width:calc(50% - 20px);margin:clamp(28px,4vw,52px) auto 24px;text-align:center}
+.album-preview .lancet{display:block;background:#091321}
+.album-preview .glass img{display:block;object-fit:contain;object-position:center;padding:2.5% 0}
 .album-preview figcaption{margin-top:14px;font:600 clamp(32px,3vw,44px)/1.1 var(--inscription);color:var(--paper)}
+@media(max-width:760px){.album-preview{width:100%}}
