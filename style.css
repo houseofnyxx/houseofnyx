@@ -412,9 +412,8 @@
 #reading h2{margin:5px 0 34px;font:600 clamp(40px,5vw,68px)/1.05 var(--inscription)}
 .reading-shelf{display:flex;flex-wrap:wrap;justify-content:center;gap:44px}
 .reading-book{width:min(100%,310px);overflow-wrap:anywhere}
-.nyx-binding{margin:auto;position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;width:90%;min-height:354px;padding:40px 28px 40px 40px;gap:20px;color:#ffe1aa;background:linear-gradient(90deg,#09111e,#34526f 3%,#0a1528 6%,transparent 9%),radial-gradient(ellipse at top,#25466f,#0d192b);border:1px solid #b39361;border-radius:8px 2px 2px 8px;box-shadow:0 3px #ead4ac,0 5px #81613d,0 8px #13253b,0 15px 24px #0007}
-.nyx-binding:before{content:"";position:absolute;inset:12px 12px 12px 25px;border:4px double #be965a;pointer-events:none}
-.nyx-binding svg{width:44px;height:44px}
-.nyx-binding h3{font:600 34px/1.05 var(--inscription);margin:0;color:var(--paper)}
-.nyx-binding p{font:italic 22px/1.2 var(--serif);margin:0}
+.nightstand-cover{display:block;width:min(86%,254px);margin:0 auto 24px;padding:9px;background:#101e30;border:1px solid #edca98;box-shadow:inset 0 0 0 4px #101e30,inset 0 0 0 5px #856b46,0 12px 25px #0007}
+.nightstand-cover img{display:block;width:100%;height:auto}
+.reading-book h3{margin:0;font:600 34px/1.1 var(--inscription);color:var(--paper)}
+.reading-book p{margin:8px 0 0;font:italic 22px/1.2 var(--serif);color:var(--pink)}
 .reading-note{font:italic 21px/1.4 var(--serif);margin:24px auto 0;color:var(--pink)}
