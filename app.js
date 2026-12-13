@@ -112,13 +112,68 @@
  function loreSection(items){if(!items?.length)return null;const section=el('section','lore-section');section.append(el('p','eyebrow','A note in the margin'),el('h2','','From the chronicles'));items.forEach(x=>{const d=el('details','lore-note');d.append(el('summary','',(x.spoiler?'Spoiler · ':'')+x.title),el('p','',x.text));section.append(d)});return section}
  function launch(s){return link(s.url?'Open this bot on DJAI →':'Browse my DJAI profile →',C.safeUrl(s.url)||C.safeUrl(content.profileUrl),'button button-pink',true)}
  function share(s){const u=new URL(location.href);u.hash=storyLink(s);navigator.clipboard?.writeText(u.href).then(()=>toast('Story link copied ♡')).catch(()=>toast('Copy the address in your browser to share this story.'))||toast('Copy the address in your browser to share this story.')}
+ function margins(story) {
+   const section=el('section','community-panel margins');
+   section.setAttribute('aria-labelledby','margin-title');
+   section.innerHTML=`
+     <p class="eyebrow">✦ Reader comments</p>
+     <h2 id="margin-title">Notes in the Margins</h2>
+     <div class="margin-list" aria-live="polite"></div>
+     <form method="post">
+       <label>Pen name (optional)<input name="alias" maxlength="48" placeholder="Anonymous" autocomplete="off"></label>
+       <label>Leave a comment<textarea name="note" required maxlength="1500" rows="4" placeholder="Which moment stayed with you?"></textarea></label>
+       <p>Nyx reviews comments before publication. Your pen name and comment may appear here. Please keep private details out of your note.</p>
+       <button class="button button-pink" type="submit">Send for review</button>
+       <p role="status"></p>
+     </form>`;
+   const list=section.querySelector('.margin-list');
+   // Only manually approved entries belong in comments.json. Never copy raw inbox data.
+   fetch('comments.json',{cache:'no-cache'}).then(r=>r.json()).then(rows=>{
+     const notes=rows.filter(row=>row.storyId===story.id && typeof row.comment==='string' && row.comment.trim());
+     if(!notes.length) list.textContent='No comments yet. Be the first to leave a note.';
+     for(const note of notes){
+       const entry=el('article','margin-entry');
+       entry.append(el('strong','',note.penName||'Anonymous'),el('p','',note.comment));
+       list.append(entry);
+     }
+   }).catch(()=>{list.textContent='Comments could not be loaded. Try refreshing the page.'});
+   const form=section.querySelector('form'), status=form.querySelector('[role=status]');
+   const send=form.querySelector('button'), endpoint=C.requestEndpoint(content.home.requestEndpoint);
+   if(!endpoint){send.disabled=true;status.textContent='Submissions are closed.'}
+   form.onsubmit=async event=>{
+     event.preventDefault();
+     if(!endpoint||send.disabled)return;
+     const comment=form.elements.note.value.trim();
+     if(!comment){status.textContent='Please write a comment first.';return}
+     const penName=form.elements.alias.value.trim()||'Anonymous';
+     const data={subject:'Reader comment — '+story.title,storyId:story.id,story:story.title,
+       page:new URL(storyLink(story),location.href).href,penName,comment};
+     send.disabled=true;
+     form.elements.note.readOnly=form.elements.alias.readOnly=true;
+     status.textContent='Sending…';
+     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+     try{
+       const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:controller.signal});
+       if(!response.ok)throw Error();
+       form.reset();
+       status.textContent='Sent to Nyx for review. Your note will appear here if approved.';
+     }catch{
+       status.textContent='Delivery could not be confirmed. Copy your note or try again.';
+     }finally{
+       clearTimeout(timer);
+       send.disabled=false;
+       form.elements.note.readOnly=form.elements.alias.readOnly=false;
+     }
+   };
+   return section;
+ }
  function renderStory(s){const view=$('#detail-view');view.className='detail-view theme-'+(s.theme||'romance');const parent=content.collections.find(w=>w.id===s.worldId);const bread=el('nav','story-breadcrumb');bread.setAttribute('aria-label','Story breadcrumb');bread.append(link(C.isAdult(s,content)?'← Back to After dark':s.shelf==='anime'?'← Back to Anime':'← Back to Nyx’s study',C.isAdult(s,content)?'#adult':s.shelf==='anime'?'#world/anime':'#collection','text-link'));if(parent)bread.append(link(parent.title+' →',worldLink(parent),'text-link'));const hero=el('header','story-hero');hero.append(portrait(s));const info=el('div','story-intro');const badge=popularity(s);if(badge)info.append(badge);info.append(el('p','eyebrow',kindName(s)+' · '+s.subtitle),el('h1','',s.title),el('p','story-premise',s.description),tags(s.tags));const actions=el('div','story-actions');const b=button(saved.includes(s.id)?'★ Saved':'☆ Save story','button',()=>save(s.id));b.dataset.saveId=s.id;b.setAttribute('aria-pressed',String(saved.includes(s.id)));actions.append(launch(s));if(C.safeUrl(s.websiteUrl))actions.append(link('Visit their website ↗',C.safeUrl(s.websiteUrl),'button',true));if(content.gallery.some(p=>p.storyId===s.id))actions.append(link('View photo album →','#gallery/'+encodeURIComponent(s.id),'text-link'));actions.append(b,button('Copy story link','text-link',()=>share(s)));info.append(actions);if(!s.url)info.append(el('p','detail-footnote','This entry links to Nyx’s creator profile; an individual bot link has not been added.'));hero.append(info);view.replaceChildren(bread,hero);
  const body=el('div','story-body');const role=el('section','role-note');role.append(el('p','eyebrow','Your place in the story'),el('h2','',s.kind==='character'?'What binds you?':'Whose part will you play?'),el('p','',s.playerRole||'Read the opening scene on DJAI to see where you enter the tale.'));body.append(role);
  if(s.complications.length){const c=el('section','complications');c.append(el('p','eyebrow','A warning, between friends'),el('h2','','The complications'));const list=el('ul');s.complications.forEach(t=>list.append(el('li','',t)));c.append(list);body.append(c)}
  const companion=websiteSection(s);if(companion)body.append(companion);
  if(s.cast.length){const c=el('section','cast-section');c.append(el('p','eyebrow','Names worth remembering'),el('h2','','Meet the cast'));const grid=el('div','cast-grid');s.cast.forEach(p=>{const card=el('article','cast-card');if(p.image)card.append(img(p.image,p.name));else card.append(el('span','cast-monogram',p.name.charAt(0)));const d=el('div');d.append(el('h3','',p.name),el('p','',p.role));card.append(d);grid.append(card)});c.append(grid);body.append(c)}
  if(s.starts.length){const c=el('section','starts-section');c.append(el('p','eyebrow','Choose your first scene'),el('h2','','Opening previews'));s.starts.forEach((st,i)=>{const n=el('article','start-card');n.append(el('span','eyebrow',String(i+1).padStart(2,'0')),el('h3','',st.title),el('p','',st.text));if(st.url||s.url)n.append(link('Read the opening on DJAI →',C.safeUrl(st.url)||C.safeUrl(s.url),'text-link',true));c.append(n)});body.append(c)}
- const lore=loreSection(s.lore);if(lore)body.append(lore);const related=(C.isAdult(s,content)?content:publicContent()).worlds.filter(x=>x.id!==s.id&&s.worldId&&x.worldId===s.worldId);if(related.length){const n=el('section','related');n.append(el('h2','','Elsewhere in this realm'));const grid=el('div','world-grid');grid.append(...related.map(card));n.append(grid);body.append(n)}view.append(body);document.title=s.title+' · House of Nyx';}
+ const lore=loreSection(s.lore);if(lore)body.append(lore);body.append(margins(s));const related=(C.isAdult(s,content)?content:publicContent()).worlds.filter(x=>x.id!==s.id&&s.worldId&&x.worldId===s.worldId);if(related.length){const n=el('section','related');n.append(el('h2','','Elsewhere in this realm'));const grid=el('div','world-grid');grid.append(...related.map(card));n.append(grid);body.append(n)}view.append(body);document.title=s.title+' · House of Nyx';}
  function renderAnime(folder){
   const view=$('#detail-view');view.className='detail-view theme-'+folder.theme;
   const head=el('header','world-entrance anime-entrance');

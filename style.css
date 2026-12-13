@@ -417,3 +417,12 @@
 .reading-book h3{margin:0;font:600 34px/1.1 var(--inscription);color:var(--paper)}
 .reading-book p{margin:8px 0 0;font:italic 22px/1.2 var(--serif);color:var(--pink)}
 .reading-note{font:italic 21px/1.4 var(--serif);margin:24px auto 0;color:var(--pink)}
+
+.margins{grid-column:1/-1;width:min(100%,800px);margin:18px auto;text-align:left;overflow-wrap:anywhere}
+.margins h2{font:600 clamp(34px,5vw,50px)/1.08 var(--inscription);margin:8px 0 22px}
+.margin-list{color:var(--pink);border-bottom:1px solid #856b46;padding-bottom:20px;margin-bottom:22px}
+.margin-entry{border-top:1px solid var(--line);padding-top:16px}
+.margin-entry p{white-space:pre-wrap}
+.margins form p{font:14px/1.55 var(--sans)}
+.margins form input,.margins form textarea{font:16px/1.5 var(--sans)}
+.margins [role=status]:empty{margin:0}
