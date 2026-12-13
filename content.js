@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "50,764 messages",
+      "chatMilestone": "51,556 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "25,948 messages",
+      "chatMilestone": "25,990 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "19,966 messages"
+      "chatMilestone": "20,174 messages"
     },
     {
       "id": "rhys-mercer",
@@ -120,7 +120,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,312 messages",
+      "chatMilestone": "17,364 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -151,7 +151,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "16,566 messages",
+      "chatMilestone": "16,576 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -192,6 +192,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "13,938 messages"
+    },
+    {
       "id": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
       "url": "https://dreamjourneyai.com/app/creation/9805d91a-917e-40e2-93da-f8ef10420854",
       "subtitle": "The Monster at Court",
@@ -216,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "13,496 messages"
+      "chatMilestone": "13,512 messages"
     },
     {
       "id": "adrian-kane",
@@ -249,31 +274,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "A Matter of Discretion",
-      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
-      "worldId": "contemporary",
-      "tags": [
-        "urban",
-        "modernday",
-        "human",
-        "romance"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Konstantinos “Kostas” Tadros",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
-      "adult": false,
-      "chatMilestone": "12,338 messages"
     },
     {
       "id": "bot-48de0a0d-2cfd-46a3-8541-c29f2f576647",
@@ -325,7 +325,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,672 messages",
+      "chatMilestone": "11,726 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -355,7 +355,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,410 messages",
+      "chatMilestone": "11,412 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -448,7 +448,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "9,354 messages",
+      "chatMilestone": "9,396 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -562,7 +562,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "5,736 messages",
+      "chatMilestone": "5,750 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -914,7 +914,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "3,140 messages",
+      "chatMilestone": "3,142 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1150,7 +1150,7 @@ window.NYX_CONTENT = {
       "title": "Crown Prince Cyprien Sorel",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
       "adult": false,
-      "chatMilestone": "1,384 messages"
+      "chatMilestone": "1,414 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
