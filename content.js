@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "51,812 messages",
+      "chatMilestone": "51,944 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "20,214 messages"
+      "chatMilestone": "20,294 messages"
     },
     {
       "id": "rhys-mercer",
@@ -214,7 +214,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "14,454 messages"
+      "chatMilestone": "15,232 messages"
     },
     {
       "id": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "13,512 messages"
+      "chatMilestone": "13,664 messages"
     },
     {
       "id": "adrian-kane",
@@ -1100,6 +1100,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "subtitle": "A Crown Stained with Blood",
+      "description": "Cyprien will inherit a crown stained with the blood of witches. Three years ago, you risked the secret in your veins to save his life.",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "historical",
+        "romance",
+        "royalty"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Crown Prince Cyprien Sorel",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
+      "adult": false,
+      "chatMilestone": "1,680 messages"
+    },
+    {
       "id": "bot-dfd0ecfa-d627-40cf-b3dd-4fc3905bf36e",
       "title": "Lawrence 'Law' Holland",
       "subtitle": "The Getaway",
@@ -1128,29 +1153,29 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
-      "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
-      "subtitle": "A Crown Stained with Blood",
-      "description": "Cyprien will inherit a crown stained with the blood of witches. Three years ago, you risked the secret in your veins to save his life.",
-      "worldId": "",
+      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "subtitle": "The Rockcier Sea",
+      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
+      "worldId": "historical",
       "tags": [
-        "fantasy",
         "historical",
-        "romance",
-        "royalty"
+        "human",
+        "oc",
+        "pirate"
       ],
-      "category": "fantasy",
-      "theme": "manor",
+      "category": "fandom",
+      "theme": "lounge",
       "kind": "character",
       "moods": {
         "connection": "open",
-        "setting": "fantasy",
+        "setting": "fandom",
         "intensity": "tangled"
       },
-      "title": "Crown Prince Cyprien Sorel",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
+      "title": "Ansel the Albatross",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "adult": false,
-      "chatMilestone": "1,472 messages"
+      "chatMilestone": "1,652 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
@@ -1212,6 +1237,35 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
+      "title": "Lioran Kess - The Pillar of Winter",
+      "subtitle": "The Pillar of Winter",
+      "description": "They call him winter made flesh. Ask Lioran Kess what he was first, and he’ll tell you he was a shepherd’s son.",
+      "kind": "character",
+      "worldId": "",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2cb151eb-a168-4cc0-0d54-66c46bc61e00/small",
+      "url": "https://dreamjourneyai.com/app/creation/05e76936-97b4-40e0-8f6c-1ff2808f2959",
+      "tags": [
+        "Fantasy",
+        "OC",
+        "fantasy",
+        "romance",
+        "demigod",
+        "magic",
+        "male"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "528 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-6576490e-eabe-4bbb-9dcb-ed6d612f2f64",
       "title": "Marco Solís",
       "subtitle": "A Song for the Drowned",
@@ -1234,60 +1288,6 @@ window.NYX_CONTENT = {
       "theme": "manor",
       "category": "fantasy",
       "chatMilestone": "516 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "subtitle": "The Rockcier Sea",
-      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
-      "worldId": "historical",
-      "tags": [
-        "historical",
-        "human",
-        "oc",
-        "pirate"
-      ],
-      "category": "fandom",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fandom",
-        "intensity": "tangled"
-      },
-      "title": "Ansel the Albatross",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/73ef0422-128f-49c9-4c2d-31fa8f5be900/small",
-      "adult": false,
-      "chatMilestone": "470 messages"
-    },
-    {
-      "id": "bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
-      "title": "Lioran Kess - The Pillar of Winter",
-      "subtitle": "The Pillar of Winter",
-      "description": "They call him winter made flesh. Ask Lioran Kess what he was first, and he’ll tell you he was a shepherd’s son.",
-      "kind": "character",
-      "worldId": "",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2cb151eb-a168-4cc0-0d54-66c46bc61e00/small",
-      "url": "https://dreamjourneyai.com/app/creation/05e76936-97b4-40e0-8f6c-1ff2808f2959",
-      "tags": [
-        "Fantasy",
-        "OC",
-        "fantasy",
-        "romance",
-        "demigod",
-        "magic",
-        "male"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "464 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1932,7 +1932,7 @@ window.NYX_CONTENT = {
       "id": "art-djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
       "storyId": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
       "caption": "The Rockcier Sea",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/73ef0422-128f-49c9-4c2d-31fa8f5be900/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "title": "Ansel the Albatross",
       "alt": "Ansel the Albatross"
     }
