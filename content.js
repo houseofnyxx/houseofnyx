@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "51,556 messages",
+      "chatMilestone": "51,812 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "25,990 messages",
+      "chatMilestone": "26,052 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "20,174 messages"
+      "chatMilestone": "20,214 messages"
     },
     {
       "id": "rhys-mercer",
@@ -120,7 +120,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,364 messages",
+      "chatMilestone": "17,400 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -214,7 +214,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "13,938 messages"
+      "chatMilestone": "14,454 messages"
     },
     {
       "id": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
@@ -1150,7 +1150,7 @@ window.NYX_CONTENT = {
       "title": "Crown Prince Cyprien Sorel",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
       "adult": false,
-      "chatMilestone": "1,414 messages"
+      "chatMilestone": "1,472 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
@@ -1242,6 +1242,60 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "subtitle": "The Rockcier Sea",
+      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
+      "worldId": "historical",
+      "tags": [
+        "historical",
+        "human",
+        "oc",
+        "pirate"
+      ],
+      "category": "fandom",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fandom",
+        "intensity": "tangled"
+      },
+      "title": "Ansel the Albatross",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/73ef0422-128f-49c9-4c2d-31fa8f5be900/small",
+      "adult": false,
+      "chatMilestone": "470 messages"
+    },
+    {
+      "id": "bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
+      "title": "Lioran Kess - The Pillar of Winter",
+      "subtitle": "The Pillar of Winter",
+      "description": "They call him winter made flesh. Ask Lioran Kess what he was first, and he’ll tell you he was a shepherd’s son.",
+      "kind": "character",
+      "worldId": "",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2cb151eb-a168-4cc0-0d54-66c46bc61e00/small",
+      "url": "https://dreamjourneyai.com/app/creation/05e76936-97b4-40e0-8f6c-1ff2808f2959",
+      "tags": [
+        "Fantasy",
+        "OC",
+        "fantasy",
+        "romance",
+        "demigod",
+        "magic",
+        "male"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "464 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-9b1282b2-b52e-4a8e-b51f-af7215dedf9f",
       "title": "Karl Voss",
       "subtitle": "The Wandering Prince",
@@ -1267,35 +1321,6 @@ window.NYX_CONTENT = {
       "lore": [],
       "moods": {
         "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-05e76936-97b4-40e0-8f6c-1ff2808f2959",
-      "title": "Lioran Kess - The Pillar of Winter",
-      "subtitle": "The Pillar of Winter",
-      "description": "They call him winter made flesh. Ask Lioran Kess what he was first, and he’ll tell you he was a shepherd’s son.",
-      "kind": "character",
-      "worldId": "",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/2cb151eb-a168-4cc0-0d54-66c46bc61e00/small",
-      "url": "https://dreamjourneyai.com/app/creation/05e76936-97b4-40e0-8f6c-1ff2808f2959",
-      "tags": [
-        "Fantasy",
-        "OC",
-        "fantasy",
-        "romance",
-        "demigod",
-        "magic",
-        "male"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "402 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -1466,18 +1491,10 @@ window.NYX_CONTENT = {
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/81826235-007b-4f6b-03f2-78c94a804f00/small",
-      "subtitle": "8 stories"
+      "subtitle": "9 stories"
     }
   ],
   "notes": [
-    {
-      "id": "ansel",
-      "title": "Ansel the Albatross",
-      "subtitle": "The Meridian Sea",
-      "description": "Ten years ago, he left you to join the navy. Now he’s back in Brackwater, and the bounty on his head is five thousand crowns.",
-      "image": "assets/ansel.webp",
-      "status": "Coming soon"
-    },
     {
       "id": "morryn",
       "title": "Morryn Kavka",
@@ -1910,6 +1927,14 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
       "title": "Crown Prince Cyprien Sorel",
       "alt": "Crown Prince Cyprien Sorel"
+    },
+    {
+      "id": "art-djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "storyId": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "caption": "The Rockcier Sea",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/73ef0422-128f-49c9-4c2d-31fa8f5be900/small",
+      "title": "Ansel the Albatross",
+      "alt": "Ansel the Albatross"
     }
   ],
   "comfort": [

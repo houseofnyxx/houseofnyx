@@ -426,3 +426,6 @@
 .margins form p{font:14px/1.55 var(--sans)}
 .margins form input,.margins form textarea{font:16px/1.5 var(--sans)}
 .margins [role=status]:empty{margin:0}
+
+#desk-notes{display:contents}
+.manuscript-grid .album-preview{width:100%;margin:0}
