@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "51,944 messages",
+      "chatMilestone": "52,128 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "20,294 messages"
+      "chatMilestone": "20,520 messages"
     },
     {
       "id": "rhys-mercer",
@@ -151,13 +151,38 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "16,576 messages",
+      "chatMilestone": "16,768 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "16,022 messages"
     },
     {
       "id": "divine-tapestry",
@@ -192,31 +217,6 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "A Matter of Discretion",
-      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
-      "worldId": "contemporary",
-      "tags": [
-        "urban",
-        "modernday",
-        "human",
-        "romance"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Konstantinos “Kostas” Tadros",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
-      "adult": false,
-      "chatMilestone": "15,232 messages"
-    },
-    {
       "id": "djai-9805d91a-917e-40e2-93da-f8ef10420854",
       "url": "https://dreamjourneyai.com/app/creation/9805d91a-917e-40e2-93da-f8ef10420854",
       "subtitle": "The Monster at Court",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "13,664 messages"
+      "chatMilestone": "13,860 messages"
     },
     {
       "id": "adrian-kane",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,174 messages",
+      "chatMilestone": "11,192 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -448,7 +448,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "9,396 messages",
+      "chatMilestone": "9,446 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -712,7 +712,7 @@ window.NYX_CONTENT = {
       "adult": true,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,886 messages",
+      "chatMilestone": "4,894 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -806,6 +806,31 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "subtitle": "The Rockcier Sea",
+      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
+      "worldId": "historical",
+      "tags": [
+        "historical",
+        "human",
+        "oc",
+        "pirate"
+      ],
+      "category": "fandom",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fandom",
+        "intensity": "tangled"
+      },
+      "title": "Ansel the Albatross",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
+      "adult": false,
+      "chatMilestone": "3,976 messages"
     },
     {
       "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
@@ -1071,6 +1096,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
+      "subtitle": "A Crown Stained with Blood",
+      "description": "Cyprien will inherit a crown stained with the blood of witches. Three years ago, you risked the secret in your veins to save his life.",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "historical",
+        "romance",
+        "royalty"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Crown Prince Cyprien Sorel",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
+      "adult": false,
+      "chatMilestone": "1,734 messages"
+    },
+    {
       "id": "bot-8550df17-1cc9-40b6-bcca-c955bad68562",
       "title": "Leon Whitlock",
       "subtitle": "An Empire of His Own",
@@ -1100,31 +1150,6 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
-      "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
-      "subtitle": "A Crown Stained with Blood",
-      "description": "Cyprien will inherit a crown stained with the blood of witches. Three years ago, you risked the secret in your veins to save his life.",
-      "worldId": "",
-      "tags": [
-        "fantasy",
-        "historical",
-        "romance",
-        "royalty"
-      ],
-      "category": "fantasy",
-      "theme": "manor",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fantasy",
-        "intensity": "tangled"
-      },
-      "title": "Crown Prince Cyprien Sorel",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
-      "adult": false,
-      "chatMilestone": "1,680 messages"
-    },
-    {
       "id": "bot-dfd0ecfa-d627-40cf-b3dd-4fc3905bf36e",
       "title": "Lawrence 'Law' Holland",
       "subtitle": "The Getaway",
@@ -1151,31 +1176,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "subtitle": "The Rockcier Sea",
-      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
-      "worldId": "historical",
-      "tags": [
-        "historical",
-        "human",
-        "oc",
-        "pirate"
-      ],
-      "category": "fandom",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fandom",
-        "intensity": "tangled"
-      },
-      "title": "Ansel the Albatross",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
-      "adult": false,
-      "chatMilestone": "1,652 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
