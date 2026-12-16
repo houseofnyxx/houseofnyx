@@ -108,15 +108,8 @@
   const frame=el('iframe','spotify-embed');frame.title='Spotify playlist — '+(home.spotifyTitle||'Nyx’s soundtrack');frame.src=next;frame.width='100%';frame.height='352';frame.loading='lazy';frame.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;slot.append(frame);
  }
  function renderGraveyard(){
-   const docket=$('#docket-list');
-   docket.replaceChildren(...content.graveyard.slice(0,3).map(g=>{
-     const entry=el('details','');
-     const heading=el('summary','');
-     heading.append(el('small','',g.verdict),el('span','',g.title));
-     entry.append(heading,el('p','',g.cause));
-     return entry;
-   }));
-   if(!docket.childElementCount)docket.textContent='No dispatches yet.';
+   const tanen=publicContent().worlds.find(s=>s.id==='bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb'&&C.onMain(s));
+   $('#desk-bot').replaceChildren(...(tanen?[card(tanen)]:[]));
    $('#graveyard-list').replaceChildren(...content.graveyard.map(g=>{const n=el('article','gravestone');n.append(el('span','grave-cross','✧'),el('h3','',g.title),el('p','',g.cause),el('small','',g.verdict));return n}));if(!content.graveyard.length)$('#graveyard-list').append(el('p','','No dispatches yet.'))}
  function render(){$('#juni-note').textContent=content.home.note;$('#about-text').textContent=content.about;$$('.profile-link').forEach(a=>a.href=C.safeUrl(content.profileUrl));$$('.fictionlab-link').forEach(a=>{const url=C.safeUrl(content.fictionLabUrl);a.hidden=!url;if(url)a.href=url;else a.removeAttribute('href')});renderStories();renderCollections();renderFeatured();renderNotes();renderComfort();window.NyxRequests.render(publicContent(),isDraft);renderMusic();renderGraveyard();$('#draft-banner').hidden=!isDraft;route(false)}
  function loreSection(items){if(!items?.length)return null;const section=el('section','lore-section');section.append(el('p','eyebrow','A note in the margin'),el('h2','','From the chronicles'));items.forEach(x=>{const d=el('details','lore-note');d.append(el('summary','',(x.spoiler?'Spoiler · ':'')+x.title),el('p','',x.text));section.append(d)});return section}
