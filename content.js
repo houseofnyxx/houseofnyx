@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "52,128 messages",
+      "chatMilestone": "52,344 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,052 messages",
+      "chatMilestone": "26,136 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "20,520 messages"
+      "chatMilestone": "20,986 messages"
     },
     {
       "id": "rhys-mercer",
@@ -120,7 +120,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,400 messages",
+      "chatMilestone": "17,458 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -151,7 +151,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "16,768 messages",
+      "chatMilestone": "16,908 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -182,7 +182,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "16,022 messages"
+      "chatMilestone": "16,784 messages"
     },
     {
       "id": "divine-tapestry",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "13,860 messages"
+      "chatMilestone": "14,102 messages"
     },
     {
       "id": "adrian-kane",
@@ -267,7 +267,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "12,958 messages",
+      "chatMilestone": "12,968 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,192 messages",
+      "chatMilestone": "11,404 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -660,6 +660,37 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "title": "Thavran Korthas the Marked",
+      "subtitle": "The Last Defiance",
+      "description": "Thavran has taken your kingdom. He’s still waiting for you to yield.",
+      "kind": "character",
+      "worldId": "araya",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
+      "url": "https://dreamjourneyai.com/app/creation/19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "tags": [
+        "Araya",
+        "Character",
+        "NSFW",
+        "OC",
+        "mythical",
+        "redemption",
+        "husband",
+        "royalty",
+        "oc"
+      ],
+      "adult": true,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "4,934 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-503cb1a6-cb28-457e-a892-07d4d59d264b",
       "title": "Beau Li || Maelix ꩜",
       "subtitle": "A Rival in the Rift",
@@ -690,35 +721,29 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
-      "title": "Thavran Korthas the Marked",
-      "subtitle": "The Last Defiance",
-      "description": "Thavran has taken your kingdom. He’s still waiting for you to yield.",
-      "kind": "character",
-      "worldId": "araya",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
-      "url": "https://dreamjourneyai.com/app/creation/19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "subtitle": "The Rockcier Sea",
+      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
+      "worldId": "historical",
       "tags": [
-        "Araya",
-        "Character",
-        "NSFW",
-        "OC",
-        "mythical",
-        "redemption",
-        "husband",
-        "royalty",
-        "oc"
+        "historical",
+        "human",
+        "oc",
+        "pirate"
       ],
-      "adult": true,
+      "category": "fandom",
       "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "4,894 messages",
-      "lore": [],
+      "kind": "character",
       "moods": {
-        "setting": "modern",
         "connection": "open",
+        "setting": "fandom",
         "intensity": "tangled"
-      }
+      },
+      "title": "Ansel the Albatross",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
+      "adult": false,
+      "chatMilestone": "4,688 messages"
     },
     {
       "id": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
@@ -806,31 +831,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "subtitle": "The Rockcier Sea",
-      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
-      "worldId": "historical",
-      "tags": [
-        "historical",
-        "human",
-        "oc",
-        "pirate"
-      ],
-      "category": "fandom",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fandom",
-        "intensity": "tangled"
-      },
-      "title": "Ansel the Albatross",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
-      "adult": false,
-      "chatMilestone": "3,976 messages"
     },
     {
       "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
