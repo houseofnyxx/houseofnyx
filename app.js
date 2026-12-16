@@ -107,7 +107,17 @@
   if(!playlist){const player=el('audio');player.src=waltz();player.controls=true;player.loop=true;player.setAttribute('aria-label','The Conservatory Waltz');slot.append(player);return}
   const frame=el('iframe','spotify-embed');frame.title='Spotify playlist — '+(home.spotifyTitle||'Nyx’s soundtrack');frame.src=next;frame.width='100%';frame.height='352';frame.loading='lazy';frame.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;slot.append(frame);
  }
- function renderGraveyard(){$('#graveyard-list').replaceChildren(...content.graveyard.map(g=>{const n=el('article','gravestone');n.append(el('span','grave-cross','✧'),el('h3','',g.title),el('p','',g.cause),el('small','',g.verdict));return n}));if(!content.graveyard.length)$('#graveyard-list').append(el('p','','No new casualties. For now.'))}
+ function renderGraveyard(){
+   const docket=$('#docket-list');
+   docket.replaceChildren(...content.graveyard.slice(0,3).map(g=>{
+     const entry=el('details','');
+     const heading=el('summary','');
+     heading.append(el('small','',g.verdict),el('span','',g.title));
+     entry.append(heading,el('p','',g.cause));
+     return entry;
+   }));
+   if(!docket.childElementCount)docket.textContent='No dispatches yet.';
+   $('#graveyard-list').replaceChildren(...content.graveyard.map(g=>{const n=el('article','gravestone');n.append(el('span','grave-cross','✧'),el('h3','',g.title),el('p','',g.cause),el('small','',g.verdict));return n}));if(!content.graveyard.length)$('#graveyard-list').append(el('p','','No dispatches yet.'))}
  function render(){$('#juni-note').textContent=content.home.note;$('#about-text').textContent=content.about;$$('.profile-link').forEach(a=>a.href=C.safeUrl(content.profileUrl));$$('.fictionlab-link').forEach(a=>{const url=C.safeUrl(content.fictionLabUrl);a.hidden=!url;if(url)a.href=url;else a.removeAttribute('href')});renderStories();renderCollections();renderFeatured();renderNotes();renderComfort();window.NyxRequests.render(publicContent(),isDraft);renderMusic();renderGraveyard();$('#draft-banner').hidden=!isDraft;route(false)}
  function loreSection(items){if(!items?.length)return null;const section=el('section','lore-section');section.append(el('p','eyebrow','A note in the margin'),el('h2','','From the chronicles'));items.forEach(x=>{const d=el('details','lore-note');d.append(el('summary','',(x.spoiler?'Spoiler · ':'')+x.title),el('p','',x.text));section.append(d)});return section}
  function launch(s){return link(s.url?'Open this bot on DJAI →':'Browse my DJAI profile →',C.safeUrl(s.url)||C.safeUrl(content.profileUrl),'button button-pink',true)}
@@ -268,7 +278,7 @@
  gallery:[['title','Photo title','text',true],['storyId','Character / scenario album (optional)','stories'],['image','Photo file or image URL','image',true],['alt','Describe the image (for screen readers)','textarea',true],['caption','Caption / scene note','textarea']],
  comfort:[['title','Bot title','text',true],['creator','Creator name / handle','text',true],['url','Original bot link','url',true],['creatorUrl','Creator profile link','url'],['note','Your note about this favorite','textarea'],['image','Cover artwork (optional)','image']],
  notes:[['title','Project title','text',true],['subtitle','A short label','text'],['description','Your note','textarea',true],['status','Project status','select',Object.entries(stageNames)],['image','Preview artwork','image'],['storyId','Linked story','stories'],['url','Other preview link','url']],
- graveyard:[['title','The dearly rejected name','text',true],['cause','Cause of rejection','textarea',true],['verdict','Final verdict','textarea',true]]
+ graveyard:[['title','Dispatch title','text',true],['cause','Update','textarea',true],['verdict','Date','textarea',true]]
  };
  const repeaterDefs={cast:{title:'Cast',add:'Add a character',fields:[['name','Name'],['role','Role / short introduction','textarea'],['image','Portrait','image']]},starts:{title:'Opening previews',add:'Add an opening',fields:[['title','Opening title'],['text','Spoiler-free preview','textarea'],['url','Direct opening link (optional)','url']]},lore:{title:'Lore notes',add:'Add a lore note',fields:[['title','Title'],['text','Lore','textarea'],['spoiler','Hide behind a spoiler label','checkbox']]}};
  function control(def,value,container){const [name,title,type='text',extra]=def;const wrap=el('label','editor-label');wrap.append(el('span','',title));let input;if(['select','stories','collections'].includes(type)){input=el('select');let options=type==='select'?extra:[['','None'],...content[type==='stories'?'worlds':'collections'].filter(s=>adultConfirmed||!C.isAdult(s,content)).map(s=>[s.id,s.title])];if(value&&!options.some(o=>o[0]===value))options=[...options,[value,value+' (unlisted)']];options.forEach(([v,t])=>{const o=el('option','',t);o.value=v;input.append(o)})}else if(['textarea','lines'].includes(type)){input=el('textarea');input.rows=3;input.maxLength=10000}else{input=el('input');input.type=type==='checkbox'?'checkbox':type==='url'?'url':'text';input.maxLength=type==='image'||type==='url'?2000:200}input.name=name;if(type==='checkbox')input.checked=!!value;else input.value=Array.isArray(value)?value.join(type==='tags'?', ':'\n'):value??'';if(extra===true)input.required=true;if(type==='image')input.placeholder='assets/your-art.webp or an https:// image URL';if(type==='url')input.placeholder='https://…';wrap.append(input);container.append(wrap);return input}

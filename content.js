@@ -1971,6 +1971,24 @@ window.NYX_CONTENT = {
   ],
   "graveyard": [
     {
+      "id": "dispatch-orphus",
+      "title": "The Orphus Society",
+      "cause": "A new manuscript has surfaced. For now, you may see his eyes. The rest is under seal.",
+      "verdict": "DEC 15, 2026"
+    },
+    {
+      "id": "dispatch-ansel",
+      "title": "Ansel the Albatross",
+      "cause": "After ten years away, Ansel has finally returned to Brackwater. You’ll find him in Historical.",
+      "verdict": "DEC 13, 2026"
+    },
+    {
+      "id": "dispatch-margins",
+      "title": "Notes in the Margins",
+      "cause": "You can now leave a comment on each story. I read every note before it appears in the archive.",
+      "verdict": "DEC 13, 2026"
+    },
+    {
       "id": "dispatch-0",
       "title": "The House opens its doors",
       "cause": "Welcome to the new House of Nyx character archive. The collection is only beginning.",

@@ -430,3 +430,17 @@
 #desk-notes{display:contents}
 .manuscript-grid .album-preview{width:100%;margin:0}
 .orphus-preview .glass img{object-fit:cover;object-position:center}
+
+#docket{align-self:start;margin-top:38px;min-width:0;padding:22px clamp(20px,3vw,44px);border:1px solid #dfba81;outline:1px solid #876b43;outline-offset:-7px;background:radial-gradient(ellipse at top,#1a3553,#0d1929 80%);overflow-wrap:anywhere}
+#docket h3{font:600 clamp(30px,3vw,42px)/1.1 var(--inscription);margin:0 0 14px;color:var(--paper)}
+#docket h3:before,#docket h3:after{content:'✦';font:16px Georgia;color:var(--pink);margin:0 9px;vertical-align:middle}
+#docket details{border-top:1px solid #856b4677;text-align:left}
+#docket summary{display:flex;align-items:center;gap:14px;cursor:pointer;padding:12px 0;list-style:none;color:var(--paper);font:22px/1.1 var(--serif)}
+#docket summary::-webkit-details-marker{display:none}
+#docket small{font:11px var(--sans);letter-spacing:.05em;color:var(--pink);flex:none}
+#docket summary:after{content:'+';margin-left:auto;color:var(--pink)}
+#docket details[open] summary:after{content:'−'}
+#docket summary:hover{color:var(--pink)}
+#docket details p{margin:0 0 16px;color:var(--muted)}
+#docket #open-graveyard{margin:12px 0 0}
+@media(max-width:980px){#docket summary{display:grid;grid-template-columns:1fr auto;gap:5px}#docket small{grid-column:1/-1}}
