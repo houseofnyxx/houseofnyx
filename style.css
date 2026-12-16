@@ -433,6 +433,15 @@
 
 #desk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
 #desk .manuscript-grid{grid-template-columns:minmax(0,1fr);gap:14px}
-#desk-bot{display:block;align-self:center;min-width:0}
-#desk-title{font-size:clamp(32px,3.5vw,52px)}
-@media(max-width:760px){#desk{grid-template-columns:minmax(0,1fr)}}
+#desk-title,#docket-title{font-size:clamp(32px,3.5vw,52px)}
+.update-docket{position:relative;min-width:0;padding-top:30px}
+.update-docket:before{content:"";position:absolute;left:-21px;top:2%;bottom:2%;width:2px;background:linear-gradient(transparent,#c79854 7%,#f1d096 50%,#c79854 93%,transparent)}
+.update-docket:after{content:"✦";position:absolute;top:50%;left:-20px;transform:translate(-50%,-50%);color:#efc889;font:24px Georgia}
+#desk-bot{display:block;margin-top:clamp(42px,6vw,94px)}
+#desk-bot :is(.world-subtitle,.card-hook,.world-tags){display:none}
+@media(max-width:760px){
+  #desk{grid-template-columns:minmax(0,1fr)}
+  .update-docket{padding-top:48px}
+  .update-docket:before{inset:0 0 auto;width:100%;height:2px;background:linear-gradient(90deg,transparent,#efc889,transparent)}
+  .update-docket:after{top:0;left:50%}
+}
