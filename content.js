@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "52,344 messages",
+      "chatMilestone": "52,934 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,136 messages",
+      "chatMilestone": "26,158 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "20,986 messages"
+      "chatMilestone": "21,448 messages"
     },
     {
       "id": "rhys-mercer",
@@ -120,13 +120,38 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,458 messages",
+      "chatMilestone": "17,500 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "17,176 messages"
     },
     {
       "id": "etienne-de-capet",
@@ -158,31 +183,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "A Matter of Discretion",
-      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
-      "worldId": "contemporary",
-      "tags": [
-        "urban",
-        "modernday",
-        "human",
-        "romance"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Konstantinos “Kostas” Tadros",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
-      "adult": false,
-      "chatMilestone": "16,784 messages"
     },
     {
       "id": "divine-tapestry",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "14,102 messages"
+      "chatMilestone": "14,476 messages"
     },
     {
       "id": "adrian-kane",
@@ -334,6 +334,44 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "tadhg-donnellan",
+      "title": "Tadhg Donnellan",
+      "subtitle": "An Unwelcome Bond",
+      "description": "You came home for Christmas to meet your boyfriend’s father. Tadhg took one look at you and recognized his fated mate. Merry Christmas.",
+      "kind": "character",
+      "worldId": "contemporary",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
+      "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
+      "tags": [
+        "Contemporary",
+        "Grumpy × Sunshine",
+        "Slow Burn",
+        "Protective Lead",
+        "OC",
+        "sliceoflife",
+        "comedy",
+        "love",
+        "male",
+        "oc"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "11,542 messages",
+      "lore": [
+        {
+          "title": "From the archive",
+          "text": "With his weathered charm, quiet strength, and dry humor, Tadhg is not a man easily impressed—or easily forgotten.",
+          "spoiler": false
+        }
+      ],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
       "title": "War Prince Hael Koa",
       "subtitle": "The Wolf’s Suit",
@@ -361,44 +399,6 @@ window.NYX_CONTENT = {
         "setting": "fantasy",
         "connection": "established",
         "intensity": "devastating"
-      }
-    },
-    {
-      "id": "tadhg-donnellan",
-      "title": "Tadhg Donnellan",
-      "subtitle": "An Unwelcome Bond",
-      "description": "You came home for Christmas to meet your boyfriend’s father. Tadhg took one look at you and recognized his fated mate. Merry Christmas.",
-      "kind": "character",
-      "worldId": "contemporary",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
-      "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
-      "tags": [
-        "Contemporary",
-        "Grumpy × Sunshine",
-        "Slow Burn",
-        "Protective Lead",
-        "OC",
-        "sliceoflife",
-        "comedy",
-        "love",
-        "male",
-        "oc"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "11,404 messages",
-      "lore": [
-        {
-          "title": "From the archive",
-          "text": "With his weathered charm, quiet strength, and dry humor, Tadhg is not a man easily impressed—or easily forgotten.",
-          "spoiler": false
-        }
-      ],
-      "moods": {
-        "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
       }
     },
     {
@@ -448,7 +448,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "9,446 messages",
+      "chatMilestone": "9,842 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -601,6 +601,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "subtitle": "The Rockcier Sea",
+      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
+      "worldId": "historical",
+      "tags": [
+        "historical",
+        "human",
+        "oc",
+        "pirate"
+      ],
+      "category": "fandom",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fandom",
+        "intensity": "tangled"
+      },
+      "title": "Ansel the Albatross",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
+      "adult": false,
+      "chatMilestone": "5,498 messages"
+    },
+    {
       "id": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
       "title": "Lady Diana Aurelune",
       "subtitle": "A Lady of Varrinth",
@@ -719,31 +744,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "subtitle": "The Rockcier Sea",
-      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
-      "worldId": "historical",
-      "tags": [
-        "historical",
-        "human",
-        "oc",
-        "pirate"
-      ],
-      "category": "fandom",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fandom",
-        "intensity": "tangled"
-      },
-      "title": "Ansel the Albatross",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
-      "adult": false,
-      "chatMilestone": "4,688 messages"
     },
     {
       "id": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
@@ -1169,13 +1169,39 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "1,654 messages",
+      "chatMilestone": "1,656 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
+      "url": "https://dreamjourneyai.com/app/creation/fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
+      "subtitle": "Fantasy · Romance",
+      "description": "You thought you were feeding a raven. You were courting a prince.",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "romance",
+        "husband",
+        "love",
+        "nonhuman"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Morryn Kavka",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
+      "adult": false,
+      "chatMilestone": "706 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
@@ -1935,6 +1961,14 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "title": "Ansel the Albatross",
       "alt": "Ansel the Albatross"
+    },
+    {
+      "id": "art-djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
+      "storyId": "djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
+      "caption": "Fantasy · Romance",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
+      "title": "Morryn Kavka",
+      "alt": "Morryn Kavka"
     }
   ],
   "comfort": [
