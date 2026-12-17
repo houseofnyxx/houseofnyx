@@ -1527,7 +1527,7 @@ window.NYX_CONTENT = {
       "subtitle": "The Raven Prince",
       "description": "Your betrothed has just refused you at the altar. Before the congregation can rise, the Raven Prince goes down on one knee.",
       "image": "assets/morryn.webp",
-      "status": "Coming soon"
+      "status": "Shelved"
     },
     {
       "id": "caedric-nondros",
