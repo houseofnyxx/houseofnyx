@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "52,934 messages",
+      "chatMilestone": "53,202 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,32 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "21,448 messages"
+      "chatMilestone": "21,810 messages"
+    },
+    {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "18,244 messages"
     },
     {
       "id": "rhys-mercer",
@@ -127,31 +152,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "A Matter of Discretion",
-      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
-      "worldId": "contemporary",
-      "tags": [
-        "urban",
-        "modernday",
-        "human",
-        "romance"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Konstantinos “Kostas” Tadros",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
-      "adult": false,
-      "chatMilestone": "17,176 messages"
     },
     {
       "id": "etienne-de-capet",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "14,476 messages"
+      "chatMilestone": "14,652 messages"
     },
     {
       "id": "adrian-kane",
@@ -334,6 +334,36 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
+      "title": "War Prince Hael Koa",
+      "subtitle": "The Wolf’s Suit",
+      "description": "Hael has brought a marriage contract and an army. Apparently, the Wolf of Lorath took your refusal rather badly.",
+      "kind": "character",
+      "worldId": "daril",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
+      "url": "https://dreamjourneyai.com/app/creation/32eac876-ca10-440a-861c-4a7385660878",
+      "tags": [
+        "Daril",
+        "Dark Fantasy",
+        "OC",
+        "darkfantasy",
+        "nonhuman",
+        "husband",
+        "male",
+        "fantasy"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "11,652 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "established",
+        "intensity": "devastating"
+      }
+    },
+    {
       "id": "tadhg-donnellan",
       "title": "Tadhg Donnellan",
       "subtitle": "An Unwelcome Bond",
@@ -369,36 +399,6 @@ window.NYX_CONTENT = {
         "setting": "modern",
         "connection": "open",
         "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
-      "title": "War Prince Hael Koa",
-      "subtitle": "The Wolf’s Suit",
-      "description": "Hael has brought a marriage contract and an army. Apparently, the Wolf of Lorath took your refusal rather badly.",
-      "kind": "character",
-      "worldId": "daril",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/457aa35f-e6e4-477e-d0e5-78588e9e1a00/small",
-      "url": "https://dreamjourneyai.com/app/creation/32eac876-ca10-440a-861c-4a7385660878",
-      "tags": [
-        "Daril",
-        "Dark Fantasy",
-        "OC",
-        "darkfantasy",
-        "nonhuman",
-        "husband",
-        "male",
-        "fantasy"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "11,412 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "established",
-        "intensity": "devastating"
       }
     },
     {
@@ -448,7 +448,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "9,842 messages",
+      "chatMilestone": "10,036 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -477,7 +477,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "8,756 messages",
+      "chatMilestone": "8,766 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -511,6 +511,31 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
+      "subtitle": "The Rockcier Sea",
+      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
+      "worldId": "historical",
+      "tags": [
+        "historical",
+        "human",
+        "oc",
+        "pirate"
+      ],
+      "category": "fandom",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fandom",
+        "intensity": "tangled"
+      },
+      "title": "Ansel the Albatross",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
+      "adult": false,
+      "chatMilestone": "6,162 messages"
     },
     {
       "id": "bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
@@ -599,31 +624,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
-      "subtitle": "The Rockcier Sea",
-      "description": "He never forgot you. He simply found a thousand other things worth doing before coming home. Now the Albatross wants to pick up precisely where you left off.",
-      "worldId": "historical",
-      "tags": [
-        "historical",
-        "human",
-        "oc",
-        "pirate"
-      ],
-      "category": "fandom",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fandom",
-        "intensity": "tangled"
-      },
-      "title": "Ansel the Albatross",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
-      "adult": false,
-      "chatMilestone": "5,498 messages"
     },
     {
       "id": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
@@ -1201,7 +1201,7 @@ window.NYX_CONTENT = {
       "title": "Morryn Kavka",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
       "adult": false,
-      "chatMilestone": "706 messages"
+      "chatMilestone": "1,264 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
