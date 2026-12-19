@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "53,202 messages",
+      "chatMilestone": "53,628 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "21,810 messages"
+      "chatMilestone": "21,996 messages"
     },
     {
       "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
@@ -119,7 +119,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "18,244 messages"
+      "chatMilestone": "19,138 messages"
     },
     {
       "id": "rhys-mercer",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "16,908 messages",
+      "chatMilestone": "17,020 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "14,652 messages"
+      "chatMilestone": "14,790 messages"
     },
     {
       "id": "adrian-kane",
@@ -305,35 +305,6 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "bot-70495861-b588-41fe-900f-150beba74c1c",
-      "title": "Duke Roan Galewynd",
-      "subtitle": "The Stag Comes Home",
-      "description": "Your husband returns from war to find the court has all but chosen his next bride. Roan has one objection. He’s already married to you.",
-      "kind": "character",
-      "worldId": "edrath",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/072ed223-cf7e-4aed-fe6e-f36db68da100/small",
-      "url": "https://dreamjourneyai.com/app/creation/70495861-b588-41fe-900f-150beba74c1c",
-      "tags": [
-        "Edrath",
-        "Fantasy",
-        "OC",
-        "husband",
-        "royalty",
-        "fantasy",
-        "oc"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "11,726 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "established",
-        "intensity": "devastating"
-      }
-    },
-    {
       "id": "bot-32eac876-ca10-440a-861c-4a7385660878",
       "title": "War Prince Hael Koa",
       "subtitle": "The Wolf’s Suit",
@@ -355,7 +326,36 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,652 messages",
+      "chatMilestone": "11,796 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "established",
+        "intensity": "devastating"
+      }
+    },
+    {
+      "id": "bot-70495861-b588-41fe-900f-150beba74c1c",
+      "title": "Duke Roan Galewynd",
+      "subtitle": "The Stag Comes Home",
+      "description": "Your husband returns from war to find the court has all but chosen his next bride. Roan has one objection. He’s already married to you.",
+      "kind": "character",
+      "worldId": "edrath",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/072ed223-cf7e-4aed-fe6e-f36db68da100/small",
+      "url": "https://dreamjourneyai.com/app/creation/70495861-b588-41fe-900f-150beba74c1c",
+      "tags": [
+        "Edrath",
+        "Fantasy",
+        "OC",
+        "husband",
+        "royalty",
+        "fantasy",
+        "oc"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "11,726 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,542 messages",
+      "chatMilestone": "11,564 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -477,37 +477,10 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "8,766 messages",
+      "chatMilestone": "8,848 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
-      "title": "Caer Avar",
-      "subtitle": "The Ascendant Year",
-      "description": "Survive the Ascendant Year at Caer Avar and you may earn the right to face the Calling. Try to avoid a diplomatic incident on the way up.",
-      "kind": "scenario",
-      "worldId": "elyndor",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/d40538e8-99c7-478d-f392-71b785929000/small",
-      "url": "https://dreamjourneyai.com/app/creation/e2790942-d523-49a8-be3e-ceb9abf4b19f",
-      "tags": [
-        "Elyndor",
-        "Fantasy",
-        "anypov",
-        "dragon",
-        "fantasy"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "6,436 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -535,7 +508,34 @@ window.NYX_CONTENT = {
       "title": "Ansel the Albatross",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "adult": false,
-      "chatMilestone": "6,162 messages"
+      "chatMilestone": "6,648 messages"
+    },
+    {
+      "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
+      "title": "Caer Avar",
+      "subtitle": "The Ascendant Year",
+      "description": "Survive the Ascendant Year at Caer Avar and you may earn the right to face the Calling. Try to avoid a diplomatic incident on the way up.",
+      "kind": "scenario",
+      "worldId": "elyndor",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/d40538e8-99c7-478d-f392-71b785929000/small",
+      "url": "https://dreamjourneyai.com/app/creation/e2790942-d523-49a8-be3e-ceb9abf4b19f",
+      "tags": [
+        "Elyndor",
+        "Fantasy",
+        "anypov",
+        "dragon",
+        "fantasy"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "6,436 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
     },
     {
       "id": "bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
@@ -939,7 +939,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "3,142 messages",
+      "chatMilestone": "3,178 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1096,6 +1096,32 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
+      "url": "https://dreamjourneyai.com/app/creation/fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
+      "subtitle": "Fantasy · Romance",
+      "description": "You thought you were feeding a raven. You were courting a prince.",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "romance",
+        "husband",
+        "love",
+        "nonhuman"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Morryn Kavka",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
+      "adult": false,
+      "chatMilestone": "1,778 messages"
+    },
+    {
       "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
       "url": "https://dreamjourneyai.com/app/creation/4897e8fe-640e-4d2e-85e7-0725a5b221f6",
       "subtitle": "A Crown Stained with Blood",
@@ -1176,32 +1202,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
-      "url": "https://dreamjourneyai.com/app/creation/fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
-      "subtitle": "Fantasy · Romance",
-      "description": "You thought you were feeding a raven. You were courting a prince.",
-      "worldId": "",
-      "tags": [
-        "fantasy",
-        "romance",
-        "husband",
-        "love",
-        "nonhuman"
-      ],
-      "category": "fantasy",
-      "theme": "manor",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fantasy",
-        "intensity": "tangled"
-      },
-      "title": "Morryn Kavka",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
-      "adult": false,
-      "chatMilestone": "1,264 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
