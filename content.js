@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "53,628 messages",
+      "chatMilestone": "54,026 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -94,7 +94,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "21,996 messages"
+      "chatMilestone": "22,052 messages"
     },
     {
       "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
@@ -119,7 +119,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "19,138 messages"
+      "chatMilestone": "20,364 messages"
     },
     {
       "id": "rhys-mercer",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,020 messages",
+      "chatMilestone": "17,050 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "14,790 messages"
+      "chatMilestone": "14,826 messages"
     },
     {
       "id": "adrian-kane",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,564 messages",
+      "chatMilestone": "11,570 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -421,7 +421,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "10,298 messages",
+      "chatMilestone": "10,482 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -477,7 +477,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "8,848 messages",
+      "chatMilestone": "8,864 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -508,7 +508,7 @@ window.NYX_CONTENT = {
       "title": "Ansel the Albatross",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "adult": false,
-      "chatMilestone": "6,648 messages"
+      "chatMilestone": "6,744 messages"
     },
     {
       "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
@@ -1119,7 +1119,7 @@ window.NYX_CONTENT = {
       "title": "Morryn Kavka",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
       "adult": false,
-      "chatMilestone": "1,778 messages"
+      "chatMilestone": "1,902 messages"
     },
     {
       "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
