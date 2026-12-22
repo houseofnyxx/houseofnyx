@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,196 messages",
+      "chatMilestone": "54,410 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,13 +60,38 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,176 messages",
+      "chatMilestone": "26,194 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
+      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
+      "subtitle": "A Matter of Discretion",
+      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
+      "worldId": "contemporary",
+      "tags": [
+        "urban",
+        "modernday",
+        "human",
+        "romance"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Konstantinos “Kostas” Tadros",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
+      "adult": false,
+      "chatMilestone": "22,412 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -94,32 +119,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "22,322 messages"
-    },
-    {
-      "id": "djai-928b0916-0208-4538-bab6-df117d4d48ff",
-      "url": "https://dreamjourneyai.com/app/creation/928b0916-0208-4538-bab6-df117d4d48ff",
-      "subtitle": "A Matter of Discretion",
-      "description": "Your family pays Kostas to keep you safe. Whatever you’re about to ask him to do, you can be quite certain it’s outside the terms of his contract.",
-      "worldId": "contemporary",
-      "tags": [
-        "urban",
-        "modernday",
-        "human",
-        "romance"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Konstantinos “Kostas” Tadros",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
-      "adult": false,
-      "chatMilestone": "21,330 messages"
+      "chatMilestone": "22,386 messages"
     },
     {
       "id": "rhys-mercer",
@@ -145,7 +145,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,500 messages",
+      "chatMilestone": "17,580 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,050 messages",
+      "chatMilestone": "17,168 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "14,872 messages"
+      "chatMilestone": "14,934 messages"
     },
     {
       "id": "adrian-kane",
@@ -355,7 +355,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,726 messages",
+      "chatMilestone": "11,754 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -421,7 +421,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "10,654 messages",
+      "chatMilestone": "10,736 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -477,7 +477,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "8,972 messages",
+      "chatMilestone": "8,976 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -707,7 +707,7 @@ window.NYX_CONTENT = {
       "adult": true,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,934 messages",
+      "chatMilestone": "4,974 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -824,7 +824,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fandom",
-      "chatMilestone": "4,102 messages",
+      "chatMilestone": "4,120 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -854,7 +854,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "3,904 messages",
+      "chatMilestone": "3,910 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -1119,7 +1119,7 @@ window.NYX_CONTENT = {
       "title": "Morryn Kavka",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
       "adult": false,
-      "chatMilestone": "2,028 messages"
+      "chatMilestone": "2,030 messages"
     },
     {
       "id": "djai-4897e8fe-640e-4d2e-85e7-0725a5b221f6",
@@ -1231,6 +1231,31 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "612 messages"
     },
     {
       "id": "bot-a41de2bd-fd68-4d30-b8f0-acf3329c44da",
@@ -1969,6 +1994,14 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/36ce1afe-0515-48b6-ff72-7c300fe3fb00/small",
       "title": "Morryn Kavka",
       "alt": "Morryn Kavka"
+    },
+    {
+      "id": "art-djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "storyId": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "caption": "Historical · Romance",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "title": "Casimir I",
+      "alt": "Casimir I"
     }
   ],
   "comfort": [
