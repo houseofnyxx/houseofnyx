@@ -1237,7 +1237,7 @@ window.NYX_CONTENT = {
       "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
       "subtitle": "Historical · Romance",
       "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "",
+      "worldId": "lirenne",
       "tags": [
         "historical",
         "romance",
@@ -1452,7 +1452,7 @@ window.NYX_CONTENT = {
       "theme": "manor",
       "adult": false,
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9bf3be89-b78e-4e09-c8c9-8b753af12a00/small",
-      "subtitle": "4 stories"
+      "subtitle": "5 stories"
     },
     {
       "title": "Sons of Lamia",
