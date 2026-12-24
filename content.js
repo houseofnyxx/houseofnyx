@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,460 messages",
+      "chatMilestone": "54,548 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +91,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "22,956 messages"
+      "chatMilestone": "23,456 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -119,7 +119,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "22,494 messages"
+      "chatMilestone": "22,606 messages"
     },
     {
       "id": "rhys-mercer",
@@ -145,7 +145,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,598 messages",
+      "chatMilestone": "17,626 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,286 messages",
+      "chatMilestone": "17,426 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,040 messages"
+      "chatMilestone": "15,100 messages"
     },
     {
       "id": "adrian-kane",
@@ -421,7 +421,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "10,736 messages",
+      "chatMilestone": "10,898 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -448,7 +448,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "10,036 messages",
+      "chatMilestone": "10,048 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -655,36 +655,6 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "bot-039f22af-dca6-4339-ba02-abeb74e46813",
-      "title": "Liam Marrow",
-      "subtitle": "When the Drums Fall Silent",
-      "description": "Liam can fill a concert hall with the beat of his drums. It’s the silence afterward he’s spent years trying to fill.",
-      "kind": "character",
-      "worldId": "sons-of-lamia",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7facae60-5c4d-4a96-8fb1-6015848e1700/small",
-      "url": "https://dreamjourneyai.com/app/creation/039f22af-dca6-4339-ba02-abeb74e46813",
-      "tags": [
-        "Sons of Lamia",
-        "Character",
-        "OC",
-        "anypov",
-        "artist",
-        "romance",
-        "oc",
-        "vampire"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "5,152 messages",
-      "lore": [],
-      "moods": {
-        "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
       "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
       "title": "Thavran Korthas the Marked",
       "subtitle": "The Last Defiance",
@@ -707,7 +677,37 @@ window.NYX_CONTENT = {
       "adult": true,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,978 messages",
+      "chatMilestone": "5,204 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
+      "id": "bot-039f22af-dca6-4339-ba02-abeb74e46813",
+      "title": "Liam Marrow",
+      "subtitle": "When the Drums Fall Silent",
+      "description": "Liam can fill a concert hall with the beat of his drums. It’s the silence afterward he’s spent years trying to fill.",
+      "kind": "character",
+      "worldId": "sons-of-lamia",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/7facae60-5c4d-4a96-8fb1-6015848e1700/small",
+      "url": "https://dreamjourneyai.com/app/creation/039f22af-dca6-4339-ba02-abeb74e46813",
+      "tags": [
+        "Sons of Lamia",
+        "Character",
+        "OC",
+        "anypov",
+        "artist",
+        "romance",
+        "oc",
+        "vampire"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "5,152 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -805,6 +805,36 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
+      "title": "Kirill 'Kir' Vorontsov",
+      "subtitle": "The Wrong Wife",
+      "description": "The whole world knows the face of Kirill Vorontsov’s wife. Very few people know he married the wrong woman.",
+      "kind": "character",
+      "worldId": "contemporary",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b1c25bc7-99e3-4ec1-eae5-3ea5b4e17700/small",
+      "url": "https://dreamjourneyai.com/app/creation/20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
+      "tags": [
+        "Contemporary",
+        "Character",
+        "OC",
+        "romance",
+        "anypov",
+        "husband",
+        "love",
+        "male"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "4,150 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-f9053e89-fc0c-4368-b16f-7faf3d4a86ad",
       "title": "Ser Finnian Reeves",
       "subtitle": "A Knight’s Devotion",
@@ -828,36 +858,6 @@ window.NYX_CONTENT = {
       "lore": [],
       "moods": {
         "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
-      "title": "Kirill 'Kir' Vorontsov",
-      "subtitle": "The Wrong Wife",
-      "description": "The whole world knows the face of Kirill Vorontsov’s wife. Very few people know he married the wrong woman.",
-      "kind": "character",
-      "worldId": "contemporary",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b1c25bc7-99e3-4ec1-eae5-3ea5b4e17700/small",
-      "url": "https://dreamjourneyai.com/app/creation/20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
-      "tags": [
-        "Contemporary",
-        "Character",
-        "OC",
-        "romance",
-        "anypov",
-        "husband",
-        "love",
-        "male"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "4,062 messages",
-      "lore": [],
-      "moods": {
-        "setting": "modern",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -1036,6 +1036,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "lirenne",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "2,262 messages"
+    },
+    {
       "id": "bot-8a73e8d2-5a7b-40fe-8983-f4e00d15b86d",
       "title": "Kenji Matsumura",
       "subtitle": "The Wild Card",
@@ -1202,31 +1227,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
-      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
-      "subtitle": "Historical · Romance",
-      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "lirenne",
-      "tags": [
-        "historical",
-        "romance",
-        "love",
-        "royalty"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Casimir I",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
-      "adult": false,
-      "chatMilestone": "1,474 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
