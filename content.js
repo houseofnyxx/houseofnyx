@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,548 messages",
+      "chatMilestone": "54,668 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +91,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "23,456 messages"
+      "chatMilestone": "24,130 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -119,7 +119,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "22,606 messages"
+      "chatMilestone": "22,742 messages"
     },
     {
       "id": "rhys-mercer",
@@ -145,7 +145,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,626 messages",
+      "chatMilestone": "17,940 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,426 messages",
+      "chatMilestone": "17,440 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -208,7 +208,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "15,816 messages",
+      "chatMilestone": "15,826 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,100 messages"
+      "chatMilestone": "15,124 messages"
     },
     {
       "id": "adrian-kane",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,570 messages",
+      "chatMilestone": "11,588 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -508,7 +508,7 @@ window.NYX_CONTENT = {
       "title": "Ansel the Albatross",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "adult": false,
-      "chatMilestone": "6,748 messages"
+      "chatMilestone": "6,790 messages"
     },
     {
       "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
@@ -626,6 +626,37 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "title": "Thavran Korthas the Marked",
+      "subtitle": "The Last Defiance",
+      "description": "Thavran has taken your kingdom. He’s still waiting for you to yield.",
+      "kind": "character",
+      "worldId": "araya",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
+      "url": "https://dreamjourneyai.com/app/creation/19ab4031-5738-4f6f-b1af-bc0477fc0b75",
+      "tags": [
+        "Araya",
+        "Character",
+        "NSFW",
+        "OC",
+        "mythical",
+        "redemption",
+        "husband",
+        "royalty",
+        "oc"
+      ],
+      "adult": true,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "5,362 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-b3345367-4699-4dec-a282-4baa351eb36e",
       "title": "Lady Diana Aurelune",
       "subtitle": "A Lady of Varrinth",
@@ -650,37 +681,6 @@ window.NYX_CONTENT = {
       "lore": [],
       "moods": {
         "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
-      "title": "Thavran Korthas the Marked",
-      "subtitle": "The Last Defiance",
-      "description": "Thavran has taken your kingdom. He’s still waiting for you to yield.",
-      "kind": "character",
-      "worldId": "araya",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/98047685-2098-470e-b60c-430a3e9d2300/small",
-      "url": "https://dreamjourneyai.com/app/creation/19ab4031-5738-4f6f-b1af-bc0477fc0b75",
-      "tags": [
-        "Araya",
-        "Character",
-        "NSFW",
-        "OC",
-        "mythical",
-        "redemption",
-        "husband",
-        "royalty",
-        "oc"
-      ],
-      "adult": true,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "5,204 messages",
-      "lore": [],
-      "moods": {
-        "setting": "modern",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -737,7 +737,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,900 messages",
+      "chatMilestone": "4,946 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -826,7 +826,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,150 messages",
+      "chatMilestone": "4,190 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -939,13 +939,38 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "3,246 messages",
+      "chatMilestone": "3,528 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "lirenne",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "3,132 messages"
     },
     {
       "id": "bot-387a3757-2a2c-44fc-91be-760c22590b6c",
@@ -1034,31 +1059,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
-      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
-      "subtitle": "Historical · Romance",
-      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "lirenne",
-      "tags": [
-        "historical",
-        "romance",
-        "love",
-        "royalty"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Casimir I",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
-      "adult": false,
-      "chatMilestone": "2,262 messages"
     },
     {
       "id": "bot-8a73e8d2-5a7b-40fe-8983-f4e00d15b86d",
