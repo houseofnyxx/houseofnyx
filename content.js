@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,668 messages",
+      "chatMilestone": "54,720 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,194 messages",
+      "chatMilestone": "26,220 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +91,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "24,130 messages"
+      "chatMilestone": "24,464 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -119,7 +119,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "22,742 messages"
+      "chatMilestone": "22,798 messages"
     },
     {
       "id": "rhys-mercer",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,440 messages",
+      "chatMilestone": "17,526 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -208,7 +208,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "15,826 messages",
+      "chatMilestone": "15,850 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,124 messages"
+      "chatMilestone": "15,192 messages"
     },
     {
       "id": "adrian-kane",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,588 messages",
+      "chatMilestone": "11,614 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -421,7 +421,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "10,898 messages",
+      "chatMilestone": "11,170 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -775,6 +775,36 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
+      "title": "Kirill 'Kir' Vorontsov",
+      "subtitle": "The Wrong Wife",
+      "description": "The whole world knows the face of Kirill Vorontsov’s wife. Very few people know he married the wrong woman.",
+      "kind": "character",
+      "worldId": "contemporary",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b1c25bc7-99e3-4ec1-eae5-3ea5b4e17700/small",
+      "url": "https://dreamjourneyai.com/app/creation/20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
+      "tags": [
+        "Contemporary",
+        "Character",
+        "OC",
+        "romance",
+        "anypov",
+        "husband",
+        "love",
+        "male"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "4,242 messages",
+      "lore": [],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
       "title": "Tanen‑Ruhot The Pharaoh",
       "subtitle": "The Pharaoh Remembers",
@@ -800,36 +830,6 @@ window.NYX_CONTENT = {
       "lore": [],
       "moods": {
         "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
-      "title": "Kirill 'Kir' Vorontsov",
-      "subtitle": "The Wrong Wife",
-      "description": "The whole world knows the face of Kirill Vorontsov’s wife. Very few people know he married the wrong woman.",
-      "kind": "character",
-      "worldId": "contemporary",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b1c25bc7-99e3-4ec1-eae5-3ea5b4e17700/small",
-      "url": "https://dreamjourneyai.com/app/creation/20e1f4e1-4fa5-4acc-a584-a8ce7e2208f1",
-      "tags": [
-        "Contemporary",
-        "Character",
-        "OC",
-        "romance",
-        "anypov",
-        "husband",
-        "love",
-        "male"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "4,190 messages",
-      "lore": [],
-      "moods": {
-        "setting": "modern",
         "connection": "open",
         "intensity": "tangled"
       }
@@ -861,6 +861,31 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "lirenne",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "3,754 messages"
     },
     {
       "id": "bot-d97806f1-4376-4736-800f-0de4be60dc86",
@@ -939,38 +964,13 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "3,528 messages",
+      "chatMilestone": "3,546 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
-      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
-      "subtitle": "Historical · Romance",
-      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "lirenne",
-      "tags": [
-        "historical",
-        "romance",
-        "love",
-        "royalty"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Casimir I",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
-      "adult": false,
-      "chatMilestone": "3,132 messages"
     },
     {
       "id": "bot-387a3757-2a2c-44fc-91be-760c22590b6c",
