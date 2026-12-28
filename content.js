@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,736 messages",
+      "chatMilestone": "54,834 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,262 messages",
+      "chatMilestone": "26,312 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +91,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "24,584 messages"
+      "chatMilestone": "24,834 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -145,7 +145,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,940 messages",
+      "chatMilestone": "17,966 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,620 messages",
+      "chatMilestone": "17,726 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,280 messages"
+      "chatMilestone": "15,286 messages"
     },
     {
       "id": "adrian-kane",
@@ -421,7 +421,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "11,256 messages",
+      "chatMilestone": "11,430 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -508,7 +508,7 @@ window.NYX_CONTENT = {
       "title": "Ansel the Albatross",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "adult": false,
-      "chatMilestone": "6,814 messages"
+      "chatMilestone": "6,882 messages"
     },
     {
       "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
@@ -626,6 +626,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "lirenne",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "5,584 messages"
+    },
+    {
       "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
       "title": "Thavran Korthas the Marked",
       "subtitle": "The Last Defiance",
@@ -648,7 +673,7 @@ window.NYX_CONTENT = {
       "adult": true,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "5,400 messages",
+      "chatMilestone": "5,404 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -746,31 +771,6 @@ window.NYX_CONTENT = {
       }
     },
     {
-      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
-      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
-      "subtitle": "Historical · Romance",
-      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "lirenne",
-      "tags": [
-        "historical",
-        "romance",
-        "love",
-        "royalty"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Casimir I",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
-      "adult": false,
-      "chatMilestone": "4,916 messages"
-    },
-    {
       "id": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
       "title": "Silas 'Cain' Vance",
       "subtitle": "The Debt Collector",
@@ -821,7 +821,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,258 messages",
+      "chatMilestone": "4,290 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -831,12 +831,12 @@ window.NYX_CONTENT = {
     },
     {
       "id": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
-      "title": "Tanen‑Ruhot The Pharaoh",
+      "title": "Pharaoh Tanen‑Ruhot",
       "subtitle": "The Pharaoh Remembers",
       "description": "An amulet wakes a three-thousand-year-old pharaoh in the museum basement. He knows your face. He loved you the last time you wore it.",
       "kind": "character",
       "worldId": "historical",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b6d8914c-0d8c-4507-92f9-89815849c100/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/48c33b43-e254-4bf0-ee3c-812f6ead7d00/small",
       "url": "https://dreamjourneyai.com/app/creation/37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
       "tags": [
         "Historical",
@@ -851,7 +851,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fandom",
-      "chatMilestone": "4,194 messages",
+      "chatMilestone": "4,210 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1773,10 +1773,10 @@ window.NYX_CONTENT = {
     },
     {
       "id": "art-bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
-      "title": "Tanen‑Ruhot The Pharaoh",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/b6d8914c-0d8c-4507-92f9-89815849c100/small",
+      "title": "Pharaoh Tanen‑Ruhot",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/48c33b43-e254-4bf0-ee3c-812f6ead7d00/small",
       "storyId": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
-      "alt": "Tanen‑Ruhot The Pharaoh",
+      "alt": "Pharaoh Tanen‑Ruhot",
       "caption": "The Pharaoh Remembers"
     },
     {
