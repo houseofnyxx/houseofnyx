@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,834 messages",
+      "chatMilestone": "54,904 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,312 messages",
+      "chatMilestone": "26,352 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,726 messages",
+      "chatMilestone": "17,744 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,286 messages"
+      "chatMilestone": "15,418 messages"
     },
     {
       "id": "adrian-kane",
@@ -355,7 +355,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,754 messages",
+      "chatMilestone": "11,774 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,614 messages",
+      "chatMilestone": "11,662 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -538,6 +538,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "lirenne",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "6,150 messages"
+    },
+    {
       "id": "bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
       "title": "Lachlan MacLeod",
       "subtitle": "A Scottish Affair",
@@ -624,31 +649,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
-      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
-      "subtitle": "Historical · Romance",
-      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "lirenne",
-      "tags": [
-        "historical",
-        "romance",
-        "love",
-        "royalty"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Casimir I",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
-      "adult": false,
-      "chatMilestone": "5,584 messages"
     },
     {
       "id": "bot-19ab4031-5738-4f6f-b1af-bc0477fc0b75",
@@ -771,6 +771,36 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
+      "title": "Pharaoh Tanen‑Ruhot",
+      "subtitle": "The Pharaoh Remembers",
+      "description": "An amulet wakes a three-thousand-year-old pharaoh in the museum basement. He knows your face. He loved you the last time you wore it.",
+      "kind": "character",
+      "worldId": "historical",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/48c33b43-e254-4bf0-ee3c-812f6ead7d00/small",
+      "url": "https://dreamjourneyai.com/app/creation/37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
+      "tags": [
+        "Historical",
+        "Fantasy",
+        "OC",
+        "husband",
+        "romance",
+        "fantasy",
+        "ghost",
+        "magic"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fandom",
+      "chatMilestone": "4,546 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
+    },
+    {
       "id": "bot-d06d9b9b-f38b-4a06-bda9-04c0eb7474ed",
       "title": "Silas 'Cain' Vance",
       "subtitle": "The Debt Collector",
@@ -821,40 +851,10 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,290 messages",
+      "chatMilestone": "4,304 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "bot-37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
-      "title": "Pharaoh Tanen‑Ruhot",
-      "subtitle": "The Pharaoh Remembers",
-      "description": "An amulet wakes a three-thousand-year-old pharaoh in the museum basement. He knows your face. He loved you the last time you wore it.",
-      "kind": "character",
-      "worldId": "historical",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/48c33b43-e254-4bf0-ee3c-812f6ead7d00/small",
-      "url": "https://dreamjourneyai.com/app/creation/37b37bac-d3f3-46e1-8b65-5fb0b26eefcb",
-      "tags": [
-        "Historical",
-        "Fantasy",
-        "OC",
-        "husband",
-        "romance",
-        "fantasy",
-        "ghost",
-        "magic"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fandom",
-      "chatMilestone": "4,210 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
         "connection": "open",
         "intensity": "tangled"
       }
