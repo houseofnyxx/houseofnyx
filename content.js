@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,904 messages",
+      "chatMilestone": "54,936 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +91,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "24,834 messages"
+      "chatMilestone": "25,284 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -119,7 +119,7 @@ window.NYX_CONTENT = {
       "title": "Kai Nakamura",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/a9acb814-c4d0-49e4-e31e-938515d97000/small",
       "adult": false,
-      "chatMilestone": "22,834 messages"
+      "chatMilestone": "22,904 messages"
     },
     {
       "id": "rhys-mercer",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,744 messages",
+      "chatMilestone": "17,754 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,418 messages"
+      "chatMilestone": "15,430 messages"
     },
     {
       "id": "adrian-kane",
@@ -326,7 +326,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,850 messages",
+      "chatMilestone": "11,988 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -355,7 +355,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,774 messages",
+      "chatMilestone": "11,804 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -387,7 +387,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "11,662 messages",
+      "chatMilestone": "11,780 messages",
       "lore": [
         {
           "title": "From the archive",
@@ -448,7 +448,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "10,048 messages",
+      "chatMilestone": "10,050 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -511,33 +511,6 @@ window.NYX_CONTENT = {
       "chatMilestone": "6,882 messages"
     },
     {
-      "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
-      "title": "Caer Avar",
-      "subtitle": "The Ascendant Year",
-      "description": "Survive the Ascendant Year at Caer Avar and you may earn the right to face the Calling. Try to avoid a diplomatic incident on the way up.",
-      "kind": "scenario",
-      "worldId": "elyndor",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/d40538e8-99c7-478d-f392-71b785929000/small",
-      "url": "https://dreamjourneyai.com/app/creation/e2790942-d523-49a8-be3e-ceb9abf4b19f",
-      "tags": [
-        "Elyndor",
-        "Fantasy",
-        "anypov",
-        "dragon",
-        "fantasy"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "6,436 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
       "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
       "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
       "subtitle": "Historical · Romance",
@@ -560,7 +533,34 @@ window.NYX_CONTENT = {
       "title": "Casimir I",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
       "adult": false,
-      "chatMilestone": "6,150 messages"
+      "chatMilestone": "6,452 messages"
+    },
+    {
+      "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
+      "title": "Caer Avar",
+      "subtitle": "The Ascendant Year",
+      "description": "Survive the Ascendant Year at Caer Avar and you may earn the right to face the Calling. Try to avoid a diplomatic incident on the way up.",
+      "kind": "scenario",
+      "worldId": "elyndor",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/d40538e8-99c7-478d-f392-71b785929000/small",
+      "url": "https://dreamjourneyai.com/app/creation/e2790942-d523-49a8-be3e-ceb9abf4b19f",
+      "tags": [
+        "Elyndor",
+        "Fantasy",
+        "anypov",
+        "dragon",
+        "fantasy"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "6,438 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
     },
     {
       "id": "bot-f195919f-eb5d-4f23-ab47-6e61b1c2de05",
@@ -612,7 +612,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "5,750 messages",
+      "chatMilestone": "5,788 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -642,7 +642,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "5,588 messages",
+      "chatMilestone": "5,648 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1169,7 +1169,7 @@ window.NYX_CONTENT = {
       "title": "Crown Prince Cyprien Sorel",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
       "adult": false,
-      "chatMilestone": "1,738 messages"
+      "chatMilestone": "1,826 messages"
     },
     {
       "id": "bot-8550df17-1cc9-40b6-bcca-c955bad68562",
