@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "54,936 messages",
+      "chatMilestone": "55,098 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -43,7 +43,7 @@ window.NYX_CONTENT = {
       "description": "The capital falls before sunset. By nightfall, the gods have bound you to the man who took it.",
       "kind": "character",
       "worldId": "the-ashkari",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9a60c9e1-4c27-408d-ecfb-f81aa83ef300/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0b59ce35-5029-4018-13c3-a6c0da680c00/small",
       "url": "https://dreamjourneyai.com/app/creation/02a6e205-140b-4a29-b58a-71b5c824cc06",
       "tags": [
         "The Ashkari",
@@ -60,7 +60,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "26,352 messages",
+      "chatMilestone": "26,556 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +91,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "25,284 messages"
+      "chatMilestone": "26,164 messages"
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,754 messages",
+      "chatMilestone": "17,794 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,430 messages"
+      "chatMilestone": "15,498 messages"
     },
     {
       "id": "adrian-kane",
@@ -326,7 +326,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "11,988 messages",
+      "chatMilestone": "12,046 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -421,7 +421,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "11,430 messages",
+      "chatMilestone": "11,432 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -486,6 +486,31 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
+      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
+      "subtitle": "Historical · Romance",
+      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
+      "worldId": "lirenne",
+      "tags": [
+        "historical",
+        "romance",
+        "love",
+        "royalty"
+      ],
+      "category": "original",
+      "theme": "lounge",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "modern",
+        "intensity": "tangled"
+      },
+      "title": "Casimir I",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
+      "adult": false,
+      "chatMilestone": "6,912 messages"
+    },
+    {
       "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
       "url": "https://dreamjourneyai.com/app/creation/36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
       "subtitle": "The Rockcier Sea",
@@ -509,31 +534,6 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0a28a8ee-3b2b-4ee2-fe51-dd2ceae74200/small",
       "adult": false,
       "chatMilestone": "6,882 messages"
-    },
-    {
-      "id": "djai-9068ff31-be48-4c87-916d-21c24a5af210",
-      "url": "https://dreamjourneyai.com/app/creation/9068ff31-be48-4c87-916d-21c24a5af210",
-      "subtitle": "Historical · Romance",
-      "description": "Getting to 1642 was an accident. Staying there will be his decision.",
-      "worldId": "lirenne",
-      "tags": [
-        "historical",
-        "romance",
-        "love",
-        "royalty"
-      ],
-      "category": "original",
-      "theme": "lounge",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "modern",
-        "intensity": "tangled"
-      },
-      "title": "Casimir I",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
-      "adult": false,
-      "chatMilestone": "6,452 messages"
     },
     {
       "id": "bot-e2790942-d523-49a8-be3e-ceb9abf4b19f",
@@ -792,7 +792,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fandom",
-      "chatMilestone": "4,546 messages",
+      "chatMilestone": "4,556 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -1169,7 +1169,7 @@ window.NYX_CONTENT = {
       "title": "Crown Prince Cyprien Sorel",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/8122a7b1-97d8-4e77-7c35-5c7ad1833600/small",
       "adult": false,
-      "chatMilestone": "1,826 messages"
+      "chatMilestone": "1,862 messages"
     },
     {
       "id": "bot-8550df17-1cc9-40b6-bcca-c955bad68562",
@@ -1227,6 +1227,32 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
+    },
+    {
+      "id": "djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "url": "https://dreamjourneyai.com/app/creation/fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "subtitle": "Fantasy · Romance",
+      "description": "Four War Princes kneel before him. An empire answers to him. And the throne beside his remains vacant.\n",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "romance",
+        "darkfantasy",
+        "magic",
+        "royalty"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Emperor Arzhel Kethan",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/bcb7793a-6e5b-4946-c4b7-ef621f331d00/small",
+      "adult": false,
+      "chatMilestone": "852 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
@@ -1469,7 +1495,7 @@ window.NYX_CONTENT = {
       "description": "Khar Arzhan came to take an empire. As the capital burns, the gods turn their attention to you.",
       "theme": "manor",
       "adult": false,
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9a60c9e1-4c27-408d-ecfb-f81aa83ef300/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0b59ce35-5029-4018-13c3-a6c0da680c00/small",
       "subtitle": "1 story"
     },
     {
@@ -1622,7 +1648,7 @@ window.NYX_CONTENT = {
     {
       "id": "art-khar-arzhan",
       "title": "Khar Arzhan",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/9a60c9e1-4c27-408d-ecfb-f81aa83ef300/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0b59ce35-5029-4018-13c3-a6c0da680c00/small",
       "storyId": "khar-arzhan",
       "alt": "Khar Arzhan",
       "caption": "The Conqueror"
@@ -2002,6 +2028,14 @@ window.NYX_CONTENT = {
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
       "title": "Casimir I",
       "alt": "Casimir I"
+    },
+    {
+      "id": "art-djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "storyId": "djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "caption": "Fantasy · Romance",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/bcb7793a-6e5b-4946-c4b7-ef621f331d00/small",
+      "title": "Emperor Arzhel Kethan",
+      "alt": "Emperor Arzhel Kethan"
     }
   ],
   "comfort": [
