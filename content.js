@@ -28,39 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "55,098 messages",
-      "lore": [],
-      "moods": {
-        "setting": "fantasy",
-        "connection": "open",
-        "intensity": "tangled"
-      }
-    },
-    {
-      "id": "khar-arzhan",
-      "title": "Khar Arzhan",
-      "subtitle": "The Conqueror",
-      "description": "The capital falls before sunset. By nightfall, the gods have bound you to the man who took it.",
-      "kind": "character",
-      "worldId": "the-ashkari",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0b59ce35-5029-4018-13c3-a6c0da680c00/small",
-      "url": "https://dreamjourneyai.com/app/creation/02a6e205-140b-4a29-b58a-71b5c824cc06",
-      "tags": [
-        "The Ashkari",
-        "Fantasy Romance",
-        "Conquest",
-        "Royal Intrigue",
-        "OC",
-        "husband",
-        "male",
-        "romance",
-        "fantasy",
-        "oc"
-      ],
-      "adult": false,
-      "theme": "manor",
-      "category": "fantasy",
-      "chatMilestone": "26,556 messages",
+      "chatMilestone": "55,110 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -91,7 +59,39 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "26,164 messages"
+      "chatMilestone": "26,782 messages"
+    },
+    {
+      "id": "khar-arzhan",
+      "title": "Khar Arzhan",
+      "subtitle": "The Conqueror",
+      "description": "The capital falls before sunset. By nightfall, the gods have bound you to the man who took it.",
+      "kind": "character",
+      "worldId": "the-ashkari",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/0b59ce35-5029-4018-13c3-a6c0da680c00/small",
+      "url": "https://dreamjourneyai.com/app/creation/02a6e205-140b-4a29-b58a-71b5c824cc06",
+      "tags": [
+        "The Ashkari",
+        "Fantasy Romance",
+        "Conquest",
+        "Royal Intrigue",
+        "OC",
+        "husband",
+        "male",
+        "romance",
+        "fantasy",
+        "oc"
+      ],
+      "adult": false,
+      "theme": "manor",
+      "category": "fantasy",
+      "chatMilestone": "26,644 messages",
+      "lore": [],
+      "moods": {
+        "setting": "fantasy",
+        "connection": "open",
+        "intensity": "tangled"
+      }
     },
     {
       "id": "djai-045cc0ec-b6fd-4855-b54c-7957de1f5174",
@@ -145,7 +145,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,966 messages",
+      "chatMilestone": "17,978 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,794 messages",
+      "chatMilestone": "17,848 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,498 messages"
+      "chatMilestone": "15,586 messages"
     },
     {
       "id": "adrian-kane",
@@ -326,7 +326,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "12,046 messages",
+      "chatMilestone": "12,142 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -508,7 +508,7 @@ window.NYX_CONTENT = {
       "title": "Casimir I",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
       "adult": false,
-      "chatMilestone": "6,912 messages"
+      "chatMilestone": "7,112 messages"
     },
     {
       "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
@@ -583,7 +583,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "6,060 messages",
+      "chatMilestone": "6,064 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -851,7 +851,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "4,304 messages",
+      "chatMilestone": "4,322 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -1121,6 +1121,32 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "url": "https://dreamjourneyai.com/app/creation/fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "subtitle": "Fantasy · Romance",
+      "description": "Four War Princes kneel before him. An empire answers to him. And the throne beside his remains vacant.\n",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "romance",
+        "darkfantasy",
+        "magic",
+        "royalty"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Emperor Arzhel Kethan",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/bcb7793a-6e5b-4946-c4b7-ef621f331d00/small",
+      "adult": false,
+      "chatMilestone": "2,136 messages"
+    },
+    {
       "id": "djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
       "url": "https://dreamjourneyai.com/app/creation/fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
       "subtitle": "Fantasy · Romance",
@@ -1227,32 +1253,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
-      "url": "https://dreamjourneyai.com/app/creation/fd5a98e4-4867-4ece-a299-f03459e5e266",
-      "subtitle": "Fantasy · Romance",
-      "description": "Four War Princes kneel before him. An empire answers to him. And the throne beside his remains vacant.\n",
-      "worldId": "",
-      "tags": [
-        "fantasy",
-        "romance",
-        "darkfantasy",
-        "magic",
-        "royalty"
-      ],
-      "category": "fantasy",
-      "theme": "manor",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fantasy",
-        "intensity": "tangled"
-      },
-      "title": "Emperor Arzhel Kethan",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/bcb7793a-6e5b-4946-c4b7-ef621f331d00/small",
-      "adult": false,
-      "chatMilestone": "852 messages"
     },
     {
       "id": "bot-32a9957f-ee51-4024-ba19-34a6c7712b7f",
