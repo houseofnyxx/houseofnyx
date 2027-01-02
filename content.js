@@ -28,7 +28,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "55,110 messages",
+      "chatMilestone": "55,326 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -59,7 +59,7 @@ window.NYX_CONTENT = {
       "title": "Konstantinos “Kostas” Tadros",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4f483271-6f97-4ef1-32b0-cbaed17a5200/small",
       "adult": false,
-      "chatMilestone": "26,782 messages"
+      "chatMilestone": "27,520 messages"
     },
     {
       "id": "khar-arzhan",
@@ -145,7 +145,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "17,978 messages",
+      "chatMilestone": "17,982 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
@@ -176,7 +176,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "fandom",
-      "chatMilestone": "17,848 messages",
+      "chatMilestone": "17,916 messages",
       "lore": [],
       "moods": {
         "setting": "fandom",
@@ -241,7 +241,7 @@ window.NYX_CONTENT = {
       "title": "Týr Bloodaxe",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/135e8b71-60e4-4a24-922c-925a7f6fa600/small",
       "adult": false,
-      "chatMilestone": "15,586 messages"
+      "chatMilestone": "15,686 messages"
     },
     {
       "id": "adrian-kane",
@@ -326,12 +326,50 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "manor",
       "category": "fantasy",
-      "chatMilestone": "12,142 messages",
+      "chatMilestone": "12,218 messages",
       "lore": [],
       "moods": {
         "setting": "fantasy",
         "connection": "established",
         "intensity": "devastating"
+      }
+    },
+    {
+      "id": "tadhg-donnellan",
+      "title": "Tadhg Donnellan",
+      "subtitle": "An Unwelcome Bond",
+      "description": "You came home for Christmas to meet your boyfriend’s father. Tadhg took one look at you and recognized his fated mate. Merry Christmas.",
+      "kind": "character",
+      "worldId": "contemporary",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/64767469-46c4-4d3a-48b4-92740292a700/small",
+      "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
+      "tags": [
+        "Contemporary",
+        "Grumpy × Sunshine",
+        "Slow Burn",
+        "Protective Lead",
+        "OC",
+        "sliceoflife",
+        "comedy",
+        "love",
+        "male",
+        "oc"
+      ],
+      "adult": false,
+      "theme": "lounge",
+      "category": "original",
+      "chatMilestone": "11,914 messages",
+      "lore": [
+        {
+          "title": "From the archive",
+          "text": "With his weathered charm, quiet strength, and dry humor, Tadhg is not a man easily impressed—or easily forgotten.",
+          "spoiler": false
+        }
+      ],
+      "moods": {
+        "setting": "modern",
+        "connection": "open",
+        "intensity": "tangled"
       }
     },
     {
@@ -361,44 +399,6 @@ window.NYX_CONTENT = {
         "setting": "fantasy",
         "connection": "established",
         "intensity": "devastating"
-      }
-    },
-    {
-      "id": "tadhg-donnellan",
-      "title": "Tadhg Donnellan",
-      "subtitle": "An Unwelcome Bond",
-      "description": "You came home for Christmas to meet your boyfriend’s father. Tadhg took one look at you and recognized his fated mate. Merry Christmas.",
-      "kind": "character",
-      "worldId": "contemporary",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
-      "url": "https://dreamjourneyai.com/app/creation/8b441c29-710c-4e60-aaef-3c6342ac506c",
-      "tags": [
-        "Contemporary",
-        "Grumpy × Sunshine",
-        "Slow Burn",
-        "Protective Lead",
-        "OC",
-        "sliceoflife",
-        "comedy",
-        "love",
-        "male",
-        "oc"
-      ],
-      "adult": false,
-      "theme": "lounge",
-      "category": "original",
-      "chatMilestone": "11,780 messages",
-      "lore": [
-        {
-          "title": "From the archive",
-          "text": "With his weathered charm, quiet strength, and dry humor, Tadhg is not a man easily impressed—or easily forgotten.",
-          "spoiler": false
-        }
-      ],
-      "moods": {
-        "setting": "modern",
-        "connection": "open",
-        "intensity": "tangled"
       }
     },
     {
@@ -508,7 +508,7 @@ window.NYX_CONTENT = {
       "title": "Casimir I",
       "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/12df377d-f622-434a-f02a-ac88c1a2d700/small",
       "adult": false,
-      "chatMilestone": "7,112 messages"
+      "chatMilestone": "7,186 messages"
     },
     {
       "id": "djai-36c2b5f4-ac63-4db6-b076-ff69dbe34f8f",
@@ -732,7 +732,7 @@ window.NYX_CONTENT = {
       "adult": false,
       "theme": "lounge",
       "category": "original",
-      "chatMilestone": "5,152 messages",
+      "chatMilestone": "5,158 messages",
       "lore": [],
       "moods": {
         "setting": "modern",
@@ -973,6 +973,32 @@ window.NYX_CONTENT = {
       }
     },
     {
+      "id": "djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "url": "https://dreamjourneyai.com/app/creation/fd5a98e4-4867-4ece-a299-f03459e5e266",
+      "subtitle": "Fantasy · Romance",
+      "description": "Four War Princes kneel before him. An empire answers to him. And the throne beside his remains vacant.\n",
+      "worldId": "",
+      "tags": [
+        "fantasy",
+        "romance",
+        "darkfantasy",
+        "magic",
+        "royalty"
+      ],
+      "category": "fantasy",
+      "theme": "manor",
+      "kind": "character",
+      "moods": {
+        "connection": "open",
+        "setting": "fantasy",
+        "intensity": "tangled"
+      },
+      "title": "Emperor Arzhel Kethan",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/bcb7793a-6e5b-4946-c4b7-ef621f331d00/small",
+      "adult": false,
+      "chatMilestone": "3,022 messages"
+    },
+    {
       "id": "bot-387a3757-2a2c-44fc-91be-760c22590b6c",
       "title": "Elias Nyström",
       "subtitle": "At Cruising Altitude",
@@ -1119,32 +1145,6 @@ window.NYX_CONTENT = {
         "connection": "open",
         "intensity": "tangled"
       }
-    },
-    {
-      "id": "djai-fd5a98e4-4867-4ece-a299-f03459e5e266",
-      "url": "https://dreamjourneyai.com/app/creation/fd5a98e4-4867-4ece-a299-f03459e5e266",
-      "subtitle": "Fantasy · Romance",
-      "description": "Four War Princes kneel before him. An empire answers to him. And the throne beside his remains vacant.\n",
-      "worldId": "",
-      "tags": [
-        "fantasy",
-        "romance",
-        "darkfantasy",
-        "magic",
-        "royalty"
-      ],
-      "category": "fantasy",
-      "theme": "manor",
-      "kind": "character",
-      "moods": {
-        "connection": "open",
-        "setting": "fantasy",
-        "intensity": "tangled"
-      },
-      "title": "Emperor Arzhel Kethan",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/bcb7793a-6e5b-4946-c4b7-ef621f331d00/small",
-      "adult": false,
-      "chatMilestone": "2,136 messages"
     },
     {
       "id": "djai-fe3d49c5-bb22-44b8-b8e6-a55bf00d46c0",
@@ -1704,7 +1704,7 @@ window.NYX_CONTENT = {
     {
       "id": "art-tadhg-donnellan",
       "title": "Tadhg Donnellan",
-      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/4d7e3d5f-7d8a-434a-5fa2-82f366674300/small",
+      "image": "https://imagedelivery.net/GfsgzVjC9wgbwh1RgH0IBw/64767469-46c4-4d3a-48b4-92740292a700/small",
       "storyId": "tadhg-donnellan",
       "alt": "Tadhg Donnellan",
       "caption": "An Unwelcome Bond"
